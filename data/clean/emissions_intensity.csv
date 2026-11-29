@@ -1,0 +1,2959 @@
+state,date,year,month,co2_intensity_gco2_kwh,is_null,hours_in_month
+Andaman and Nicobar,2019-01-01,2019,1,521.19,False,744
+Andaman and Nicobar,2019-02-01,2019,2,513.99,False,672
+Andaman and Nicobar,2019-03-01,2019,3,495.52,False,744
+Andaman and Nicobar,2019-04-01,2019,4,550.44,False,720
+Andaman and Nicobar,2019-05-01,2019,5,583.67,False,744
+Andaman and Nicobar,2019-06-01,2019,6,604.14,False,720
+Andaman and Nicobar,2019-07-01,2019,7,625.0,False,744
+Andaman and Nicobar,2019-08-01,2019,8,660.0,False,744
+Andaman and Nicobar,2019-09-01,2019,9,643.14,False,720
+Andaman and Nicobar,2019-10-01,2019,10,571.43,False,744
+Andaman and Nicobar,2019-11-01,2019,11,550.0,False,720
+Andaman and Nicobar,2019-12-01,2019,12,573.25,False,744
+Andaman and Nicobar,2020-01-01,2020,1,569.38,False,744
+Andaman and Nicobar,2020-02-01,2020,2,612.13,False,696
+Andaman and Nicobar,2020-03-01,2020,3,638.51,False,744
+Andaman and Nicobar,2020-04-01,2020,4,636.82,False,720
+Andaman and Nicobar,2020-05-01,2020,5,643.97,False,744
+Andaman and Nicobar,2020-06-01,2020,6,610.89,False,720
+Andaman and Nicobar,2020-07-01,2020,7,596.68,False,744
+Andaman and Nicobar,2020-08-01,2020,8,558.93,False,744
+Andaman and Nicobar,2020-09-01,2020,9,340.49,False,720
+Andaman and Nicobar,2020-10-01,2020,10,465.17,False,744
+Andaman and Nicobar,2020-11-01,2020,11,612.73,False,720
+Andaman and Nicobar,2020-12-01,2020,12,475.97,False,744
+Andaman and Nicobar,2021-01-01,2021,1,486.3,False,744
+Andaman and Nicobar,2021-02-01,2021,2,509.48,False,672
+Andaman and Nicobar,2021-03-01,2021,3,507.25,False,744
+Andaman and Nicobar,2021-04-01,2021,4,507.14,False,720
+Andaman and Nicobar,2021-05-01,2021,5,548.35,False,744
+Andaman and Nicobar,2021-06-01,2021,6,505.35,False,720
+Andaman and Nicobar,2021-07-01,2021,7,531.13,False,744
+Andaman and Nicobar,2021-08-01,2021,8,500.99,False,744
+Andaman and Nicobar,2021-09-01,2021,9,500.5,False,720
+Andaman and Nicobar,2021-10-01,2021,10,574.73,False,744
+Andaman and Nicobar,2021-11-01,2021,11,528.73,False,720
+Andaman and Nicobar,2021-12-01,2021,12,506.98,False,744
+Andaman and Nicobar,2022-01-01,2022,1,617.14,False,744
+Andaman and Nicobar,2022-02-01,2022,2,546.58,False,672
+Andaman and Nicobar,2022-03-01,2022,3,590.53,False,744
+Andaman and Nicobar,2022-04-01,2022,4,549.06,False,720
+Andaman and Nicobar,2022-05-01,2022,5,525.66,False,744
+Andaman and Nicobar,2022-06-01,2022,6,541.67,False,720
+Andaman and Nicobar,2022-07-01,2022,7,546.81,False,744
+Andaman and Nicobar,2022-08-01,2022,8,502.02,False,744
+Andaman and Nicobar,2022-09-01,2022,9,470.19,False,720
+Andaman and Nicobar,2022-10-01,2022,10,627.38,False,744
+Andaman and Nicobar,2022-11-01,2022,11,623.19,False,720
+Andaman and Nicobar,2022-12-01,2022,12,638.27,False,744
+Andaman and Nicobar,2023-01-01,2023,1,633.77,False,744
+Andaman and Nicobar,2023-02-01,2023,2,633.94,False,672
+Andaman and Nicobar,2023-03-01,2023,3,643.93,False,744
+Andaman and Nicobar,2023-04-01,2023,4,644.56,False,720
+Andaman and Nicobar,2023-05-01,2023,5,642.48,False,744
+Andaman and Nicobar,2023-06-01,2023,6,644.26,False,720
+Andaman and Nicobar,2023-07-01,2023,7,635.43,False,744
+Andaman and Nicobar,2023-08-01,2023,8,637.09,False,744
+Andaman and Nicobar,2023-09-01,2023,9,635.29,False,720
+Andaman and Nicobar,2023-10-01,2023,10,627.85,False,744
+Andaman and Nicobar,2023-11-01,2023,11,626.83,False,720
+Andaman and Nicobar,2023-12-01,2023,12,625.23,False,744
+Andaman and Nicobar,2024-01-01,2024,1,624.47,False,744
+Andaman and Nicobar,2024-02-01,2024,2,619.17,False,696
+Andaman and Nicobar,2024-03-01,2024,3,605.2,False,744
+Andaman and Nicobar,2024-04-01,2024,4,633.27,False,720
+Andaman and Nicobar,2024-05-01,2024,5,660.39,False,744
+Andaman and Nicobar,2024-06-01,2024,6,641.55,False,720
+Andaman and Nicobar,2024-07-01,2024,7,628.59,False,744
+Andaman and Nicobar,2024-08-01,2024,8,627.76,False,744
+Andaman and Nicobar,2024-09-01,2024,9,632.31,False,720
+Andaman and Nicobar,2024-10-01,2024,10,624.06,False,744
+Andaman and Nicobar,2024-11-01,2024,11,625.15,False,720
+Andaman and Nicobar,2024-12-01,2024,12,629.33,False,744
+Andaman and Nicobar,2025-01-01,2025,1,655.53,False,744
+Andaman and Nicobar,2025-02-01,2025,2,649.4,False,672
+Andaman and Nicobar,2025-03-01,2025,3,643.12,False,744
+Andaman and Nicobar,2025-04-01,2025,4,660.5,False,720
+Andaman and Nicobar,2025-05-01,2025,5,653.87,False,744
+Andaman and Nicobar,2025-06-01,2025,6,646.72,False,720
+Andaman and Nicobar,2025-07-01,2025,7,638.48,False,744
+Andaman and Nicobar,2025-08-01,2025,8,631.36,False,744
+Andaman and Nicobar,2025-09-01,2025,9,631.92,False,720
+Andaman and Nicobar,2025-10-01,2025,10,635.55,False,744
+Andaman and Nicobar,2025-11-01,2025,11,655.14,False,720
+Andhra Pradesh,2019-01-01,2019,1,656.11,False,744
+Andhra Pradesh,2019-02-01,2019,2,633.54,False,672
+Andhra Pradesh,2019-03-01,2019,3,671.09,False,744
+Andhra Pradesh,2019-04-01,2019,4,674.39,False,720
+Andhra Pradesh,2019-05-01,2019,5,652.27,False,744
+Andhra Pradesh,2019-06-01,2019,6,604.79,False,720
+Andhra Pradesh,2019-07-01,2019,7,590.5,False,744
+Andhra Pradesh,2019-08-01,2019,8,555.79,False,744
+Andhra Pradesh,2019-09-01,2019,9,610.74,False,720
+Andhra Pradesh,2019-10-01,2019,10,647.13,False,744
+Andhra Pradesh,2019-11-01,2019,11,636.28,False,720
+Andhra Pradesh,2019-12-01,2019,12,690.51,False,744
+Andhra Pradesh,2020-01-01,2020,1,686.22,False,744
+Andhra Pradesh,2020-02-01,2020,2,645.79,False,696
+Andhra Pradesh,2020-03-01,2020,3,623.28,False,744
+Andhra Pradesh,2020-04-01,2020,4,588.12,False,720
+Andhra Pradesh,2020-05-01,2020,5,569.21,False,744
+Andhra Pradesh,2020-06-01,2020,6,572.18,False,720
+Andhra Pradesh,2020-07-01,2020,7,571.65,False,744
+Andhra Pradesh,2020-08-01,2020,8,519.83,False,744
+Andhra Pradesh,2020-09-01,2020,9,565.75,False,720
+Andhra Pradesh,2020-10-01,2020,10,574.91,False,744
+Andhra Pradesh,2020-11-01,2020,11,607.21,False,720
+Andhra Pradesh,2020-12-01,2020,12,619.04,False,744
+Andhra Pradesh,2021-01-01,2021,1,657.37,False,744
+Andhra Pradesh,2021-02-01,2021,2,647.33,False,672
+Andhra Pradesh,2021-03-01,2021,3,645.67,False,744
+Andhra Pradesh,2021-04-01,2021,4,644.98,False,720
+Andhra Pradesh,2021-05-01,2021,5,599.14,False,744
+Andhra Pradesh,2021-06-01,2021,6,538.01,False,720
+Andhra Pradesh,2021-07-01,2021,7,595.08,False,744
+Andhra Pradesh,2021-08-01,2021,8,578.5,False,744
+Andhra Pradesh,2021-09-01,2021,9,553.11,False,720
+Andhra Pradesh,2021-10-01,2021,10,610.45,False,744
+Andhra Pradesh,2021-11-01,2021,11,632.12,False,720
+Andhra Pradesh,2021-12-01,2021,12,630.58,False,744
+Andhra Pradesh,2022-01-01,2022,1,647.92,False,744
+Andhra Pradesh,2022-02-01,2022,2,650.08,False,672
+Andhra Pradesh,2022-03-01,2022,3,657.99,False,744
+Andhra Pradesh,2022-04-01,2022,4,666.73,False,720
+Andhra Pradesh,2022-05-01,2022,5,622.91,False,744
+Andhra Pradesh,2022-06-01,2022,6,591.9,False,720
+Andhra Pradesh,2022-07-01,2022,7,555.86,False,744
+Andhra Pradesh,2022-08-01,2022,8,561.98,False,744
+Andhra Pradesh,2022-09-01,2022,9,584.5,False,720
+Andhra Pradesh,2022-10-01,2022,10,601.3,False,744
+Andhra Pradesh,2022-11-01,2022,11,649.05,False,720
+Andhra Pradesh,2022-12-01,2022,12,667.59,False,744
+Andhra Pradesh,2023-01-01,2023,1,646.06,False,744
+Andhra Pradesh,2023-02-01,2023,2,665.34,False,672
+Andhra Pradesh,2023-03-01,2023,3,663.64,False,744
+Andhra Pradesh,2023-04-01,2023,4,679.54,False,720
+Andhra Pradesh,2023-05-01,2023,5,671.32,False,744
+Andhra Pradesh,2023-06-01,2023,6,620.15,False,720
+Andhra Pradesh,2023-07-01,2023,7,567.33,False,744
+Andhra Pradesh,2023-08-01,2023,8,616.6,False,744
+Andhra Pradesh,2023-09-01,2023,9,632.75,False,720
+Andhra Pradesh,2023-10-01,2023,10,694.34,False,744
+Andhra Pradesh,2023-11-01,2023,11,686.61,False,720
+Andhra Pradesh,2023-12-01,2023,12,668.07,False,744
+Andhra Pradesh,2024-01-01,2024,1,676.8,False,744
+Andhra Pradesh,2024-02-01,2024,2,672.43,False,696
+Andhra Pradesh,2024-03-01,2024,3,687.82,False,744
+Andhra Pradesh,2024-04-01,2024,4,686.44,False,720
+Andhra Pradesh,2024-05-01,2024,5,679.15,False,744
+Andhra Pradesh,2024-06-01,2024,6,638.75,False,720
+Andhra Pradesh,2024-07-01,2024,7,604.12,False,744
+Andhra Pradesh,2024-08-01,2024,8,583.21,False,744
+Andhra Pradesh,2024-09-01,2024,9,584.08,False,720
+Andhra Pradesh,2024-10-01,2024,10,664.82,False,744
+Andhra Pradesh,2024-11-01,2024,11,693.06,False,720
+Andhra Pradesh,2024-12-01,2024,12,690.57,False,744
+Andhra Pradesh,2025-01-01,2025,1,673.94,False,744
+Andhra Pradesh,2025-02-01,2025,2,679.62,False,672
+Andhra Pradesh,2025-03-01,2025,3,682.87,False,744
+Andhra Pradesh,2025-04-01,2025,4,682.43,False,720
+Andhra Pradesh,2025-05-01,2025,5,638.56,False,744
+Andhra Pradesh,2025-06-01,2025,6,628.4,False,720
+Andhra Pradesh,2025-07-01,2025,7,528.02,False,744
+Andhra Pradesh,2025-08-01,2025,8,565.48,False,744
+Andhra Pradesh,2025-09-01,2025,9,576.41,False,720
+Andhra Pradesh,2025-10-01,2025,10,614.64,False,744
+Andhra Pradesh,2025-11-01,2025,11,646.89,False,720
+Arunachal Pradesh,2019-01-01,2019,1,24.28,False,744
+Arunachal Pradesh,2019-02-01,2019,2,23.54,False,672
+Arunachal Pradesh,2019-03-01,2019,3,22.96,False,744
+Arunachal Pradesh,2019-04-01,2019,4,24.55,False,720
+Arunachal Pradesh,2019-05-01,2019,5,23.98,False,744
+Arunachal Pradesh,2019-06-01,2019,6,23.99,False,720
+Arunachal Pradesh,2019-07-01,2019,7,24.03,False,744
+Arunachal Pradesh,2019-08-01,2019,8,24.03,False,744
+Arunachal Pradesh,2019-09-01,2019,9,24.02,False,720
+Arunachal Pradesh,2019-10-01,2019,10,24.03,False,744
+Arunachal Pradesh,2019-11-01,2019,11,24.1,False,720
+Arunachal Pradesh,2019-12-01,2019,12,24.04,False,744
+Arunachal Pradesh,2020-01-01,2020,1,24.04,False,744
+Arunachal Pradesh,2020-02-01,2020,2,24.09,False,696
+Arunachal Pradesh,2020-03-01,2020,3,24.15,False,744
+Arunachal Pradesh,2020-04-01,2020,4,24.05,False,720
+Arunachal Pradesh,2020-05-01,2020,5,24.02,False,744
+Arunachal Pradesh,2020-06-01,2020,6,24.02,False,720
+Arunachal Pradesh,2020-07-01,2020,7,23.99,False,744
+Arunachal Pradesh,2020-08-01,2020,8,24.03,False,744
+Arunachal Pradesh,2020-09-01,2020,9,24.0,False,720
+Arunachal Pradesh,2020-10-01,2020,10,24.02,False,744
+Arunachal Pradesh,2020-11-01,2020,11,24.03,False,720
+Arunachal Pradesh,2020-12-01,2020,12,24.04,False,744
+Arunachal Pradesh,2021-01-01,2021,1,24.03,False,744
+Arunachal Pradesh,2021-02-01,2021,2,24.05,False,672
+Arunachal Pradesh,2021-03-01,2021,3,24.05,False,744
+Arunachal Pradesh,2021-04-01,2021,4,24.03,False,720
+Arunachal Pradesh,2021-05-01,2021,5,24.02,False,744
+Arunachal Pradesh,2021-06-01,2021,6,24.01,False,720
+Arunachal Pradesh,2021-07-01,2021,7,24.0,False,744
+Arunachal Pradesh,2021-08-01,2021,8,24.01,False,744
+Arunachal Pradesh,2021-09-01,2021,9,24.01,False,720
+Arunachal Pradesh,2021-10-01,2021,10,24.01,False,744
+Arunachal Pradesh,2021-11-01,2021,11,24.03,False,720
+Arunachal Pradesh,2021-12-01,2021,12,24.03,False,744
+Arunachal Pradesh,2022-01-01,2022,1,24.03,False,744
+Arunachal Pradesh,2022-02-01,2022,2,24.03,False,672
+Arunachal Pradesh,2022-03-01,2022,3,24.01,False,744
+Arunachal Pradesh,2022-04-01,2022,4,24.43,False,720
+Arunachal Pradesh,2022-05-01,2022,5,24.22,False,744
+Arunachal Pradesh,2022-06-01,2022,6,24.15,False,720
+Arunachal Pradesh,2022-07-01,2022,7,24.01,False,744
+Arunachal Pradesh,2022-08-01,2022,8,24.16,False,744
+Arunachal Pradesh,2022-09-01,2022,9,24.17,False,720
+Arunachal Pradesh,2022-10-01,2022,10,24.0,False,744
+Arunachal Pradesh,2022-11-01,2022,11,24.01,False,720
+Arunachal Pradesh,2022-12-01,2022,12,24.01,False,744
+Arunachal Pradesh,2023-01-01,2023,1,24.02,False,744
+Arunachal Pradesh,2023-02-01,2023,2,24.03,False,672
+Arunachal Pradesh,2023-03-01,2023,3,24.03,False,744
+Arunachal Pradesh,2023-04-01,2023,4,24.03,False,720
+Arunachal Pradesh,2023-05-01,2023,5,24.04,False,744
+Arunachal Pradesh,2023-06-01,2023,6,24.01,False,720
+Arunachal Pradesh,2023-07-01,2023,7,24.0,False,744
+Arunachal Pradesh,2023-08-01,2023,8,24.01,False,744
+Arunachal Pradesh,2023-09-01,2023,9,24.01,False,720
+Arunachal Pradesh,2023-10-01,2023,10,24.02,False,744
+Arunachal Pradesh,2023-11-01,2023,11,24.02,False,720
+Arunachal Pradesh,2023-12-01,2023,12,23.99,False,744
+Arunachal Pradesh,2024-01-01,2024,1,24.06,False,744
+Arunachal Pradesh,2024-02-01,2024,2,24.0,False,696
+Arunachal Pradesh,2024-03-01,2024,3,23.98,False,744
+Arunachal Pradesh,2024-04-01,2024,4,24.0,False,720
+Arunachal Pradesh,2024-05-01,2024,5,24.01,False,744
+Arunachal Pradesh,2024-06-01,2024,6,24.01,False,720
+Arunachal Pradesh,2024-07-01,2024,7,23.99,False,744
+Arunachal Pradesh,2024-08-01,2024,8,23.99,False,744
+Arunachal Pradesh,2024-09-01,2024,9,24.02,False,720
+Arunachal Pradesh,2024-10-01,2024,10,24.02,False,744
+Arunachal Pradesh,2024-11-01,2024,11,24.03,False,720
+Arunachal Pradesh,2024-12-01,2024,12,24.02,False,744
+Arunachal Pradesh,2025-01-01,2025,1,24.06,False,744
+Arunachal Pradesh,2025-02-01,2025,2,24.09,False,672
+Arunachal Pradesh,2025-03-01,2025,3,24.05,False,744
+Arunachal Pradesh,2025-04-01,2025,4,24.02,False,720
+Arunachal Pradesh,2025-05-01,2025,5,24.08,False,744
+Arunachal Pradesh,2025-06-01,2025,6,24.02,False,720
+Arunachal Pradesh,2025-07-01,2025,7,24.01,False,744
+Arunachal Pradesh,2025-08-01,2025,8,24.0,False,744
+Arunachal Pradesh,2025-09-01,2025,9,24.0,False,720
+Arunachal Pradesh,2025-10-01,2025,10,24.02,False,744
+Arunachal Pradesh,2025-11-01,2025,11,24.03,False,720
+Assam,2019-01-01,2019,1,556.14,False,744
+Assam,2019-02-01,2019,2,608.06,False,672
+Assam,2019-03-01,2019,3,609.14,False,744
+Assam,2019-04-01,2019,4,641.08,False,720
+Assam,2019-05-01,2019,5,531.06,False,744
+Assam,2019-06-01,2019,6,525.12,False,720
+Assam,2019-07-01,2019,7,490.81,False,744
+Assam,2019-08-01,2019,8,468.85,False,744
+Assam,2019-09-01,2019,9,458.44,False,720
+Assam,2019-10-01,2019,10,577.12,False,744
+Assam,2019-11-01,2019,11,622.24,False,720
+Assam,2019-12-01,2019,12,648.01,False,744
+Assam,2020-01-01,2020,1,649.97,False,744
+Assam,2020-02-01,2020,2,670.76,False,696
+Assam,2020-03-01,2020,3,664.67,False,744
+Assam,2020-04-01,2020,4,656.66,False,720
+Assam,2020-05-01,2020,5,632.95,False,744
+Assam,2020-06-01,2020,6,629.75,False,720
+Assam,2020-07-01,2020,7,622.9,False,744
+Assam,2020-08-01,2020,8,606.48,False,744
+Assam,2020-09-01,2020,9,631.71,False,720
+Assam,2020-10-01,2020,10,657.56,False,744
+Assam,2020-11-01,2020,11,607.94,False,720
+Assam,2020-12-01,2020,12,610.35,False,744
+Assam,2021-01-01,2021,1,595.18,False,744
+Assam,2021-02-01,2021,2,608.32,False,672
+Assam,2021-03-01,2021,3,662.97,False,744
+Assam,2021-04-01,2021,4,647.65,False,720
+Assam,2021-05-01,2021,5,588.38,False,744
+Assam,2021-06-01,2021,6,602.09,False,720
+Assam,2021-07-01,2021,7,590.64,False,744
+Assam,2021-08-01,2021,8,570.74,False,744
+Assam,2021-09-01,2021,9,585.17,False,720
+Assam,2021-10-01,2021,10,581.04,False,744
+Assam,2021-11-01,2021,11,611.05,False,720
+Assam,2021-12-01,2021,12,632.46,False,744
+Assam,2022-01-01,2022,1,618.88,False,744
+Assam,2022-02-01,2022,2,652.03,False,672
+Assam,2022-03-01,2022,3,647.37,False,744
+Assam,2022-04-01,2022,4,680.43,False,720
+Assam,2022-05-01,2022,5,640.65,False,744
+Assam,2022-06-01,2022,6,632.19,False,720
+Assam,2022-07-01,2022,7,633.09,False,744
+Assam,2022-08-01,2022,8,620.08,False,744
+Assam,2022-09-01,2022,9,619.39,False,720
+Assam,2022-10-01,2022,10,595.94,False,744
+Assam,2022-11-01,2022,11,600.19,False,720
+Assam,2022-12-01,2022,12,622.98,False,744
+Assam,2023-01-01,2023,1,651.58,False,744
+Assam,2023-02-01,2023,2,665.16,False,672
+Assam,2023-03-01,2023,3,625.17,False,744
+Assam,2023-04-01,2023,4,653.76,False,720
+Assam,2023-05-01,2023,5,647.32,False,744
+Assam,2023-06-01,2023,6,628.98,False,720
+Assam,2023-07-01,2023,7,630.77,False,744
+Assam,2023-08-01,2023,8,624.68,False,744
+Assam,2023-09-01,2023,9,568.28,False,720
+Assam,2023-10-01,2023,10,579.5,False,744
+Assam,2023-11-01,2023,11,598.0,False,720
+Assam,2023-12-01,2023,12,630.38,False,744
+Assam,2024-01-01,2024,1,624.25,False,744
+Assam,2024-02-01,2024,2,613.74,False,696
+Assam,2024-03-01,2024,3,634.01,False,744
+Assam,2024-04-01,2024,4,645.76,False,720
+Assam,2024-05-01,2024,5,570.3,False,744
+Assam,2024-06-01,2024,6,544.86,False,720
+Assam,2024-07-01,2024,7,555.83,False,744
+Assam,2024-08-01,2024,8,558.18,False,744
+Assam,2024-09-01,2024,9,573.54,False,720
+Assam,2024-10-01,2024,10,576.85,False,744
+Assam,2024-11-01,2024,11,580.81,False,720
+Assam,2024-12-01,2024,12,580.13,False,744
+Assam,2025-01-01,2025,1,605.97,False,744
+Assam,2025-02-01,2025,2,618.91,False,672
+Assam,2025-03-01,2025,3,578.18,False,744
+Assam,2025-04-01,2025,4,598.37,False,720
+Assam,2025-05-01,2025,5,588.97,False,744
+Assam,2025-06-01,2025,6,536.23,False,720
+Assam,2025-07-01,2025,7,529.06,False,744
+Assam,2025-08-01,2025,8,505.13,False,744
+Assam,2025-09-01,2025,9,476.47,False,720
+Assam,2025-10-01,2025,10,471.7,False,744
+Assam,2025-11-01,2025,11,577.28,False,720
+Bihar,2019-01-01,2019,1,808.39,False,744
+Bihar,2019-02-01,2019,2,805.43,False,672
+Bihar,2019-03-01,2019,3,793.43,False,744
+Bihar,2019-04-01,2019,4,809.31,False,720
+Bihar,2019-05-01,2019,5,818.61,False,744
+Bihar,2019-06-01,2019,6,814.84,False,720
+Bihar,2019-07-01,2019,7,814.48,False,744
+Bihar,2019-08-01,2019,8,814.68,False,744
+Bihar,2019-09-01,2019,9,816.17,False,720
+Bihar,2019-10-01,2019,10,816.13,False,744
+Bihar,2019-11-01,2019,11,814.15,False,720
+Bihar,2019-12-01,2019,12,810.06,False,744
+Bihar,2020-01-01,2020,1,810.1,False,744
+Bihar,2020-02-01,2020,2,809.62,False,696
+Bihar,2020-03-01,2020,3,810.13,False,744
+Bihar,2020-04-01,2020,4,814.55,False,720
+Bihar,2020-05-01,2020,5,813.95,False,744
+Bihar,2020-06-01,2020,6,814.73,False,720
+Bihar,2020-07-01,2020,7,805.96,False,744
+Bihar,2020-08-01,2020,8,815.49,False,744
+Bihar,2020-09-01,2020,9,816.13,False,720
+Bihar,2020-10-01,2020,10,816.42,False,744
+Bihar,2020-11-01,2020,11,815.28,False,720
+Bihar,2020-12-01,2020,12,816.1,False,744
+Bihar,2021-01-01,2021,1,816.72,False,744
+Bihar,2021-02-01,2021,2,816.82,False,672
+Bihar,2021-03-01,2021,3,817.42,False,744
+Bihar,2021-04-01,2021,4,817.4,False,720
+Bihar,2021-05-01,2021,5,816.54,False,744
+Bihar,2021-06-01,2021,6,817.16,False,720
+Bihar,2021-07-01,2021,7,816.95,False,744
+Bihar,2021-08-01,2021,8,816.22,False,744
+Bihar,2021-09-01,2021,9,816.21,False,720
+Bihar,2021-10-01,2021,10,816.47,False,744
+Bihar,2021-11-01,2021,11,815.12,False,720
+Bihar,2021-12-01,2021,12,816.09,False,744
+Bihar,2022-01-01,2022,1,815.03,False,744
+Bihar,2022-02-01,2022,2,814.72,False,672
+Bihar,2022-03-01,2022,3,815.66,False,744
+Bihar,2022-04-01,2022,4,817.47,False,720
+Bihar,2022-05-01,2022,5,817.32,False,744
+Bihar,2022-06-01,2022,6,817.72,False,720
+Bihar,2022-07-01,2022,7,817.0,False,744
+Bihar,2022-08-01,2022,8,816.81,False,744
+Bihar,2022-09-01,2022,9,817.85,False,720
+Bihar,2022-10-01,2022,10,816.93,False,744
+Bihar,2022-11-01,2022,11,816.43,False,720
+Bihar,2022-12-01,2022,12,814.71,False,744
+Bihar,2023-01-01,2023,1,814.39,False,744
+Bihar,2023-02-01,2023,2,814.46,False,672
+Bihar,2023-03-01,2023,3,814.91,False,744
+Bihar,2023-04-01,2023,4,816.15,False,720
+Bihar,2023-05-01,2023,5,815.89,False,744
+Bihar,2023-06-01,2023,6,815.86,False,720
+Bihar,2023-07-01,2023,7,816.99,False,744
+Bihar,2023-08-01,2023,8,817.78,False,744
+Bihar,2023-09-01,2023,9,818.18,False,720
+Bihar,2023-10-01,2023,10,816.61,False,744
+Bihar,2023-11-01,2023,11,816.03,False,720
+Bihar,2023-12-01,2023,12,813.68,False,744
+Bihar,2024-01-01,2024,1,814.19,False,744
+Bihar,2024-02-01,2024,2,814.85,False,696
+Bihar,2024-03-01,2024,3,814.61,False,744
+Bihar,2024-04-01,2024,4,816.68,False,720
+Bihar,2024-05-01,2024,5,816.55,False,744
+Bihar,2024-06-01,2024,6,815.47,False,720
+Bihar,2024-07-01,2024,7,814.88,False,744
+Bihar,2024-08-01,2024,8,814.64,False,744
+Bihar,2024-09-01,2024,9,814.79,False,720
+Bihar,2024-10-01,2024,10,816.29,False,744
+Bihar,2024-11-01,2024,11,815.8,False,720
+Bihar,2024-12-01,2024,12,812.33,False,744
+Bihar,2025-01-01,2025,1,811.98,False,744
+Bihar,2025-02-01,2025,2,812.6,False,672
+Bihar,2025-03-01,2025,3,813.62,False,744
+Bihar,2025-04-01,2025,4,814.87,False,720
+Bihar,2025-05-01,2025,5,814.79,False,744
+Bihar,2025-06-01,2025,6,815.64,False,720
+Bihar,2025-07-01,2025,7,816.49,False,744
+Bihar,2025-08-01,2025,8,815.55,False,744
+Bihar,2025-09-01,2025,9,814.42,False,720
+Bihar,2025-10-01,2025,10,815.38,False,744
+Bihar,2025-11-01,2025,11,815.69,False,720
+Chandigarh,2019-01-01,2019,1,43.48,False,744
+Chandigarh,2019-02-01,2019,2,47.95,False,672
+Chandigarh,2019-03-01,2019,3,38.46,False,744
+Chandigarh,2019-04-01,2019,4,47.41,False,720
+Chandigarh,2019-05-01,2019,5,58.82,False,744
+Chandigarh,2019-06-01,2019,6,49.77,False,720
+Chandigarh,2019-07-01,2019,7,43.48,False,744
+Chandigarh,2019-08-01,2019,8,47.3,False,744
+Chandigarh,2019-09-01,2019,9,62.5,False,720
+Chandigarh,2019-10-01,2019,10,46.88,False,744
+Chandigarh,2019-11-01,2019,11,41.67,False,720
+Chandigarh,2019-12-01,2019,12,50.56,False,744
+Chandigarh,2020-01-01,2020,1,55.56,False,744
+Chandigarh,2020-02-01,2020,2,44.87,False,696
+Chandigarh,2020-03-01,2020,3,44.87,False,744
+Chandigarh,2020-04-01,2020,4,48.69,False,720
+Chandigarh,2020-05-01,2020,5,47.62,False,744
+Chandigarh,2020-06-01,2020,6,45.92,False,720
+Chandigarh,2020-07-01,2020,7,35.71,False,744
+Chandigarh,2020-08-01,2020,8,35.71,False,744
+Chandigarh,2020-09-01,2020,9,34.48,False,720
+Chandigarh,2020-10-01,2020,10,34.48,False,744
+Chandigarh,2020-11-01,2020,11,34.48,False,720
+Chandigarh,2020-12-01,2020,12,34.48,False,744
+Chandigarh,2021-01-01,2021,1,58.82,False,744
+Chandigarh,2021-02-01,2021,2,46.78,False,672
+Chandigarh,2021-03-01,2021,3,46.78,False,744
+Chandigarh,2021-04-01,2021,4,46.78,False,720
+Chandigarh,2021-05-01,2021,5,37.04,False,744
+Chandigarh,2021-06-01,2021,6,47.62,False,720
+Chandigarh,2021-07-01,2021,7,41.67,False,744
+Chandigarh,2021-08-01,2021,8,47.43,False,744
+Chandigarh,2021-09-01,2021,9,45.46,False,720
+Chandigarh,2021-10-01,2021,10,49.02,False,744
+Chandigarh,2021-11-01,2021,11,45.46,False,720
+Chandigarh,2021-12-01,2021,12,47.62,False,744
+Chandigarh,2022-01-01,2022,1,50.51,False,744
+Chandigarh,2022-02-01,2022,2,50.51,False,672
+Chandigarh,2022-03-01,2022,3,50.51,False,744
+Chandigarh,2022-04-01,2022,4,46.26,False,720
+Chandigarh,2022-05-01,2022,5,43.48,False,744
+Chandigarh,2022-06-01,2022,6,43.48,False,720
+Chandigarh,2022-07-01,2022,7,50.0,False,744
+Chandigarh,2022-08-01,2022,8,46.3,False,744
+Chandigarh,2022-09-01,2022,9,52.63,False,720
+Chandigarh,2022-10-01,2022,10,49.75,False,744
+Chandigarh,2022-11-01,2022,11,50.0,False,720
+Chandigarh,2022-12-01,2022,12,50.0,False,744
+Chandigarh,2023-01-01,2023,1,41.67,False,744
+Chandigarh,2023-02-01,2023,2,48.95,False,672
+Chandigarh,2023-03-01,2023,3,48.95,False,744
+Chandigarh,2023-04-01,2023,4,50.0,False,720
+Chandigarh,2023-05-01,2023,5,53.33,False,744
+Chandigarh,2023-06-01,2023,6,50.51,False,720
+Chandigarh,2023-07-01,2023,7,50.85,False,744
+Chandigarh,2023-08-01,2023,8,48.39,False,744
+Chandigarh,2023-09-01,2023,9,51.28,False,720
+Chandigarh,2023-10-01,2023,10,50.42,False,744
+Chandigarh,2023-11-01,2023,11,47.62,False,720
+Chandigarh,2023-12-01,2023,12,47.62,False,744
+Chandigarh,2024-01-01,2024,1,44.44,False,744
+Chandigarh,2024-02-01,2024,2,47.62,False,696
+Chandigarh,2024-03-01,2024,3,47.62,False,744
+Chandigarh,2024-04-01,2024,4,49.02,False,720
+Chandigarh,2024-05-01,2024,5,46.73,False,744
+Chandigarh,2024-06-01,2024,6,47.06,False,720
+Chandigarh,2024-07-01,2024,7,44.12,False,744
+Chandigarh,2024-08-01,2024,8,47.24,False,744
+Chandigarh,2024-09-01,2024,9,50.0,False,720
+Chandigarh,2024-10-01,2024,10,50.0,False,744
+Chandigarh,2024-11-01,2024,11,45.46,False,720
+Chandigarh,2024-12-01,2024,12,45.46,False,744
+Chandigarh,2025-01-01,2025,1,50.0,False,744
+Chandigarh,2025-02-01,2025,2,50.0,False,672
+Chandigarh,2025-03-01,2025,3,50.0,False,744
+Chandigarh,2025-04-01,2025,4,50.0,False,720
+Chandigarh,2025-05-01,2025,5,45.46,False,744
+Chandigarh,2025-06-01,2025,6,45.46,False,720
+Chandigarh,2025-07-01,2025,7,47.62,False,744
+Chandigarh,2025-08-01,2025,8,48.19,False,744
+Chandigarh,2025-09-01,2025,9,48.19,False,720
+Chandigarh,2025-10-01,2025,10,48.19,False,744
+Chandigarh,2025-11-01,2025,11,47.62,False,720
+Chhattisgarh,2019-01-01,2019,1,814.36,False,744
+Chhattisgarh,2019-02-01,2019,2,814.09,False,672
+Chhattisgarh,2019-03-01,2019,3,814.32,False,744
+Chhattisgarh,2019-04-01,2019,4,812.9,False,720
+Chhattisgarh,2019-05-01,2019,5,815.67,False,744
+Chhattisgarh,2019-06-01,2019,6,815.96,False,720
+Chhattisgarh,2019-07-01,2019,7,809.94,False,744
+Chhattisgarh,2019-08-01,2019,8,810.89,False,744
+Chhattisgarh,2019-09-01,2019,9,809.13,False,720
+Chhattisgarh,2019-10-01,2019,10,805.35,False,744
+Chhattisgarh,2019-11-01,2019,11,813.34,False,720
+Chhattisgarh,2019-12-01,2019,12,814.32,False,744
+Chhattisgarh,2020-01-01,2020,1,813.98,False,744
+Chhattisgarh,2020-02-01,2020,2,811.35,False,696
+Chhattisgarh,2020-03-01,2020,3,812.4,False,744
+Chhattisgarh,2020-04-01,2020,4,808.87,False,720
+Chhattisgarh,2020-05-01,2020,5,811.46,False,744
+Chhattisgarh,2020-06-01,2020,6,809.9,False,720
+Chhattisgarh,2020-07-01,2020,7,806.41,False,744
+Chhattisgarh,2020-08-01,2020,8,810.34,False,744
+Chhattisgarh,2020-09-01,2020,9,807.13,False,720
+Chhattisgarh,2020-10-01,2020,10,810.63,False,744
+Chhattisgarh,2020-11-01,2020,11,811.92,False,720
+Chhattisgarh,2020-12-01,2020,12,812.23,False,744
+Chhattisgarh,2021-01-01,2021,1,809.67,False,744
+Chhattisgarh,2021-02-01,2021,2,808.65,False,672
+Chhattisgarh,2021-03-01,2021,3,809.89,False,744
+Chhattisgarh,2021-04-01,2021,4,811.69,False,720
+Chhattisgarh,2021-05-01,2021,5,811.66,False,744
+Chhattisgarh,2021-06-01,2021,6,811.0,False,720
+Chhattisgarh,2021-07-01,2021,7,809.35,False,744
+Chhattisgarh,2021-08-01,2021,8,805.27,False,744
+Chhattisgarh,2021-09-01,2021,9,801.95,False,720
+Chhattisgarh,2021-10-01,2021,10,804.45,False,744
+Chhattisgarh,2021-11-01,2021,11,809.95,False,720
+Chhattisgarh,2021-12-01,2021,12,811.26,False,744
+Chhattisgarh,2022-01-01,2022,1,809.77,False,744
+Chhattisgarh,2022-02-01,2022,2,810.06,False,672
+Chhattisgarh,2022-03-01,2022,3,809.26,False,744
+Chhattisgarh,2022-04-01,2022,4,808.56,False,720
+Chhattisgarh,2022-05-01,2022,5,810.08,False,744
+Chhattisgarh,2022-06-01,2022,6,810.22,False,720
+Chhattisgarh,2022-07-01,2022,7,812.41,False,744
+Chhattisgarh,2022-08-01,2022,8,809.6,False,744
+Chhattisgarh,2022-09-01,2022,9,807.01,False,720
+Chhattisgarh,2022-10-01,2022,10,807.62,False,744
+Chhattisgarh,2022-11-01,2022,11,812.58,False,720
+Chhattisgarh,2022-12-01,2022,12,809.47,False,744
+Chhattisgarh,2023-01-01,2023,1,809.55,False,744
+Chhattisgarh,2023-02-01,2023,2,808.75,False,672
+Chhattisgarh,2023-03-01,2023,3,808.6,False,744
+Chhattisgarh,2023-04-01,2023,4,809.43,False,720
+Chhattisgarh,2023-05-01,2023,5,811.01,False,744
+Chhattisgarh,2023-06-01,2023,6,810.87,False,720
+Chhattisgarh,2023-07-01,2023,7,809.13,False,744
+Chhattisgarh,2023-08-01,2023,8,805.7,False,744
+Chhattisgarh,2023-09-01,2023,9,804.78,False,720
+Chhattisgarh,2023-10-01,2023,10,806.05,False,744
+Chhattisgarh,2023-11-01,2023,11,810.15,False,720
+Chhattisgarh,2023-12-01,2023,12,808.85,False,744
+Chhattisgarh,2024-01-01,2024,1,809.55,False,744
+Chhattisgarh,2024-02-01,2024,2,807.67,False,696
+Chhattisgarh,2024-03-01,2024,3,807.21,False,744
+Chhattisgarh,2024-04-01,2024,4,806.89,False,720
+Chhattisgarh,2024-05-01,2024,5,807.1,False,744
+Chhattisgarh,2024-06-01,2024,6,808.78,False,720
+Chhattisgarh,2024-07-01,2024,7,807.25,False,744
+Chhattisgarh,2024-08-01,2024,8,802.98,False,744
+Chhattisgarh,2024-09-01,2024,9,799.4,False,720
+Chhattisgarh,2024-10-01,2024,10,800.9,False,744
+Chhattisgarh,2024-11-01,2024,11,805.98,False,720
+Chhattisgarh,2024-12-01,2024,12,806.66,False,744
+Chhattisgarh,2025-01-01,2025,1,806.12,False,744
+Chhattisgarh,2025-02-01,2025,2,803.43,False,672
+Chhattisgarh,2025-03-01,2025,3,803.73,False,744
+Chhattisgarh,2025-04-01,2025,4,804.72,False,720
+Chhattisgarh,2025-05-01,2025,5,805.49,False,744
+Chhattisgarh,2025-06-01,2025,6,806.58,False,720
+Chhattisgarh,2025-07-01,2025,7,807.19,False,744
+Chhattisgarh,2025-08-01,2025,8,803.91,False,744
+Chhattisgarh,2025-09-01,2025,9,797.21,False,720
+Chhattisgarh,2025-10-01,2025,10,800.71,False,744
+Chhattisgarh,2025-11-01,2025,11,802.8,False,720
+Dadra and Nagar Haveli and Daman and Diu,2019-01-01,2019,1,47.21,False,744
+Dadra and Nagar Haveli and Daman and Diu,2019-02-01,2019,2,49.38,False,672
+Dadra and Nagar Haveli and Daman and Diu,2019-03-01,2019,3,47.46,False,744
+Dadra and Nagar Haveli and Daman and Diu,2019-04-01,2019,4,49.65,False,720
+Dadra and Nagar Haveli and Daman and Diu,2019-05-01,2019,5,46.76,False,744
+Dadra and Nagar Haveli and Daman and Diu,2019-06-01,2019,6,48.91,False,720
+Dadra and Nagar Haveli and Daman and Diu,2019-07-01,2019,7,46.24,False,744
+Dadra and Nagar Haveli and Daman and Diu,2019-08-01,2019,8,46.78,False,744
+Dadra and Nagar Haveli and Daman and Diu,2019-09-01,2019,9,47.34,False,720
+Dadra and Nagar Haveli and Daman and Diu,2019-10-01,2019,10,49.79,False,744
+Dadra and Nagar Haveli and Daman and Diu,2019-11-01,2019,11,48.04,False,720
+Dadra and Nagar Haveli and Daman and Diu,2019-12-01,2019,12,48.15,False,744
+Dadra and Nagar Haveli and Daman and Diu,2020-01-01,2020,1,46.69,False,744
+Dadra and Nagar Haveli and Daman and Diu,2020-02-01,2020,2,48.33,False,696
+Dadra and Nagar Haveli and Daman and Diu,2020-03-01,2020,3,46.6,False,744
+Dadra and Nagar Haveli and Daman and Diu,2020-04-01,2020,4,46.73,False,720
+Dadra and Nagar Haveli and Daman and Diu,2020-05-01,2020,5,47.95,False,744
+Dadra and Nagar Haveli and Daman and Diu,2020-06-01,2020,6,68.27,False,720
+Dadra and Nagar Haveli and Daman and Diu,2020-07-01,2020,7,117.3,False,744
+Dadra and Nagar Haveli and Daman and Diu,2020-08-01,2020,8,121.31,False,744
+Dadra and Nagar Haveli and Daman and Diu,2020-09-01,2020,9,97.48,False,720
+Dadra and Nagar Haveli and Daman and Diu,2020-10-01,2020,10,101.74,False,744
+Dadra and Nagar Haveli and Daman and Diu,2020-11-01,2020,11,100.24,False,720
+Dadra and Nagar Haveli and Daman and Diu,2020-12-01,2020,12,100.72,False,744
+Dadra and Nagar Haveli and Daman and Diu,2021-01-01,2021,1,75.1,False,744
+Dadra and Nagar Haveli and Daman and Diu,2021-02-01,2021,2,72.89,False,672
+Dadra and Nagar Haveli and Daman and Diu,2021-03-01,2021,3,79.19,False,744
+Dadra and Nagar Haveli and Daman and Diu,2021-04-01,2021,4,65.68,False,720
+Dadra and Nagar Haveli and Daman and Diu,2021-05-01,2021,5,71.26,False,744
+Dadra and Nagar Haveli and Daman and Diu,2021-06-01,2021,6,69.0,False,720
+Dadra and Nagar Haveli and Daman and Diu,2021-07-01,2021,7,71.85,False,744
+Dadra and Nagar Haveli and Daman and Diu,2021-08-01,2021,8,74.75,False,744
+Dadra and Nagar Haveli and Daman and Diu,2021-09-01,2021,9,79.21,False,720
+Dadra and Nagar Haveli and Daman and Diu,2021-10-01,2021,10,72.14,False,744
+Dadra and Nagar Haveli and Daman and Diu,2021-11-01,2021,11,70.46,False,720
+Dadra and Nagar Haveli and Daman and Diu,2021-12-01,2021,12,67.54,False,744
+Dadra and Nagar Haveli and Daman and Diu,2022-01-01,2022,1,72.69,False,744
+Dadra and Nagar Haveli and Daman and Diu,2022-02-01,2022,2,70.38,False,672
+Dadra and Nagar Haveli and Daman and Diu,2022-03-01,2022,3,68.7,False,744
+Dadra and Nagar Haveli and Daman and Diu,2022-04-01,2022,4,82.73,False,720
+Dadra and Nagar Haveli and Daman and Diu,2022-05-01,2022,5,73.94,False,744
+Dadra and Nagar Haveli and Daman and Diu,2022-06-01,2022,6,75.37,False,720
+Dadra and Nagar Haveli and Daman and Diu,2022-07-01,2022,7,53.33,False,744
+Dadra and Nagar Haveli and Daman and Diu,2022-08-01,2022,8,50.0,False,744
+Dadra and Nagar Haveli and Daman and Diu,2022-09-01,2022,9,48.0,False,720
+Dadra and Nagar Haveli and Daman and Diu,2022-10-01,2022,10,51.47,False,744
+Dadra and Nagar Haveli and Daman and Diu,2022-11-01,2022,11,51.47,False,720
+Dadra and Nagar Haveli and Daman and Diu,2022-12-01,2022,12,47.62,False,744
+Dadra and Nagar Haveli and Daman and Diu,2023-01-01,2023,1,46.51,False,744
+Dadra and Nagar Haveli and Daman and Diu,2023-02-01,2023,2,48.61,False,672
+Dadra and Nagar Haveli and Daman and Diu,2023-03-01,2023,3,46.36,False,744
+Dadra and Nagar Haveli and Daman and Diu,2023-04-01,2023,4,106.56,False,720
+Dadra and Nagar Haveli and Daman and Diu,2023-05-01,2023,5,120.3,False,744
+Dadra and Nagar Haveli and Daman and Diu,2023-06-01,2023,6,136.99,False,720
+Dadra and Nagar Haveli and Daman and Diu,2023-07-01,2023,7,165.75,False,744
+Dadra and Nagar Haveli and Daman and Diu,2023-08-01,2023,8,140.91,False,744
+Dadra and Nagar Haveli and Daman and Diu,2023-09-01,2023,9,140.35,False,720
+Dadra and Nagar Haveli and Daman and Diu,2023-10-01,2023,10,128.41,False,744
+Dadra and Nagar Haveli and Daman and Diu,2023-11-01,2023,11,128.21,False,720
+Dadra and Nagar Haveli and Daman and Diu,2023-12-01,2023,12,137.93,False,744
+Dadra and Nagar Haveli and Daman and Diu,2024-01-01,2024,1,127.57,False,744
+Dadra and Nagar Haveli and Daman and Diu,2024-02-01,2024,2,125.48,False,696
+Dadra and Nagar Haveli and Daman and Diu,2024-03-01,2024,3,120.81,False,744
+Dadra and Nagar Haveli and Daman and Diu,2024-04-01,2024,4,111.94,False,720
+Dadra and Nagar Haveli and Daman and Diu,2024-05-01,2024,5,116.79,False,744
+Dadra and Nagar Haveli and Daman and Diu,2024-06-01,2024,6,131.0,False,720
+Dadra and Nagar Haveli and Daman and Diu,2024-07-01,2024,7,132.35,False,744
+Dadra and Nagar Haveli and Daman and Diu,2024-08-01,2024,8,151.66,False,744
+Dadra and Nagar Haveli and Daman and Diu,2024-09-01,2024,9,136.56,False,720
+Dadra and Nagar Haveli and Daman and Diu,2024-10-01,2024,10,136.17,False,744
+Dadra and Nagar Haveli and Daman and Diu,2024-11-01,2024,11,136.17,False,720
+Dadra and Nagar Haveli and Daman and Diu,2024-12-01,2024,12,132.81,False,744
+Dadra and Nagar Haveli and Daman and Diu,2025-01-01,2025,1,132.81,False,744
+Dadra and Nagar Haveli and Daman and Diu,2025-02-01,2025,2,123.13,False,672
+Dadra and Nagar Haveli and Daman and Diu,2025-03-01,2025,3,123.13,False,744
+Dadra and Nagar Haveli and Daman and Diu,2025-04-01,2025,4,123.13,False,720
+Dadra and Nagar Haveli and Daman and Diu,2025-05-01,2025,5,116.79,False,744
+Dadra and Nagar Haveli and Daman and Diu,2025-06-01,2025,6,116.79,False,720
+Dadra and Nagar Haveli and Daman and Diu,2025-07-01,2025,7,116.79,False,744
+Dadra and Nagar Haveli and Daman and Diu,2025-08-01,2025,8,116.79,False,744
+Dadra and Nagar Haveli and Daman and Diu,2025-09-01,2025,9,116.79,False,720
+Dadra and Nagar Haveli and Daman and Diu,2025-10-01,2025,10,116.79,False,744
+Dadra and Nagar Haveli and Daman and Diu,2025-11-01,2025,11,116.79,False,720
+Delhi,2019-01-01,2019,1,471.62,False,744
+Delhi,2019-02-01,2019,2,449.41,False,672
+Delhi,2019-03-01,2019,3,451.65,False,744
+Delhi,2019-04-01,2019,4,453.42,False,720
+Delhi,2019-05-01,2019,5,455.42,False,744
+Delhi,2019-06-01,2019,6,462.99,False,720
+Delhi,2019-07-01,2019,7,463.92,False,744
+Delhi,2019-08-01,2019,8,462.33,False,744
+Delhi,2019-09-01,2019,9,465.25,False,720
+Delhi,2019-10-01,2019,10,456.67,False,744
+Delhi,2019-11-01,2019,11,456.0,False,720
+Delhi,2019-12-01,2019,12,460.52,False,744
+Delhi,2020-01-01,2020,1,464.92,False,744
+Delhi,2020-02-01,2020,2,461.05,False,696
+Delhi,2020-03-01,2020,3,459.64,False,744
+Delhi,2020-04-01,2020,4,447.47,False,720
+Delhi,2020-05-01,2020,5,450.31,False,744
+Delhi,2020-06-01,2020,6,454.18,False,720
+Delhi,2020-07-01,2020,7,459.0,False,744
+Delhi,2020-08-01,2020,8,451.18,False,744
+Delhi,2020-09-01,2020,9,453.38,False,720
+Delhi,2020-10-01,2020,10,459.91,False,744
+Delhi,2020-11-01,2020,11,461.79,False,720
+Delhi,2020-12-01,2020,12,467.35,False,744
+Delhi,2021-01-01,2021,1,459.71,False,744
+Delhi,2021-02-01,2021,2,451.09,False,672
+Delhi,2021-03-01,2021,3,459.89,False,744
+Delhi,2021-04-01,2021,4,466.48,False,720
+Delhi,2021-05-01,2021,5,460.78,False,744
+Delhi,2021-06-01,2021,6,460.18,False,720
+Delhi,2021-07-01,2021,7,452.42,False,744
+Delhi,2021-08-01,2021,8,448.71,False,744
+Delhi,2021-09-01,2021,9,441.09,False,720
+Delhi,2021-10-01,2021,10,457.27,False,744
+Delhi,2021-11-01,2021,11,442.34,False,720
+Delhi,2021-12-01,2021,12,446.86,False,744
+Delhi,2022-01-01,2022,1,447.73,False,744
+Delhi,2022-02-01,2022,2,445.87,False,672
+Delhi,2022-03-01,2022,3,445.75,False,744
+Delhi,2022-04-01,2022,4,458.69,False,720
+Delhi,2022-05-01,2022,5,452.07,False,744
+Delhi,2022-06-01,2022,6,442.6,False,720
+Delhi,2022-07-01,2022,7,442.48,False,744
+Delhi,2022-08-01,2022,8,440.34,False,744
+Delhi,2022-09-01,2022,9,436.5,False,720
+Delhi,2022-10-01,2022,10,393.31,False,744
+Delhi,2022-11-01,2022,11,427.39,False,720
+Delhi,2022-12-01,2022,12,431.48,False,744
+Delhi,2023-01-01,2023,1,433.94,False,744
+Delhi,2023-02-01,2023,2,418.66,False,672
+Delhi,2023-03-01,2023,3,336.74,False,744
+Delhi,2023-04-01,2023,4,352.77,False,720
+Delhi,2023-05-01,2023,5,411.45,False,744
+Delhi,2023-06-01,2023,6,416.71,False,720
+Delhi,2023-07-01,2023,7,400.75,False,744
+Delhi,2023-08-01,2023,8,447.37,False,744
+Delhi,2023-09-01,2023,9,436.29,False,720
+Delhi,2023-10-01,2023,10,439.41,False,744
+Delhi,2023-11-01,2023,11,393.84,False,720
+Delhi,2023-12-01,2023,12,402.2,False,744
+Delhi,2024-01-01,2024,1,424.92,False,744
+Delhi,2024-02-01,2024,2,406.4,False,696
+Delhi,2024-03-01,2024,3,384.36,False,744
+Delhi,2024-04-01,2024,4,409.0,False,720
+Delhi,2024-05-01,2024,5,449.78,False,744
+Delhi,2024-06-01,2024,6,456.78,False,720
+Delhi,2024-07-01,2024,7,439.63,False,744
+Delhi,2024-08-01,2024,8,425.08,False,744
+Delhi,2024-09-01,2024,9,399.95,False,720
+Delhi,2024-10-01,2024,10,413.07,False,744
+Delhi,2024-11-01,2024,11,324.29,False,720
+Delhi,2024-12-01,2024,12,192.37,False,744
+Delhi,2025-01-01,2025,1,327.65,False,744
+Delhi,2025-02-01,2025,2,399.12,False,672
+Delhi,2025-03-01,2025,3,381.48,False,744
+Delhi,2025-04-01,2025,4,428.02,False,720
+Delhi,2025-05-01,2025,5,420.77,False,744
+Delhi,2025-06-01,2025,6,437.75,False,720
+Delhi,2025-07-01,2025,7,423.86,False,744
+Delhi,2025-08-01,2025,8,398.91,False,744
+Delhi,2025-09-01,2025,9,374.35,False,720
+Delhi,2025-10-01,2025,10,249.39,False,744
+Delhi,2025-11-01,2025,11,323.17,False,720
+Goa,2019-01-01,2019,1,,True,744
+Goa,2019-02-01,2019,2,,True,672
+Goa,2019-03-01,2019,3,,True,744
+Goa,2019-04-01,2019,4,,True,720
+Goa,2019-05-01,2019,5,,True,744
+Goa,2019-06-01,2019,6,,True,720
+Goa,2019-07-01,2019,7,,True,744
+Goa,2019-08-01,2019,8,,True,744
+Goa,2019-09-01,2019,9,,True,720
+Goa,2019-10-01,2019,10,83.33,False,744
+Goa,2019-11-01,2019,11,71.43,False,720
+Goa,2019-12-01,2019,12,71.43,False,744
+Goa,2020-01-01,2020,1,71.43,False,744
+Goa,2020-02-01,2020,2,66.67,False,696
+Goa,2020-03-01,2020,3,76.92,False,744
+Goa,2020-04-01,2020,4,66.67,False,720
+Goa,2020-05-01,2020,5,71.43,False,744
+Goa,2020-06-01,2020,6,0.0,False,720
+Goa,2020-07-01,2020,7,0.0,False,744
+Goa,2020-08-01,2020,8,0.0,False,744
+Goa,2020-09-01,2020,9,0.0,False,720
+Goa,2020-10-01,2020,10,83.33,False,744
+Goa,2020-11-01,2020,11,71.43,False,720
+Goa,2020-12-01,2020,12,71.43,False,744
+Goa,2021-01-01,2021,1,71.43,False,744
+Goa,2021-02-01,2021,2,0.0,False,672
+Goa,2021-03-01,2021,3,66.67,False,744
+Goa,2021-04-01,2021,4,66.67,False,720
+Goa,2021-05-01,2021,5,0.0,False,744
+Goa,2021-06-01,2021,6,0.0,False,720
+Goa,2021-07-01,2021,7,0.0,False,744
+Goa,2021-08-01,2021,8,90.91,False,744
+Goa,2021-09-01,2021,9,0.0,False,720
+Goa,2021-10-01,2021,10,0.0,False,744
+Goa,2021-11-01,2021,11,90.91,False,720
+Goa,2021-12-01,2021,12,44.44,False,744
+Goa,2022-01-01,2022,1,43.48,False,744
+Goa,2022-02-01,2022,2,50.76,False,672
+Goa,2022-03-01,2022,3,46.76,False,744
+Goa,2022-04-01,2022,4,47.62,False,720
+Goa,2022-05-01,2022,5,47.62,False,744
+Goa,2022-06-01,2022,6,47.62,False,720
+Goa,2022-07-01,2022,7,46.63,False,744
+Goa,2022-08-01,2022,8,46.63,False,744
+Goa,2022-09-01,2022,9,46.63,False,720
+Goa,2022-10-01,2022,10,46.63,False,744
+Goa,2022-11-01,2022,11,46.63,False,720
+Goa,2022-12-01,2022,12,46.63,False,744
+Goa,2023-01-01,2023,1,46.63,False,744
+Goa,2023-02-01,2023,2,46.63,False,672
+Goa,2023-03-01,2023,3,46.63,False,744
+Goa,2023-04-01,2023,4,46.63,False,720
+Goa,2023-05-01,2023,5,47.21,False,744
+Goa,2023-06-01,2023,6,47.21,False,720
+Goa,2023-07-01,2023,7,47.21,False,744
+Goa,2023-08-01,2023,8,47.21,False,744
+Goa,2023-09-01,2023,9,47.79,False,720
+Goa,2023-10-01,2023,10,47.79,False,744
+Goa,2023-11-01,2023,11,47.79,False,720
+Goa,2023-12-01,2023,12,47.79,False,744
+Goa,2024-01-01,2024,1,47.79,False,744
+Goa,2024-02-01,2024,2,47.79,False,696
+Goa,2024-03-01,2024,3,47.79,False,744
+Goa,2024-04-01,2024,4,47.79,False,720
+Goa,2024-05-01,2024,5,47.79,False,744
+Goa,2024-06-01,2024,6,47.79,False,720
+Goa,2024-07-01,2024,7,47.79,False,744
+Goa,2024-08-01,2024,8,47.79,False,744
+Goa,2024-09-01,2024,9,47.79,False,720
+Goa,2024-10-01,2024,10,47.79,False,744
+Goa,2024-11-01,2024,11,47.79,False,720
+Goa,2024-12-01,2024,12,47.79,False,744
+Goa,2025-01-01,2025,1,47.79,False,744
+Goa,2025-02-01,2025,2,47.79,False,672
+Goa,2025-03-01,2025,3,47.79,False,744
+Goa,2025-04-01,2025,4,47.79,False,720
+Goa,2025-05-01,2025,5,47.79,False,744
+Goa,2025-06-01,2025,6,47.79,False,720
+Goa,2025-07-01,2025,7,47.79,False,744
+Goa,2025-08-01,2025,8,47.79,False,744
+Goa,2025-09-01,2025,9,47.79,False,720
+Goa,2025-10-01,2025,10,47.79,False,744
+Goa,2025-11-01,2025,11,47.79,False,720
+Gujarat,2019-01-01,2019,1,692.31,False,744
+Gujarat,2019-02-01,2019,2,686.46,False,672
+Gujarat,2019-03-01,2019,3,683.83,False,744
+Gujarat,2019-04-01,2019,4,662.78,False,720
+Gujarat,2019-05-01,2019,5,653.79,False,744
+Gujarat,2019-06-01,2019,6,618.85,False,720
+Gujarat,2019-07-01,2019,7,564.11,False,744
+Gujarat,2019-08-01,2019,8,572.97,False,744
+Gujarat,2019-09-01,2019,9,575.67,False,720
+Gujarat,2019-10-01,2019,10,624.73,False,744
+Gujarat,2019-11-01,2019,11,635.85,False,720
+Gujarat,2019-12-01,2019,12,604.02,False,744
+Gujarat,2020-01-01,2020,1,635.11,False,744
+Gujarat,2020-02-01,2020,2,623.2,False,696
+Gujarat,2020-03-01,2020,3,582.35,False,744
+Gujarat,2020-04-01,2020,4,540.26,False,720
+Gujarat,2020-05-01,2020,5,526.27,False,744
+Gujarat,2020-06-01,2020,6,573.06,False,720
+Gujarat,2020-07-01,2020,7,588.86,False,744
+Gujarat,2020-08-01,2020,8,536.17,False,744
+Gujarat,2020-09-01,2020,9,601.54,False,720
+Gujarat,2020-10-01,2020,10,648.38,False,744
+Gujarat,2020-11-01,2020,11,628.24,False,720
+Gujarat,2020-12-01,2020,12,640.45,False,744
+Gujarat,2021-01-01,2021,1,624.36,False,744
+Gujarat,2021-02-01,2021,2,642.93,False,672
+Gujarat,2021-03-01,2021,3,607.18,False,744
+Gujarat,2021-04-01,2021,4,612.59,False,720
+Gujarat,2021-05-01,2021,5,492.9,False,744
+Gujarat,2021-06-01,2021,6,453.53,False,720
+Gujarat,2021-07-01,2021,7,464.68,False,744
+Gujarat,2021-08-01,2021,8,496.6,False,744
+Gujarat,2021-09-01,2021,9,468.4,False,720
+Gujarat,2021-10-01,2021,10,529.29,False,744
+Gujarat,2021-11-01,2021,11,504.07,False,720
+Gujarat,2021-12-01,2021,12,520.1,False,744
+Gujarat,2022-01-01,2022,1,526.81,False,744
+Gujarat,2022-02-01,2022,2,504.02,False,672
+Gujarat,2022-03-01,2022,3,533.96,False,744
+Gujarat,2022-04-01,2022,4,560.63,False,720
+Gujarat,2022-05-01,2022,5,467.97,False,744
+Gujarat,2022-06-01,2022,6,515.22,False,720
+Gujarat,2022-07-01,2022,7,417.95,False,744
+Gujarat,2022-08-01,2022,8,398.27,False,744
+Gujarat,2022-09-01,2022,9,459.0,False,720
+Gujarat,2022-10-01,2022,10,469.8,False,744
+Gujarat,2022-11-01,2022,11,561.11,False,720
+Gujarat,2022-12-01,2022,12,510.07,False,744
+Gujarat,2023-01-01,2023,1,440.37,False,744
+Gujarat,2023-02-01,2023,2,479.11,False,672
+Gujarat,2023-03-01,2023,3,474.47,False,744
+Gujarat,2023-04-01,2023,4,522.54,False,720
+Gujarat,2023-05-01,2023,5,439.61,False,744
+Gujarat,2023-06-01,2023,6,480.77,False,720
+Gujarat,2023-07-01,2023,7,476.76,False,744
+Gujarat,2023-08-01,2023,8,424.99,False,744
+Gujarat,2023-09-01,2023,9,501.58,False,720
+Gujarat,2023-10-01,2023,10,572.0,False,744
+Gujarat,2023-11-01,2023,11,535.35,False,720
+Gujarat,2023-12-01,2023,12,501.14,False,744
+Gujarat,2024-01-01,2024,1,556.03,False,744
+Gujarat,2024-02-01,2024,2,519.3,False,696
+Gujarat,2024-03-01,2024,3,508.49,False,744
+Gujarat,2024-04-01,2024,4,524.9,False,720
+Gujarat,2024-05-01,2024,5,489.45,False,744
+Gujarat,2024-06-01,2024,6,493.73,False,720
+Gujarat,2024-07-01,2024,7,483.12,False,744
+Gujarat,2024-08-01,2024,8,404.63,False,744
+Gujarat,2024-09-01,2024,9,407.34,False,720
+Gujarat,2024-10-01,2024,10,533.83,False,744
+Gujarat,2024-11-01,2024,11,539.97,False,720
+Gujarat,2024-12-01,2024,12,455.6,False,744
+Gujarat,2025-01-01,2025,1,479.02,False,744
+Gujarat,2025-02-01,2025,2,488.51,False,672
+Gujarat,2025-03-01,2025,3,448.19,False,744
+Gujarat,2025-04-01,2025,4,451.02,False,720
+Gujarat,2025-05-01,2025,5,442.48,False,744
+Gujarat,2025-06-01,2025,6,397.66,False,720
+Gujarat,2025-07-01,2025,7,365.98,False,744
+Gujarat,2025-08-01,2025,8,349.18,False,744
+Gujarat,2025-09-01,2025,9,347.7,False,720
+Gujarat,2025-10-01,2025,10,284.17,False,744
+Gujarat,2025-11-01,2025,11,348.23,False,720
+Haryana,2019-01-01,2019,1,790.6,False,744
+Haryana,2019-02-01,2019,2,783.07,False,672
+Haryana,2019-03-01,2019,3,779.35,False,744
+Haryana,2019-04-01,2019,4,784.62,False,720
+Haryana,2019-05-01,2019,5,798.94,False,744
+Haryana,2019-06-01,2019,6,803.74,False,720
+Haryana,2019-07-01,2019,7,791.96,False,744
+Haryana,2019-08-01,2019,8,782.01,False,744
+Haryana,2019-09-01,2019,9,777.29,False,720
+Haryana,2019-10-01,2019,10,779.04,False,744
+Haryana,2019-11-01,2019,11,769.07,False,720
+Haryana,2019-12-01,2019,12,739.69,False,744
+Haryana,2020-01-01,2020,1,779.98,False,744
+Haryana,2020-02-01,2020,2,790.6,False,696
+Haryana,2020-03-01,2020,3,716.52,False,744
+Haryana,2020-04-01,2020,4,556.48,False,720
+Haryana,2020-05-01,2020,5,684.05,False,744
+Haryana,2020-06-01,2020,6,733.02,False,720
+Haryana,2020-07-01,2020,7,762.58,False,744
+Haryana,2020-08-01,2020,8,684.96,False,744
+Haryana,2020-09-01,2020,9,789.28,False,720
+Haryana,2020-10-01,2020,10,777.65,False,744
+Haryana,2020-11-01,2020,11,747.5,False,720
+Haryana,2020-12-01,2020,12,782.71,False,744
+Haryana,2021-01-01,2021,1,793.8,False,744
+Haryana,2021-02-01,2021,2,775.57,False,672
+Haryana,2021-03-01,2021,3,778.98,False,744
+Haryana,2021-04-01,2021,4,772.53,False,720
+Haryana,2021-05-01,2021,5,774.77,False,744
+Haryana,2021-06-01,2021,6,793.0,False,720
+Haryana,2021-07-01,2021,7,791.99,False,744
+Haryana,2021-08-01,2021,8,788.88,False,744
+Haryana,2021-09-01,2021,9,786.38,False,720
+Haryana,2021-10-01,2021,10,781.16,False,744
+Haryana,2021-11-01,2021,11,778.79,False,720
+Haryana,2021-12-01,2021,12,784.6,False,744
+Haryana,2022-01-01,2022,1,788.56,False,744
+Haryana,2022-02-01,2022,2,778.33,False,672
+Haryana,2022-03-01,2022,3,780.82,False,744
+Haryana,2022-04-01,2022,4,785.66,False,720
+Haryana,2022-05-01,2022,5,787.62,False,744
+Haryana,2022-06-01,2022,6,789.01,False,720
+Haryana,2022-07-01,2022,7,787.83,False,744
+Haryana,2022-08-01,2022,8,788.8,False,744
+Haryana,2022-09-01,2022,9,784.76,False,720
+Haryana,2022-10-01,2022,10,789.85,False,744
+Haryana,2022-11-01,2022,11,799.05,False,720
+Haryana,2022-12-01,2022,12,794.95,False,744
+Haryana,2023-01-01,2023,1,801.12,False,744
+Haryana,2023-02-01,2023,2,792.19,False,672
+Haryana,2023-03-01,2023,3,780.75,False,744
+Haryana,2023-04-01,2023,4,784.82,False,720
+Haryana,2023-05-01,2023,5,780.86,False,744
+Haryana,2023-06-01,2023,6,781.68,False,720
+Haryana,2023-07-01,2023,7,785.92,False,744
+Haryana,2023-08-01,2023,8,788.49,False,744
+Haryana,2023-09-01,2023,9,774.04,False,720
+Haryana,2023-10-01,2023,10,774.03,False,744
+Haryana,2023-11-01,2023,11,766.23,False,720
+Haryana,2023-12-01,2023,12,774.55,False,744
+Haryana,2024-01-01,2024,1,781.93,False,744
+Haryana,2024-02-01,2024,2,768.42,False,696
+Haryana,2024-03-01,2024,3,766.42,False,744
+Haryana,2024-04-01,2024,4,774.18,False,720
+Haryana,2024-05-01,2024,5,764.89,False,744
+Haryana,2024-06-01,2024,6,767.19,False,720
+Haryana,2024-07-01,2024,7,779.89,False,744
+Haryana,2024-08-01,2024,8,776.31,False,744
+Haryana,2024-09-01,2024,9,771.92,False,720
+Haryana,2024-10-01,2024,10,766.1,False,744
+Haryana,2024-11-01,2024,11,752.04,False,720
+Haryana,2024-12-01,2024,12,761.34,False,744
+Haryana,2025-01-01,2025,1,763.06,False,744
+Haryana,2025-02-01,2025,2,757.11,False,672
+Haryana,2025-03-01,2025,3,760.08,False,744
+Haryana,2025-04-01,2025,4,760.63,False,720
+Haryana,2025-05-01,2025,5,764.31,False,744
+Haryana,2025-06-01,2025,6,760.52,False,720
+Haryana,2025-07-01,2025,7,773.35,False,744
+Haryana,2025-08-01,2025,8,767.99,False,744
+Haryana,2025-09-01,2025,9,766.43,False,720
+Haryana,2025-10-01,2025,10,748.89,False,744
+Haryana,2025-11-01,2025,11,723.98,False,720
+Himachal Pradesh,2019-01-01,2019,1,24.0,False,744
+Himachal Pradesh,2019-02-01,2019,2,24.0,False,672
+Himachal Pradesh,2019-03-01,2019,3,24.0,False,744
+Himachal Pradesh,2019-04-01,2019,4,24.0,False,720
+Himachal Pradesh,2019-05-01,2019,5,24.0,False,744
+Himachal Pradesh,2019-06-01,2019,6,24.0,False,720
+Himachal Pradesh,2019-07-01,2019,7,24.0,False,744
+Himachal Pradesh,2019-08-01,2019,8,24.0,False,744
+Himachal Pradesh,2019-09-01,2019,9,24.0,False,720
+Himachal Pradesh,2019-10-01,2019,10,24.0,False,744
+Himachal Pradesh,2019-11-01,2019,11,24.04,False,720
+Himachal Pradesh,2019-12-01,2019,12,24.03,False,744
+Himachal Pradesh,2020-01-01,2020,1,24.03,False,744
+Himachal Pradesh,2020-02-01,2020,2,24.04,False,696
+Himachal Pradesh,2020-03-01,2020,3,24.04,False,744
+Himachal Pradesh,2020-04-01,2020,4,24.03,False,720
+Himachal Pradesh,2020-05-01,2020,5,24.02,False,744
+Himachal Pradesh,2020-06-01,2020,6,24.01,False,720
+Himachal Pradesh,2020-07-01,2020,7,24.01,False,744
+Himachal Pradesh,2020-08-01,2020,8,24.01,False,744
+Himachal Pradesh,2020-09-01,2020,9,24.01,False,720
+Himachal Pradesh,2020-10-01,2020,10,24.03,False,744
+Himachal Pradesh,2020-11-01,2020,11,24.06,False,720
+Himachal Pradesh,2020-12-01,2020,12,24.05,False,744
+Himachal Pradesh,2021-01-01,2021,1,24.05,False,744
+Himachal Pradesh,2021-02-01,2021,2,24.06,False,672
+Himachal Pradesh,2021-03-01,2021,3,24.06,False,744
+Himachal Pradesh,2021-04-01,2021,4,24.06,False,720
+Himachal Pradesh,2021-05-01,2021,5,24.03,False,744
+Himachal Pradesh,2021-06-01,2021,6,24.02,False,720
+Himachal Pradesh,2021-07-01,2021,7,24.02,False,744
+Himachal Pradesh,2021-08-01,2021,8,24.01,False,744
+Himachal Pradesh,2021-09-01,2021,9,24.02,False,720
+Himachal Pradesh,2021-10-01,2021,10,24.03,False,744
+Himachal Pradesh,2021-11-01,2021,11,24.06,False,720
+Himachal Pradesh,2021-12-01,2021,12,24.07,False,744
+Himachal Pradesh,2022-01-01,2022,1,24.06,False,744
+Himachal Pradesh,2022-02-01,2022,2,24.05,False,672
+Himachal Pradesh,2022-03-01,2022,3,24.05,False,744
+Himachal Pradesh,2022-04-01,2022,4,24.06,False,720
+Himachal Pradesh,2022-05-01,2022,5,24.03,False,744
+Himachal Pradesh,2022-06-01,2022,6,24.03,False,720
+Himachal Pradesh,2022-07-01,2022,7,24.02,False,744
+Himachal Pradesh,2022-08-01,2022,8,24.02,False,744
+Himachal Pradesh,2022-09-01,2022,9,24.03,False,720
+Himachal Pradesh,2022-10-01,2022,10,24.03,False,744
+Himachal Pradesh,2022-11-01,2022,11,24.05,False,720
+Himachal Pradesh,2022-12-01,2022,12,24.05,False,744
+Himachal Pradesh,2023-01-01,2023,1,24.07,False,744
+Himachal Pradesh,2023-02-01,2023,2,24.06,False,672
+Himachal Pradesh,2023-03-01,2023,3,24.07,False,744
+Himachal Pradesh,2023-04-01,2023,4,24.06,False,720
+Himachal Pradesh,2023-05-01,2023,5,24.04,False,744
+Himachal Pradesh,2023-06-01,2023,6,24.03,False,720
+Himachal Pradesh,2023-07-01,2023,7,24.02,False,744
+Himachal Pradesh,2023-08-01,2023,8,24.01,False,744
+Himachal Pradesh,2023-09-01,2023,9,24.02,False,720
+Himachal Pradesh,2023-10-01,2023,10,24.04,False,744
+Himachal Pradesh,2023-11-01,2023,11,24.08,False,720
+Himachal Pradesh,2023-12-01,2023,12,24.07,False,744
+Himachal Pradesh,2024-01-01,2024,1,24.08,False,744
+Himachal Pradesh,2024-02-01,2024,2,24.08,False,696
+Himachal Pradesh,2024-03-01,2024,3,24.08,False,744
+Himachal Pradesh,2024-04-01,2024,4,24.07,False,720
+Himachal Pradesh,2024-05-01,2024,5,24.04,False,744
+Himachal Pradesh,2024-06-01,2024,6,24.03,False,720
+Himachal Pradesh,2024-07-01,2024,7,24.03,False,744
+Himachal Pradesh,2024-08-01,2024,8,24.03,False,744
+Himachal Pradesh,2024-09-01,2024,9,24.03,False,720
+Himachal Pradesh,2024-10-01,2024,10,24.06,False,744
+Himachal Pradesh,2024-11-01,2024,11,24.13,False,720
+Himachal Pradesh,2024-12-01,2024,12,24.13,False,744
+Himachal Pradesh,2025-01-01,2025,1,24.16,False,744
+Himachal Pradesh,2025-02-01,2025,2,24.29,False,672
+Himachal Pradesh,2025-03-01,2025,3,24.23,False,744
+Himachal Pradesh,2025-04-01,2025,4,24.18,False,720
+Himachal Pradesh,2025-05-01,2025,5,24.1,False,744
+Himachal Pradesh,2025-06-01,2025,6,24.08,False,720
+Himachal Pradesh,2025-07-01,2025,7,24.06,False,744
+Himachal Pradesh,2025-08-01,2025,8,24.04,False,744
+Himachal Pradesh,2025-09-01,2025,9,24.04,False,720
+Himachal Pradesh,2025-10-01,2025,10,24.08,False,744
+Himachal Pradesh,2025-11-01,2025,11,24.2,False,720
+Jammu and Kashmir,2019-01-01,2019,1,24.0,False,744
+Jammu and Kashmir,2019-02-01,2019,2,24.0,False,672
+Jammu and Kashmir,2019-03-01,2019,3,24.0,False,744
+Jammu and Kashmir,2019-04-01,2019,4,24.0,False,720
+Jammu and Kashmir,2019-05-01,2019,5,24.0,False,744
+Jammu and Kashmir,2019-06-01,2019,6,24.0,False,720
+Jammu and Kashmir,2019-07-01,2019,7,24.0,False,744
+Jammu and Kashmir,2019-08-01,2019,8,24.0,False,744
+Jammu and Kashmir,2019-09-01,2019,9,24.0,False,720
+Jammu and Kashmir,2019-10-01,2019,10,24.0,False,744
+Jammu and Kashmir,2019-11-01,2019,11,24.0,False,720
+Jammu and Kashmir,2019-12-01,2019,12,24.0,False,744
+Jammu and Kashmir,2020-01-01,2020,1,24.0,False,744
+Jammu and Kashmir,2020-02-01,2020,2,24.0,False,696
+Jammu and Kashmir,2020-03-01,2020,3,24.0,False,744
+Jammu and Kashmir,2020-04-01,2020,4,24.0,False,720
+Jammu and Kashmir,2020-05-01,2020,5,24.0,False,744
+Jammu and Kashmir,2020-06-01,2020,6,24.0,False,720
+Jammu and Kashmir,2020-07-01,2020,7,24.01,False,744
+Jammu and Kashmir,2020-08-01,2020,8,24.01,False,744
+Jammu and Kashmir,2020-09-01,2020,9,24.01,False,720
+Jammu and Kashmir,2020-10-01,2020,10,24.0,False,744
+Jammu and Kashmir,2020-11-01,2020,11,24.05,False,720
+Jammu and Kashmir,2020-12-01,2020,12,24.04,False,744
+Jammu and Kashmir,2021-01-01,2021,1,24.04,False,744
+Jammu and Kashmir,2021-02-01,2021,2,24.05,False,672
+Jammu and Kashmir,2021-03-01,2021,3,24.04,False,744
+Jammu and Kashmir,2021-04-01,2021,4,24.03,False,720
+Jammu and Kashmir,2021-05-01,2021,5,24.0,False,744
+Jammu and Kashmir,2021-06-01,2021,6,24.0,False,720
+Jammu and Kashmir,2021-07-01,2021,7,24.0,False,744
+Jammu and Kashmir,2021-08-01,2021,8,24.0,False,744
+Jammu and Kashmir,2021-09-01,2021,9,24.0,False,720
+Jammu and Kashmir,2021-10-01,2021,10,24.0,False,744
+Jammu and Kashmir,2021-11-01,2021,11,24.01,False,720
+Jammu and Kashmir,2021-12-01,2021,12,23.99,False,744
+Jammu and Kashmir,2022-01-01,2022,1,24.0,False,744
+Jammu and Kashmir,2022-02-01,2022,2,24.01,False,672
+Jammu and Kashmir,2022-03-01,2022,3,24.0,False,744
+Jammu and Kashmir,2022-04-01,2022,4,24.0,False,720
+Jammu and Kashmir,2022-05-01,2022,5,24.0,False,744
+Jammu and Kashmir,2022-06-01,2022,6,24.0,False,720
+Jammu and Kashmir,2022-07-01,2022,7,24.0,False,744
+Jammu and Kashmir,2022-08-01,2022,8,24.0,False,744
+Jammu and Kashmir,2022-09-01,2022,9,24.0,False,720
+Jammu and Kashmir,2022-10-01,2022,10,24.0,False,744
+Jammu and Kashmir,2022-11-01,2022,11,24.0,False,720
+Jammu and Kashmir,2022-12-01,2022,12,23.99,False,744
+Jammu and Kashmir,2023-01-01,2023,1,23.99,False,744
+Jammu and Kashmir,2023-02-01,2023,2,24.0,False,672
+Jammu and Kashmir,2023-03-01,2023,3,24.0,False,744
+Jammu and Kashmir,2023-04-01,2023,4,24.0,False,720
+Jammu and Kashmir,2023-05-01,2023,5,24.0,False,744
+Jammu and Kashmir,2023-06-01,2023,6,24.0,False,720
+Jammu and Kashmir,2023-07-01,2023,7,24.0,False,744
+Jammu and Kashmir,2023-08-01,2023,8,24.0,False,744
+Jammu and Kashmir,2023-09-01,2023,9,24.0,False,720
+Jammu and Kashmir,2023-10-01,2023,10,24.0,False,744
+Jammu and Kashmir,2023-11-01,2023,11,24.01,False,720
+Jammu and Kashmir,2023-12-01,2023,12,23.99,False,744
+Jammu and Kashmir,2024-01-01,2024,1,24.01,False,744
+Jammu and Kashmir,2024-02-01,2024,2,23.99,False,696
+Jammu and Kashmir,2024-03-01,2024,3,24.0,False,744
+Jammu and Kashmir,2024-04-01,2024,4,24.0,False,720
+Jammu and Kashmir,2024-05-01,2024,5,24.0,False,744
+Jammu and Kashmir,2024-06-01,2024,6,24.0,False,720
+Jammu and Kashmir,2024-07-01,2024,7,24.0,False,744
+Jammu and Kashmir,2024-08-01,2024,8,24.0,False,744
+Jammu and Kashmir,2024-09-01,2024,9,24.0,False,720
+Jammu and Kashmir,2024-10-01,2024,10,24.0,False,744
+Jammu and Kashmir,2024-11-01,2024,11,24.0,False,720
+Jammu and Kashmir,2024-12-01,2024,12,23.99,False,744
+Jammu and Kashmir,2025-01-01,2025,1,23.99,False,744
+Jammu and Kashmir,2025-02-01,2025,2,24.01,False,672
+Jammu and Kashmir,2025-03-01,2025,3,24.01,False,744
+Jammu and Kashmir,2025-04-01,2025,4,24.0,False,720
+Jammu and Kashmir,2025-05-01,2025,5,24.0,False,744
+Jammu and Kashmir,2025-06-01,2025,6,24.0,False,720
+Jammu and Kashmir,2025-07-01,2025,7,24.0,False,744
+Jammu and Kashmir,2025-08-01,2025,8,24.0,False,744
+Jammu and Kashmir,2025-09-01,2025,9,24.0,False,720
+Jammu and Kashmir,2025-10-01,2025,10,24.0,False,744
+Jammu and Kashmir,2025-11-01,2025,11,24.0,False,720
+Jharkhand,2019-01-01,2019,1,819.44,False,744
+Jharkhand,2019-02-01,2019,2,819.41,False,672
+Jharkhand,2019-03-01,2019,3,817.48,False,744
+Jharkhand,2019-04-01,2019,4,819.35,False,720
+Jharkhand,2019-05-01,2019,5,819.39,False,744
+Jharkhand,2019-06-01,2019,6,819.48,False,720
+Jharkhand,2019-07-01,2019,7,817.67,False,744
+Jharkhand,2019-08-01,2019,8,810.21,False,744
+Jharkhand,2019-09-01,2019,9,810.66,False,720
+Jharkhand,2019-10-01,2019,10,797.14,False,744
+Jharkhand,2019-11-01,2019,11,815.47,False,720
+Jharkhand,2019-12-01,2019,12,816.76,False,744
+Jharkhand,2020-01-01,2020,1,817.9,False,744
+Jharkhand,2020-02-01,2020,2,816.9,False,696
+Jharkhand,2020-03-01,2020,3,814.64,False,744
+Jharkhand,2020-04-01,2020,4,814.52,False,720
+Jharkhand,2020-05-01,2020,5,816.49,False,744
+Jharkhand,2020-06-01,2020,6,813.31,False,720
+Jharkhand,2020-07-01,2020,7,808.4,False,744
+Jharkhand,2020-08-01,2020,8,798.65,False,744
+Jharkhand,2020-09-01,2020,9,806.27,False,720
+Jharkhand,2020-10-01,2020,10,809.78,False,744
+Jharkhand,2020-11-01,2020,11,818.86,False,720
+Jharkhand,2020-12-01,2020,12,818.12,False,744
+Jharkhand,2021-01-01,2021,1,817.12,False,744
+Jharkhand,2021-02-01,2021,2,815.67,False,672
+Jharkhand,2021-03-01,2021,3,818.76,False,744
+Jharkhand,2021-04-01,2021,4,818.82,False,720
+Jharkhand,2021-05-01,2021,5,817.38,False,744
+Jharkhand,2021-06-01,2021,6,799.0,False,720
+Jharkhand,2021-07-01,2021,7,793.4,False,744
+Jharkhand,2021-08-01,2021,8,779.16,False,744
+Jharkhand,2021-09-01,2021,9,783.26,False,720
+Jharkhand,2021-10-01,2021,10,790.85,False,744
+Jharkhand,2021-11-01,2021,11,807.73,False,720
+Jharkhand,2021-12-01,2021,12,813.12,False,744
+Jharkhand,2022-01-01,2022,1,815.12,False,744
+Jharkhand,2022-02-01,2022,2,812.17,False,672
+Jharkhand,2022-03-01,2022,3,815.21,False,744
+Jharkhand,2022-04-01,2022,4,817.33,False,720
+Jharkhand,2022-05-01,2022,5,817.14,False,744
+Jharkhand,2022-06-01,2022,6,816.71,False,720
+Jharkhand,2022-07-01,2022,7,815.26,False,744
+Jharkhand,2022-08-01,2022,8,805.69,False,744
+Jharkhand,2022-09-01,2022,9,790.12,False,720
+Jharkhand,2022-10-01,2022,10,788.11,False,744
+Jharkhand,2022-11-01,2022,11,817.34,False,720
+Jharkhand,2022-12-01,2022,12,818.71,False,744
+Jharkhand,2023-01-01,2023,1,818.39,False,744
+Jharkhand,2023-02-01,2023,2,814.88,False,672
+Jharkhand,2023-03-01,2023,3,817.34,False,744
+Jharkhand,2023-04-01,2023,4,816.68,False,720
+Jharkhand,2023-05-01,2023,5,818.55,False,744
+Jharkhand,2023-06-01,2023,6,818.87,False,720
+Jharkhand,2023-07-01,2023,7,817.99,False,744
+Jharkhand,2023-08-01,2023,8,815.7,False,744
+Jharkhand,2023-09-01,2023,9,811.65,False,720
+Jharkhand,2023-10-01,2023,10,799.84,False,744
+Jharkhand,2023-11-01,2023,11,815.7,False,720
+Jharkhand,2023-12-01,2023,12,814.18,False,744
+Jharkhand,2024-01-01,2024,1,817.71,False,744
+Jharkhand,2024-02-01,2024,2,817.85,False,696
+Jharkhand,2024-03-01,2024,3,818.27,False,744
+Jharkhand,2024-04-01,2024,4,817.76,False,720
+Jharkhand,2024-05-01,2024,5,816.72,False,744
+Jharkhand,2024-06-01,2024,6,817.94,False,720
+Jharkhand,2024-07-01,2024,7,817.35,False,744
+Jharkhand,2024-08-01,2024,8,807.86,False,744
+Jharkhand,2024-09-01,2024,9,802.09,False,720
+Jharkhand,2024-10-01,2024,10,807.36,False,744
+Jharkhand,2024-11-01,2024,11,816.51,False,720
+Jharkhand,2024-12-01,2024,12,816.23,False,744
+Jharkhand,2025-01-01,2025,1,814.85,False,744
+Jharkhand,2025-02-01,2025,2,815.16,False,672
+Jharkhand,2025-03-01,2025,3,817.35,False,744
+Jharkhand,2025-04-01,2025,4,818.58,False,720
+Jharkhand,2025-05-01,2025,5,819.07,False,744
+Jharkhand,2025-06-01,2025,6,815.82,False,720
+Jharkhand,2025-07-01,2025,7,813.1,False,744
+Jharkhand,2025-08-01,2025,8,812.78,False,744
+Jharkhand,2025-09-01,2025,9,812.77,False,720
+Jharkhand,2025-10-01,2025,10,813.75,False,744
+Jharkhand,2025-11-01,2025,11,817.25,False,720
+Karnataka,2019-01-01,2019,1,373.57,False,744
+Karnataka,2019-02-01,2019,2,380.66,False,672
+Karnataka,2019-03-01,2019,3,464.18,False,744
+Karnataka,2019-04-01,2019,4,420.06,False,720
+Karnataka,2019-05-01,2019,5,367.83,False,744
+Karnataka,2019-06-01,2019,6,315.5,False,720
+Karnataka,2019-07-01,2019,7,259.4,False,744
+Karnataka,2019-08-01,2019,8,167.81,False,744
+Karnataka,2019-09-01,2019,9,166.51,False,720
+Karnataka,2019-10-01,2019,10,209.23,False,744
+Karnataka,2019-11-01,2019,11,251.33,False,720
+Karnataka,2019-12-01,2019,12,284.41,False,744
+Karnataka,2020-01-01,2020,1,334.29,False,744
+Karnataka,2020-02-01,2020,2,350.12,False,696
+Karnataka,2020-03-01,2020,3,384.89,False,744
+Karnataka,2020-04-01,2020,4,313.92,False,720
+Karnataka,2020-05-01,2020,5,258.16,False,744
+Karnataka,2020-06-01,2020,6,123.16,False,720
+Karnataka,2020-07-01,2020,7,133.19,False,744
+Karnataka,2020-08-01,2020,8,75.5,False,744
+Karnataka,2020-09-01,2020,9,154.23,False,720
+Karnataka,2020-10-01,2020,10,187.93,False,744
+Karnataka,2020-11-01,2020,11,229.37,False,720
+Karnataka,2020-12-01,2020,12,317.04,False,744
+Karnataka,2021-01-01,2021,1,403.65,False,744
+Karnataka,2021-02-01,2021,2,397.31,False,672
+Karnataka,2021-03-01,2021,3,428.73,False,744
+Karnataka,2021-04-01,2021,4,433.66,False,720
+Karnataka,2021-05-01,2021,5,248.15,False,744
+Karnataka,2021-06-01,2021,6,183.19,False,720
+Karnataka,2021-07-01,2021,7,246.12,False,744
+Karnataka,2021-08-01,2021,8,336.49,False,744
+Karnataka,2021-09-01,2021,9,291.3,False,720
+Karnataka,2021-10-01,2021,10,373.02,False,744
+Karnataka,2021-11-01,2021,11,318.54,False,720
+Karnataka,2021-12-01,2021,12,357.93,False,744
+Karnataka,2022-01-01,2022,1,382.19,False,744
+Karnataka,2022-02-01,2022,2,375.9,False,672
+Karnataka,2022-03-01,2022,3,403.63,False,744
+Karnataka,2022-04-01,2022,4,424.43,False,720
+Karnataka,2022-05-01,2022,5,382.62,False,744
+Karnataka,2022-06-01,2022,6,410.28,False,720
+Karnataka,2022-07-01,2022,7,262.27,False,744
+Karnataka,2022-08-01,2022,8,269.4,False,744
+Karnataka,2022-09-01,2022,9,310.12,False,720
+Karnataka,2022-10-01,2022,10,254.54,False,744
+Karnataka,2022-11-01,2022,11,349.04,False,720
+Karnataka,2022-12-01,2022,12,357.22,False,744
+Karnataka,2023-01-01,2023,1,398.07,False,744
+Karnataka,2023-02-01,2023,2,422.54,False,672
+Karnataka,2023-03-01,2023,3,410.35,False,744
+Karnataka,2023-04-01,2023,4,427.9,False,720
+Karnataka,2023-05-01,2023,5,422.54,False,744
+Karnataka,2023-06-01,2023,6,417.43,False,720
+Karnataka,2023-07-01,2023,7,315.29,False,744
+Karnataka,2023-08-01,2023,8,322.74,False,744
+Karnataka,2023-09-01,2023,9,393.42,False,720
+Karnataka,2023-10-01,2023,10,461.97,False,744
+Karnataka,2023-11-01,2023,11,443.41,False,720
+Karnataka,2023-12-01,2023,12,438.27,False,744
+Karnataka,2024-01-01,2024,1,468.91,False,744
+Karnataka,2024-02-01,2024,2,449.54,False,696
+Karnataka,2024-03-01,2024,3,468.52,False,744
+Karnataka,2024-04-01,2024,4,482.56,False,720
+Karnataka,2024-05-01,2024,5,439.63,False,744
+Karnataka,2024-06-01,2024,6,411.33,False,720
+Karnataka,2024-07-01,2024,7,313.17,False,744
+Karnataka,2024-08-01,2024,8,312.36,False,744
+Karnataka,2024-09-01,2024,9,277.98,False,720
+Karnataka,2024-10-01,2024,10,366.13,False,744
+Karnataka,2024-11-01,2024,11,353.95,False,720
+Karnataka,2024-12-01,2024,12,413.15,False,744
+Karnataka,2025-01-01,2025,1,398.82,False,744
+Karnataka,2025-02-01,2025,2,414.87,False,672
+Karnataka,2025-03-01,2025,3,434.13,False,744
+Karnataka,2025-04-01,2025,4,426.0,False,720
+Karnataka,2025-05-01,2025,5,364.92,False,744
+Karnataka,2025-06-01,2025,6,252.32,False,720
+Karnataka,2025-07-01,2025,7,247.33,False,744
+Karnataka,2025-08-01,2025,8,261.48,False,744
+Karnataka,2025-09-01,2025,9,293.28,False,720
+Karnataka,2025-10-01,2025,10,360.9,False,744
+Karnataka,2025-11-01,2025,11,391.72,False,720
+Kerala,2019-01-01,2019,1,24.51,False,744
+Kerala,2019-02-01,2019,2,25.49,False,672
+Kerala,2019-03-01,2019,3,27.23,False,744
+Kerala,2019-04-01,2019,4,29.9,False,720
+Kerala,2019-05-01,2019,5,30.02,False,744
+Kerala,2019-06-01,2019,6,24.18,False,720
+Kerala,2019-07-01,2019,7,24.18,False,744
+Kerala,2019-08-01,2019,8,24.08,False,744
+Kerala,2019-09-01,2019,9,25.63,False,720
+Kerala,2019-10-01,2019,10,25.7,False,744
+Kerala,2019-11-01,2019,11,25.04,False,720
+Kerala,2019-12-01,2019,12,24.93,False,744
+Kerala,2020-01-01,2020,1,24.5,False,744
+Kerala,2020-02-01,2020,2,24.51,False,696
+Kerala,2020-03-01,2020,3,24.7,False,744
+Kerala,2020-04-01,2020,4,25.13,False,720
+Kerala,2020-05-01,2020,5,25.46,False,744
+Kerala,2020-06-01,2020,6,25.59,False,720
+Kerala,2020-07-01,2020,7,26.31,False,744
+Kerala,2020-08-01,2020,8,25.83,False,744
+Kerala,2020-09-01,2020,9,25.6,False,720
+Kerala,2020-10-01,2020,10,25.72,False,744
+Kerala,2020-11-01,2020,11,26.49,False,720
+Kerala,2020-12-01,2020,12,29.96,False,744
+Kerala,2021-01-01,2021,1,31.43,False,744
+Kerala,2021-02-01,2021,2,25.85,False,672
+Kerala,2021-03-01,2021,3,82.56,False,744
+Kerala,2021-04-01,2021,4,26.28,False,720
+Kerala,2021-05-01,2021,5,25.89,False,744
+Kerala,2021-06-01,2021,6,25.94,False,720
+Kerala,2021-07-01,2021,7,25.31,False,744
+Kerala,2021-08-01,2021,8,25.34,False,744
+Kerala,2021-09-01,2021,9,25.88,False,720
+Kerala,2021-10-01,2021,10,25.48,False,744
+Kerala,2021-11-01,2021,11,25.36,False,720
+Kerala,2021-12-01,2021,12,26.07,False,744
+Kerala,2022-01-01,2022,1,26.74,False,744
+Kerala,2022-02-01,2022,2,26.62,False,672
+Kerala,2022-03-01,2022,3,26.22,False,744
+Kerala,2022-04-01,2022,4,26.07,False,720
+Kerala,2022-05-01,2022,5,26.46,False,744
+Kerala,2022-06-01,2022,6,27.51,False,720
+Kerala,2022-07-01,2022,7,27.37,False,744
+Kerala,2022-08-01,2022,8,25.33,False,744
+Kerala,2022-09-01,2022,9,25.83,False,720
+Kerala,2022-10-01,2022,10,26.7,False,744
+Kerala,2022-11-01,2022,11,26.67,False,720
+Kerala,2022-12-01,2022,12,28.63,False,744
+Kerala,2023-01-01,2023,1,31.32,False,744
+Kerala,2023-02-01,2023,2,28.39,False,672
+Kerala,2023-03-01,2023,3,30.36,False,744
+Kerala,2023-04-01,2023,4,29.43,False,720
+Kerala,2023-05-01,2023,5,28.45,False,744
+Kerala,2023-06-01,2023,6,29.72,False,720
+Kerala,2023-07-01,2023,7,28.29,False,744
+Kerala,2023-08-01,2023,8,27.05,False,744
+Kerala,2023-09-01,2023,9,31.23,False,720
+Kerala,2023-10-01,2023,10,29.32,False,744
+Kerala,2023-11-01,2023,11,31.31,False,720
+Kerala,2023-12-01,2023,12,31.2,False,744
+Kerala,2024-01-01,2024,1,30.85,False,744
+Kerala,2024-02-01,2024,2,30.88,False,696
+Kerala,2024-03-01,2024,3,30.69,False,744
+Kerala,2024-04-01,2024,4,32.52,False,720
+Kerala,2024-05-01,2024,5,30.45,False,744
+Kerala,2024-06-01,2024,6,29.17,False,720
+Kerala,2024-07-01,2024,7,26.05,False,744
+Kerala,2024-08-01,2024,8,26.17,False,744
+Kerala,2024-09-01,2024,9,27.14,False,720
+Kerala,2024-10-01,2024,10,28.65,False,744
+Kerala,2024-11-01,2024,11,28.95,False,720
+Kerala,2024-12-01,2024,12,29.96,False,744
+Kerala,2025-01-01,2025,1,30.06,False,744
+Kerala,2025-02-01,2025,2,30.26,False,672
+Kerala,2025-03-01,2025,3,30.12,False,744
+Kerala,2025-04-01,2025,4,30.6,False,720
+Kerala,2025-05-01,2025,5,28.42,False,744
+Kerala,2025-06-01,2025,6,26.6,False,720
+Kerala,2025-07-01,2025,7,26.22,False,744
+Kerala,2025-08-01,2025,8,26.38,False,744
+Kerala,2025-09-01,2025,9,27.61,False,720
+Kerala,2025-10-01,2025,10,27.83,False,744
+Kerala,2025-11-01,2025,11,29.48,False,720
+Ladakh,2021-07-01,2021,7,23.96,False,744
+Ladakh,2021-08-01,2021,8,23.94,False,744
+Ladakh,2021-09-01,2021,9,24.07,False,720
+Ladakh,2021-10-01,2021,10,23.99,False,744
+Ladakh,2021-11-01,2021,11,23.97,False,720
+Ladakh,2021-12-01,2021,12,24.14,False,744
+Ladakh,2022-01-01,2022,1,24.31,False,744
+Ladakh,2022-02-01,2022,2,24.23,False,672
+Ladakh,2022-03-01,2022,3,24.25,False,744
+Ladakh,2022-04-01,2022,4,24.12,False,720
+Ladakh,2022-05-01,2022,5,23.96,False,744
+Ladakh,2022-06-01,2022,6,24.04,False,720
+Ladakh,2022-07-01,2022,7,23.92,False,744
+Ladakh,2022-08-01,2022,8,24.06,False,744
+Ladakh,2022-09-01,2022,9,24.0,False,720
+Ladakh,2022-10-01,2022,10,23.95,False,744
+Ladakh,2022-11-01,2022,11,24.09,False,720
+Ladakh,2022-12-01,2022,12,24.13,False,744
+Ladakh,2023-01-01,2023,1,24.3,False,744
+Ladakh,2023-02-01,2023,2,23.91,False,672
+Ladakh,2023-03-01,2023,3,23.78,False,744
+Ladakh,2023-04-01,2023,4,23.7,False,720
+Ladakh,2023-05-01,2023,5,23.81,False,744
+Ladakh,2023-06-01,2023,6,23.93,False,720
+Ladakh,2023-07-01,2023,7,24.05,False,744
+Ladakh,2023-08-01,2023,8,24.07,False,744
+Ladakh,2023-09-01,2023,9,23.98,False,720
+Ladakh,2023-10-01,2023,10,24.0,False,744
+Ladakh,2023-11-01,2023,11,24.01,False,720
+Ladakh,2023-12-01,2023,12,23.89,False,744
+Ladakh,2024-01-01,2024,1,24.32,False,744
+Ladakh,2024-02-01,2024,2,23.95,False,696
+Ladakh,2024-03-01,2024,3,24.0,False,744
+Ladakh,2024-04-01,2024,4,24.18,False,720
+Ladakh,2024-05-01,2024,5,24.01,False,744
+Ladakh,2024-06-01,2024,6,24.01,False,720
+Ladakh,2024-07-01,2024,7,23.94,False,744
+Ladakh,2024-08-01,2024,8,23.92,False,744
+Ladakh,2024-09-01,2024,9,24.08,False,720
+Ladakh,2024-10-01,2024,10,23.95,False,744
+Ladakh,2024-11-01,2024,11,24.12,False,720
+Ladakh,2024-12-01,2024,12,23.7,False,744
+Ladakh,2025-01-01,2025,1,23.66,False,744
+Ladakh,2025-02-01,2025,2,23.65,False,672
+Ladakh,2025-03-01,2025,3,23.97,False,744
+Ladakh,2025-04-01,2025,4,24.16,False,720
+Ladakh,2025-05-01,2025,5,23.99,False,744
+Ladakh,2025-06-01,2025,6,24.07,False,720
+Ladakh,2025-07-01,2025,7,24.07,False,744
+Ladakh,2025-08-01,2025,8,23.95,False,744
+Ladakh,2025-09-01,2025,9,24.06,False,720
+Ladakh,2025-10-01,2025,10,24.01,False,744
+Ladakh,2025-11-01,2025,11,24.03,False,720
+Lakshadweep,2019-01-01,2019,1,0.0,False,744
+Lakshadweep,2019-02-01,2019,2,,True,672
+Lakshadweep,2019-03-01,2019,3,0.0,False,744
+Lakshadweep,2019-04-01,2019,4,0.0,False,720
+Lakshadweep,2019-05-01,2019,5,0.0,False,744
+Lakshadweep,2019-06-01,2019,6,0.0,False,720
+Lakshadweep,2019-07-01,2019,7,0.0,False,744
+Lakshadweep,2019-08-01,2019,8,0.0,False,744
+Lakshadweep,2019-09-01,2019,9,0.0,False,720
+Lakshadweep,2019-10-01,2019,10,0.0,False,744
+Lakshadweep,2019-11-01,2019,11,0.0,False,720
+Lakshadweep,2019-12-01,2019,12,0.0,False,744
+Lakshadweep,2020-01-01,2020,1,0.0,False,744
+Lakshadweep,2020-02-01,2020,2,0.0,False,696
+Lakshadweep,2020-03-01,2020,3,0.0,False,744
+Lakshadweep,2020-04-01,2020,4,0.0,False,720
+Lakshadweep,2020-05-01,2020,5,0.0,False,744
+Lakshadweep,2020-06-01,2020,6,0.0,False,720
+Lakshadweep,2020-07-01,2020,7,0.0,False,744
+Lakshadweep,2020-08-01,2020,8,0.0,False,744
+Lakshadweep,2020-09-01,2020,9,0.0,False,720
+Lakshadweep,2020-10-01,2020,10,0.0,False,744
+Lakshadweep,2020-11-01,2020,11,0.0,False,720
+Lakshadweep,2020-12-01,2020,12,0.0,False,744
+Lakshadweep,2021-01-01,2021,1,0.0,False,744
+Lakshadweep,2021-02-01,2021,2,0.0,False,672
+Lakshadweep,2021-03-01,2021,3,0.0,False,744
+Lakshadweep,2021-04-01,2021,4,0.0,False,720
+Lakshadweep,2021-05-01,2021,5,0.0,False,744
+Lakshadweep,2021-06-01,2021,6,0.0,False,720
+Lakshadweep,2021-07-01,2021,7,0.0,False,744
+Lakshadweep,2021-08-01,2021,8,0.0,False,744
+Lakshadweep,2021-09-01,2021,9,0.0,False,720
+Lakshadweep,2021-10-01,2021,10,0.0,False,744
+Lakshadweep,2021-11-01,2021,11,0.0,False,720
+Lakshadweep,2021-12-01,2021,12,0.0,False,744
+Lakshadweep,2022-01-01,2022,1,0.0,False,744
+Lakshadweep,2022-02-01,2022,2,0.0,False,672
+Lakshadweep,2022-03-01,2022,3,0.0,False,744
+Lakshadweep,2022-04-01,2022,4,0.0,False,720
+Lakshadweep,2022-05-01,2022,5,0.0,False,744
+Lakshadweep,2022-06-01,2022,6,0.0,False,720
+Lakshadweep,2022-07-01,2022,7,0.0,False,744
+Lakshadweep,2022-08-01,2022,8,0.0,False,744
+Lakshadweep,2022-09-01,2022,9,0.0,False,720
+Lakshadweep,2022-10-01,2022,10,0.0,False,744
+Lakshadweep,2022-11-01,2022,11,0.0,False,720
+Lakshadweep,2022-12-01,2022,12,0.0,False,744
+Lakshadweep,2023-01-01,2023,1,819.13,False,744
+Lakshadweep,2023-02-01,2023,2,817.99,False,672
+Lakshadweep,2023-03-01,2023,3,818.67,False,744
+Lakshadweep,2023-04-01,2023,4,818.65,False,720
+Lakshadweep,2023-05-01,2023,5,818.34,False,744
+Lakshadweep,2023-06-01,2023,6,817.66,False,720
+Lakshadweep,2023-07-01,2023,7,819.25,False,744
+Lakshadweep,2023-08-01,2023,8,819.37,False,744
+Lakshadweep,2023-09-01,2023,9,818.93,False,720
+Lakshadweep,2023-10-01,2023,10,817.48,False,744
+Lakshadweep,2023-11-01,2023,11,818.0,False,720
+Lakshadweep,2023-12-01,2023,12,819.19,False,744
+Lakshadweep,2024-01-01,2024,1,818.85,False,744
+Lakshadweep,2024-02-01,2024,2,819.21,False,696
+Lakshadweep,2024-03-01,2024,3,819.05,False,744
+Lakshadweep,2024-04-01,2024,4,818.18,False,720
+Lakshadweep,2024-05-01,2024,5,818.18,False,744
+Lakshadweep,2024-06-01,2024,6,818.87,False,720
+Lakshadweep,2024-07-01,2024,7,818.01,False,744
+Lakshadweep,2024-08-01,2024,8,818.53,False,744
+Lakshadweep,2024-09-01,2024,9,818.18,False,720
+Lakshadweep,2024-10-01,2024,10,817.48,False,744
+Lakshadweep,2024-11-01,2024,11,819.05,False,720
+Lakshadweep,2024-12-01,2024,12,818.02,False,744
+Lakshadweep,2025-01-01,2025,1,818.84,False,744
+Lakshadweep,2025-02-01,2025,2,818.88,False,672
+Lakshadweep,2025-03-01,2025,3,818.32,False,744
+Lakshadweep,2025-04-01,2025,4,819.2,False,720
+Lakshadweep,2025-05-01,2025,5,818.64,False,744
+Lakshadweep,2025-06-01,2025,6,818.35,False,720
+Lakshadweep,2025-07-01,2025,7,818.7,False,744
+Lakshadweep,2025-08-01,2025,8,817.46,False,744
+Lakshadweep,2025-09-01,2025,9,818.68,False,720
+Lakshadweep,2025-10-01,2025,10,818.52,False,744
+Lakshadweep,2025-11-01,2025,11,819.05,False,720
+Madhya Pradesh,2019-01-01,2019,1,758.12,False,744
+Madhya Pradesh,2019-02-01,2019,2,750.33,False,672
+Madhya Pradesh,2019-03-01,2019,3,752.62,False,744
+Madhya Pradesh,2019-04-01,2019,4,750.28,False,720
+Madhya Pradesh,2019-05-01,2019,5,735.85,False,744
+Madhya Pradesh,2019-06-01,2019,6,746.15,False,720
+Madhya Pradesh,2019-07-01,2019,7,735.75,False,744
+Madhya Pradesh,2019-08-01,2019,8,686.46,False,744
+Madhya Pradesh,2019-09-01,2019,9,678.06,False,720
+Madhya Pradesh,2019-10-01,2019,10,705.59,False,744
+Madhya Pradesh,2019-11-01,2019,11,749.75,False,720
+Madhya Pradesh,2019-12-01,2019,12,749.35,False,744
+Madhya Pradesh,2020-01-01,2020,1,747.75,False,744
+Madhya Pradesh,2020-02-01,2020,2,748.02,False,696
+Madhya Pradesh,2020-03-01,2020,3,721.0,False,744
+Madhya Pradesh,2020-04-01,2020,4,717.78,False,720
+Madhya Pradesh,2020-05-01,2020,5,716.08,False,744
+Madhya Pradesh,2020-06-01,2020,6,710.0,False,720
+Madhya Pradesh,2020-07-01,2020,7,753.73,False,744
+Madhya Pradesh,2020-08-01,2020,8,729.05,False,744
+Madhya Pradesh,2020-09-01,2020,9,687.97,False,720
+Madhya Pradesh,2020-10-01,2020,10,745.34,False,744
+Madhya Pradesh,2020-11-01,2020,11,757.88,False,720
+Madhya Pradesh,2020-12-01,2020,12,741.8,False,744
+Madhya Pradesh,2021-01-01,2021,1,740.49,False,744
+Madhya Pradesh,2021-02-01,2021,2,746.92,False,672
+Madhya Pradesh,2021-03-01,2021,3,751.26,False,744
+Madhya Pradesh,2021-04-01,2021,4,747.2,False,720
+Madhya Pradesh,2021-05-01,2021,5,726.07,False,744
+Madhya Pradesh,2021-06-01,2021,6,717.8,False,720
+Madhya Pradesh,2021-07-01,2021,7,735.01,False,744
+Madhya Pradesh,2021-08-01,2021,8,730.43,False,744
+Madhya Pradesh,2021-09-01,2021,9,755.76,False,720
+Madhya Pradesh,2021-10-01,2021,10,752.81,False,744
+Madhya Pradesh,2021-11-01,2021,11,761.35,False,720
+Madhya Pradesh,2021-12-01,2021,12,754.14,False,744
+Madhya Pradesh,2022-01-01,2022,1,759.3,False,744
+Madhya Pradesh,2022-02-01,2022,2,752.92,False,672
+Madhya Pradesh,2022-03-01,2022,3,751.94,False,744
+Madhya Pradesh,2022-04-01,2022,4,744.85,False,720
+Madhya Pradesh,2022-05-01,2022,5,745.4,False,744
+Madhya Pradesh,2022-06-01,2022,6,753.03,False,720
+Madhya Pradesh,2022-07-01,2022,7,726.98,False,744
+Madhya Pradesh,2022-08-01,2022,8,697.49,False,744
+Madhya Pradesh,2022-09-01,2022,9,684.41,False,720
+Madhya Pradesh,2022-10-01,2022,10,703.69,False,744
+Madhya Pradesh,2022-11-01,2022,11,761.17,False,720
+Madhya Pradesh,2022-12-01,2022,12,759.75,False,744
+Madhya Pradesh,2023-01-01,2023,1,748.23,False,744
+Madhya Pradesh,2023-02-01,2023,2,732.56,False,672
+Madhya Pradesh,2023-03-01,2023,3,760.08,False,744
+Madhya Pradesh,2023-04-01,2023,4,761.12,False,720
+Madhya Pradesh,2023-05-01,2023,5,751.98,False,744
+Madhya Pradesh,2023-06-01,2023,6,732.95,False,720
+Madhya Pradesh,2023-07-01,2023,7,730.69,False,744
+Madhya Pradesh,2023-08-01,2023,8,689.5,False,744
+Madhya Pradesh,2023-09-01,2023,9,721.79,False,720
+Madhya Pradesh,2023-10-01,2023,10,744.52,False,744
+Madhya Pradesh,2023-11-01,2023,11,764.21,False,720
+Madhya Pradesh,2023-12-01,2023,12,762.2,False,744
+Madhya Pradesh,2024-01-01,2024,1,764.52,False,744
+Madhya Pradesh,2024-02-01,2024,2,743.02,False,696
+Madhya Pradesh,2024-03-01,2024,3,745.03,False,744
+Madhya Pradesh,2024-04-01,2024,4,745.57,False,720
+Madhya Pradesh,2024-05-01,2024,5,727.43,False,744
+Madhya Pradesh,2024-06-01,2024,6,740.95,False,720
+Madhya Pradesh,2024-07-01,2024,7,732.84,False,744
+Madhya Pradesh,2024-08-01,2024,8,669.28,False,744
+Madhya Pradesh,2024-09-01,2024,9,677.22,False,720
+Madhya Pradesh,2024-10-01,2024,10,726.17,False,744
+Madhya Pradesh,2024-11-01,2024,11,745.02,False,720
+Madhya Pradesh,2024-12-01,2024,12,730.38,False,744
+Madhya Pradesh,2025-01-01,2025,1,731.12,False,744
+Madhya Pradesh,2025-02-01,2025,2,729.18,False,672
+Madhya Pradesh,2025-03-01,2025,3,727.18,False,744
+Madhya Pradesh,2025-04-01,2025,4,723.2,False,720
+Madhya Pradesh,2025-05-01,2025,5,741.11,False,744
+Madhya Pradesh,2025-06-01,2025,6,724.11,False,720
+Madhya Pradesh,2025-07-01,2025,7,678.7,False,744
+Madhya Pradesh,2025-08-01,2025,8,669.41,False,744
+Madhya Pradesh,2025-09-01,2025,9,681.39,False,720
+Madhya Pradesh,2025-10-01,2025,10,699.09,False,744
+Madhya Pradesh,2025-11-01,2025,11,733.31,False,720
+Maharashtra,2019-01-01,2019,1,647.69,False,744
+Maharashtra,2019-02-01,2019,2,635.8,False,672
+Maharashtra,2019-03-01,2019,3,648.68,False,744
+Maharashtra,2019-04-01,2019,4,642.79,False,720
+Maharashtra,2019-05-01,2019,5,624.14,False,744
+Maharashtra,2019-06-01,2019,6,661.95,False,720
+Maharashtra,2019-07-01,2019,7,601.37,False,744
+Maharashtra,2019-08-01,2019,8,567.22,False,744
+Maharashtra,2019-09-01,2019,9,597.71,False,720
+Maharashtra,2019-10-01,2019,10,645.43,False,744
+Maharashtra,2019-11-01,2019,11,672.39,False,720
+Maharashtra,2019-12-01,2019,12,662.29,False,744
+Maharashtra,2020-01-01,2020,1,663.21,False,744
+Maharashtra,2020-02-01,2020,2,666.03,False,696
+Maharashtra,2020-03-01,2020,3,650.89,False,744
+Maharashtra,2020-04-01,2020,4,569.83,False,720
+Maharashtra,2020-05-01,2020,5,593.17,False,744
+Maharashtra,2020-06-01,2020,6,575.99,False,720
+Maharashtra,2020-07-01,2020,7,607.43,False,744
+Maharashtra,2020-08-01,2020,8,540.65,False,744
+Maharashtra,2020-09-01,2020,9,674.5,False,720
+Maharashtra,2020-10-01,2020,10,709.08,False,744
+Maharashtra,2020-11-01,2020,11,669.34,False,720
+Maharashtra,2020-12-01,2020,12,660.48,False,744
+Maharashtra,2021-01-01,2021,1,689.9,False,744
+Maharashtra,2021-02-01,2021,2,682.16,False,672
+Maharashtra,2021-03-01,2021,3,664.35,False,744
+Maharashtra,2021-04-01,2021,4,672.99,False,720
+Maharashtra,2021-05-01,2021,5,636.52,False,744
+Maharashtra,2021-06-01,2021,6,609.37,False,720
+Maharashtra,2021-07-01,2021,7,616.92,False,744
+Maharashtra,2021-08-01,2021,8,664.17,False,744
+Maharashtra,2021-09-01,2021,9,638.65,False,720
+Maharashtra,2021-10-01,2021,10,661.96,False,744
+Maharashtra,2021-11-01,2021,11,659.32,False,720
+Maharashtra,2021-12-01,2021,12,670.63,False,744
+Maharashtra,2022-01-01,2022,1,682.45,False,744
+Maharashtra,2022-02-01,2022,2,675.7,False,672
+Maharashtra,2022-03-01,2022,3,652.19,False,744
+Maharashtra,2022-04-01,2022,4,663.94,False,720
+Maharashtra,2022-05-01,2022,5,642.03,False,744
+Maharashtra,2022-06-01,2022,6,669.18,False,720
+Maharashtra,2022-07-01,2022,7,619.09,False,744
+Maharashtra,2022-08-01,2022,8,614.44,False,744
+Maharashtra,2022-09-01,2022,9,661.56,False,720
+Maharashtra,2022-10-01,2022,10,667.2,False,744
+Maharashtra,2022-11-01,2022,11,672.68,False,720
+Maharashtra,2022-12-01,2022,12,674.4,False,744
+Maharashtra,2023-01-01,2023,1,665.68,False,744
+Maharashtra,2023-02-01,2023,2,670.14,False,672
+Maharashtra,2023-03-01,2023,3,686.55,False,744
+Maharashtra,2023-04-01,2023,4,692.46,False,720
+Maharashtra,2023-05-01,2023,5,655.51,False,744
+Maharashtra,2023-06-01,2023,6,650.02,False,720
+Maharashtra,2023-07-01,2023,7,620.78,False,744
+Maharashtra,2023-08-01,2023,8,627.61,False,744
+Maharashtra,2023-09-01,2023,9,654.8,False,720
+Maharashtra,2023-10-01,2023,10,683.54,False,744
+Maharashtra,2023-11-01,2023,11,677.09,False,720
+Maharashtra,2023-12-01,2023,12,674.03,False,744
+Maharashtra,2024-01-01,2024,1,679.0,False,744
+Maharashtra,2024-02-01,2024,2,692.64,False,696
+Maharashtra,2024-03-01,2024,3,672.5,False,744
+Maharashtra,2024-04-01,2024,4,673.95,False,720
+Maharashtra,2024-05-01,2024,5,652.29,False,744
+Maharashtra,2024-06-01,2024,6,658.94,False,720
+Maharashtra,2024-07-01,2024,7,615.31,False,744
+Maharashtra,2024-08-01,2024,8,623.1,False,744
+Maharashtra,2024-09-01,2024,9,642.54,False,720
+Maharashtra,2024-10-01,2024,10,663.07,False,744
+Maharashtra,2024-11-01,2024,11,668.2,False,720
+Maharashtra,2024-12-01,2024,12,659.36,False,744
+Maharashtra,2025-01-01,2025,1,668.96,False,744
+Maharashtra,2025-02-01,2025,2,677.2,False,672
+Maharashtra,2025-03-01,2025,3,663.44,False,744
+Maharashtra,2025-04-01,2025,4,654.09,False,720
+Maharashtra,2025-05-01,2025,5,655.89,False,744
+Maharashtra,2025-06-01,2025,6,632.08,False,720
+Maharashtra,2025-07-01,2025,7,610.57,False,744
+Maharashtra,2025-08-01,2025,8,633.35,False,744
+Maharashtra,2025-09-01,2025,9,646.63,False,720
+Maharashtra,2025-10-01,2025,10,658.41,False,744
+Maharashtra,2025-11-01,2025,11,650.39,False,720
+Manipur,2019-01-01,2019,1,24.17,False,744
+Manipur,2019-02-01,2019,2,25.22,False,672
+Manipur,2019-03-01,2019,3,24.89,False,744
+Manipur,2019-04-01,2019,4,24.3,False,720
+Manipur,2019-05-01,2019,5,24.05,False,744
+Manipur,2019-06-01,2019,6,23.97,False,720
+Manipur,2019-07-01,2019,7,24.23,False,744
+Manipur,2019-08-01,2019,8,24.18,False,744
+Manipur,2019-09-01,2019,9,24.55,False,720
+Manipur,2019-10-01,2019,10,24.08,False,744
+Manipur,2019-11-01,2019,11,24.01,False,720
+Manipur,2019-12-01,2019,12,24.05,False,744
+Manipur,2020-01-01,2020,1,24.45,False,744
+Manipur,2020-02-01,2020,2,24.74,False,696
+Manipur,2020-03-01,2020,3,24.72,False,744
+Manipur,2020-04-01,2020,4,24.94,False,720
+Manipur,2020-05-01,2020,5,25.09,False,744
+Manipur,2020-06-01,2020,6,24.21,False,720
+Manipur,2020-07-01,2020,7,24.05,False,744
+Manipur,2020-08-01,2020,8,24.32,False,744
+Manipur,2020-09-01,2020,9,24.15,False,720
+Manipur,2020-10-01,2020,10,24.05,False,744
+Manipur,2020-11-01,2020,11,24.38,False,720
+Manipur,2020-12-01,2020,12,24.4,False,744
+Manipur,2021-01-01,2021,1,24.48,False,744
+Manipur,2021-02-01,2021,2,24.29,False,672
+Manipur,2021-03-01,2021,3,24.32,False,744
+Manipur,2021-04-01,2021,4,24.35,False,720
+Manipur,2021-05-01,2021,5,24.3,False,744
+Manipur,2021-06-01,2021,6,24.2,False,720
+Manipur,2021-07-01,2021,7,24.21,False,744
+Manipur,2021-08-01,2021,8,24.31,False,744
+Manipur,2021-09-01,2021,9,24.19,False,720
+Manipur,2021-10-01,2021,10,24.12,False,744
+Manipur,2021-11-01,2021,11,24.46,False,720
+Manipur,2021-12-01,2021,12,24.41,False,744
+Manipur,2022-01-01,2022,1,24.23,False,744
+Manipur,2022-02-01,2022,2,24.62,False,672
+Manipur,2022-03-01,2022,3,24.61,False,744
+Manipur,2022-04-01,2022,4,25.45,False,720
+Manipur,2022-05-01,2022,5,24.19,False,744
+Manipur,2022-06-01,2022,6,24.12,False,720
+Manipur,2022-07-01,2022,7,24.13,False,744
+Manipur,2022-08-01,2022,8,24.23,False,744
+Manipur,2022-09-01,2022,9,24.42,False,720
+Manipur,2022-10-01,2022,10,24.5,False,744
+Manipur,2022-11-01,2022,11,24.38,False,720
+Manipur,2022-12-01,2022,12,24.59,False,744
+Manipur,2023-01-01,2023,1,25.19,False,744
+Manipur,2023-02-01,2023,2,25.32,False,672
+Manipur,2023-03-01,2023,3,26.34,False,744
+Manipur,2023-04-01,2023,4,26.38,False,720
+Manipur,2023-05-01,2023,5,27.34,False,744
+Manipur,2023-06-01,2023,6,27.99,False,720
+Manipur,2023-07-01,2023,7,25.4,False,744
+Manipur,2023-08-01,2023,8,24.34,False,744
+Manipur,2023-09-01,2023,9,24.16,False,720
+Manipur,2023-10-01,2023,10,24.28,False,744
+Manipur,2023-11-01,2023,11,24.53,False,720
+Manipur,2023-12-01,2023,12,24.58,False,744
+Manipur,2024-01-01,2024,1,24.46,False,744
+Manipur,2024-02-01,2024,2,24.98,False,696
+Manipur,2024-03-01,2024,3,24.96,False,744
+Manipur,2024-04-01,2024,4,24.85,False,720
+Manipur,2024-05-01,2024,5,24.42,False,744
+Manipur,2024-06-01,2024,6,24.22,False,720
+Manipur,2024-07-01,2024,7,24.22,False,744
+Manipur,2024-08-01,2024,8,24.12,False,744
+Manipur,2024-09-01,2024,9,24.13,False,720
+Manipur,2024-10-01,2024,10,24.13,False,744
+Manipur,2024-11-01,2024,11,24.25,False,720
+Manipur,2024-12-01,2024,12,24.34,False,744
+Manipur,2025-01-01,2025,1,24.28,False,744
+Manipur,2025-02-01,2025,2,24.46,False,672
+Manipur,2025-03-01,2025,3,25.37,False,744
+Manipur,2025-04-01,2025,4,26.85,False,720
+Manipur,2025-05-01,2025,5,24.65,False,744
+Manipur,2025-06-01,2025,6,24.21,False,720
+Manipur,2025-07-01,2025,7,24.14,False,744
+Manipur,2025-08-01,2025,8,24.14,False,744
+Manipur,2025-09-01,2025,9,24.22,False,720
+Manipur,2025-10-01,2025,10,24.22,False,744
+Manipur,2025-11-01,2025,11,24.22,False,720
+Meghalaya,2019-01-01,2019,1,24.05,False,744
+Meghalaya,2019-02-01,2019,2,24.09,False,672
+Meghalaya,2019-03-01,2019,3,23.89,False,744
+Meghalaya,2019-04-01,2019,4,24.03,False,720
+Meghalaya,2019-05-01,2019,5,24.0,False,744
+Meghalaya,2019-06-01,2019,6,24.01,False,720
+Meghalaya,2019-07-01,2019,7,23.98,False,744
+Meghalaya,2019-08-01,2019,8,23.97,False,744
+Meghalaya,2019-09-01,2019,9,23.99,False,720
+Meghalaya,2019-10-01,2019,10,23.96,False,744
+Meghalaya,2019-11-01,2019,11,23.99,False,720
+Meghalaya,2019-12-01,2019,12,23.99,False,744
+Meghalaya,2020-01-01,2020,1,23.92,False,744
+Meghalaya,2020-02-01,2020,2,23.99,False,696
+Meghalaya,2020-03-01,2020,3,23.99,False,744
+Meghalaya,2020-04-01,2020,4,23.98,False,720
+Meghalaya,2020-05-01,2020,5,24.06,False,744
+Meghalaya,2020-06-01,2020,6,24.0,False,720
+Meghalaya,2020-07-01,2020,7,24.03,False,744
+Meghalaya,2020-08-01,2020,8,24.03,False,744
+Meghalaya,2020-09-01,2020,9,24.0,False,720
+Meghalaya,2020-10-01,2020,10,24.0,False,744
+Meghalaya,2020-11-01,2020,11,24.0,False,720
+Meghalaya,2020-12-01,2020,12,23.98,False,744
+Meghalaya,2021-01-01,2021,1,23.94,False,744
+Meghalaya,2021-02-01,2021,2,23.98,False,672
+Meghalaya,2021-03-01,2021,3,24.07,False,744
+Meghalaya,2021-04-01,2021,4,23.96,False,720
+Meghalaya,2021-05-01,2021,5,24.08,False,744
+Meghalaya,2021-06-01,2021,6,23.98,False,720
+Meghalaya,2021-07-01,2021,7,24.0,False,744
+Meghalaya,2021-08-01,2021,8,24.02,False,744
+Meghalaya,2021-09-01,2021,9,23.97,False,720
+Meghalaya,2021-10-01,2021,10,23.97,False,744
+Meghalaya,2021-11-01,2021,11,24.09,False,720
+Meghalaya,2021-12-01,2021,12,24.06,False,744
+Meghalaya,2022-01-01,2022,1,23.94,False,744
+Meghalaya,2022-02-01,2022,2,24.04,False,672
+Meghalaya,2022-03-01,2022,3,24.08,False,744
+Meghalaya,2022-04-01,2022,4,24.02,False,720
+Meghalaya,2022-05-01,2022,5,23.96,False,744
+Meghalaya,2022-06-01,2022,6,24.02,False,720
+Meghalaya,2022-07-01,2022,7,23.99,False,744
+Meghalaya,2022-08-01,2022,8,24.0,False,744
+Meghalaya,2022-09-01,2022,9,24.03,False,720
+Meghalaya,2022-10-01,2022,10,24.04,False,744
+Meghalaya,2022-11-01,2022,11,24.07,False,720
+Meghalaya,2022-12-01,2022,12,23.89,False,744
+Meghalaya,2023-01-01,2023,1,24.15,False,744
+Meghalaya,2023-02-01,2023,2,24.03,False,672
+Meghalaya,2023-03-01,2023,3,24.11,False,744
+Meghalaya,2023-04-01,2023,4,23.92,False,720
+Meghalaya,2023-05-01,2023,5,24.08,False,744
+Meghalaya,2023-06-01,2023,6,24.04,False,720
+Meghalaya,2023-07-01,2023,7,23.98,False,744
+Meghalaya,2023-08-01,2023,8,24.01,False,744
+Meghalaya,2023-09-01,2023,9,24.03,False,720
+Meghalaya,2023-10-01,2023,10,24.02,False,744
+Meghalaya,2023-11-01,2023,11,24.01,False,720
+Meghalaya,2023-12-01,2023,12,23.93,False,744
+Meghalaya,2024-01-01,2024,1,23.97,False,744
+Meghalaya,2024-02-01,2024,2,23.97,False,696
+Meghalaya,2024-03-01,2024,3,24.16,False,744
+Meghalaya,2024-04-01,2024,4,24.04,False,720
+Meghalaya,2024-05-01,2024,5,24.03,False,744
+Meghalaya,2024-06-01,2024,6,24.03,False,720
+Meghalaya,2024-07-01,2024,7,23.99,False,744
+Meghalaya,2024-08-01,2024,8,24.01,False,744
+Meghalaya,2024-09-01,2024,9,23.97,False,720
+Meghalaya,2024-10-01,2024,10,23.99,False,744
+Meghalaya,2024-11-01,2024,11,23.97,False,720
+Meghalaya,2024-12-01,2024,12,23.93,False,744
+Meghalaya,2025-01-01,2025,1,24.06,False,744
+Meghalaya,2025-02-01,2025,2,24.12,False,672
+Meghalaya,2025-03-01,2025,3,23.97,False,744
+Meghalaya,2025-04-01,2025,4,23.99,False,720
+Meghalaya,2025-05-01,2025,5,24.03,False,744
+Meghalaya,2025-06-01,2025,6,24.01,False,720
+Meghalaya,2025-07-01,2025,7,23.97,False,744
+Meghalaya,2025-08-01,2025,8,24.01,False,744
+Meghalaya,2025-09-01,2025,9,24.04,False,720
+Meghalaya,2025-10-01,2025,10,23.95,False,744
+Meghalaya,2025-11-01,2025,11,24.09,False,720
+Mizoram,2019-01-01,2019,1,23.91,False,744
+Mizoram,2019-02-01,2019,2,24.11,False,672
+Mizoram,2019-03-01,2019,3,23.81,False,744
+Mizoram,2019-04-01,2019,4,23.26,False,720
+Mizoram,2019-05-01,2019,5,24.42,False,744
+Mizoram,2019-06-01,2019,6,23.89,False,720
+Mizoram,2019-07-01,2019,7,23.99,False,744
+Mizoram,2019-08-01,2019,8,23.96,False,744
+Mizoram,2019-09-01,2019,9,24.36,False,720
+Mizoram,2019-10-01,2019,10,24.1,False,744
+Mizoram,2019-11-01,2019,11,23.94,False,720
+Mizoram,2019-12-01,2019,12,24.03,False,744
+Mizoram,2020-01-01,2020,1,24.19,False,744
+Mizoram,2020-02-01,2020,2,23.76,False,696
+Mizoram,2020-03-01,2020,3,23.72,False,744
+Mizoram,2020-04-01,2020,4,23.81,False,720
+Mizoram,2020-05-01,2020,5,23.46,False,744
+Mizoram,2020-06-01,2020,6,24.01,False,720
+Mizoram,2020-07-01,2020,7,24.24,False,744
+Mizoram,2020-08-01,2020,8,23.89,False,744
+Mizoram,2020-09-01,2020,9,24.12,False,720
+Mizoram,2020-10-01,2020,10,24.11,False,744
+Mizoram,2020-11-01,2020,11,23.95,False,720
+Mizoram,2020-12-01,2020,12,24.16,False,744
+Mizoram,2021-01-01,2021,1,25.91,False,744
+Mizoram,2021-02-01,2021,2,24.73,False,672
+Mizoram,2021-03-01,2021,3,23.97,False,744
+Mizoram,2021-04-01,2021,4,25.94,False,720
+Mizoram,2021-05-01,2021,5,25.91,False,744
+Mizoram,2021-06-01,2021,6,24.62,False,720
+Mizoram,2021-07-01,2021,7,24.77,False,744
+Mizoram,2021-08-01,2021,8,24.34,False,744
+Mizoram,2021-09-01,2021,9,23.76,False,720
+Mizoram,2021-10-01,2021,10,23.79,False,744
+Mizoram,2021-11-01,2021,11,24.09,False,720
+Mizoram,2021-12-01,2021,12,23.62,False,744
+Mizoram,2022-01-01,2022,1,24.0,False,744
+Mizoram,2022-02-01,2022,2,23.49,False,672
+Mizoram,2022-03-01,2022,3,23.76,False,744
+Mizoram,2022-04-01,2022,4,26.46,False,720
+Mizoram,2022-05-01,2022,5,28.57,False,744
+Mizoram,2022-06-01,2022,6,25.03,False,720
+Mizoram,2022-07-01,2022,7,24.24,False,744
+Mizoram,2022-08-01,2022,8,24.02,False,744
+Mizoram,2022-09-01,2022,9,24.18,False,720
+Mizoram,2022-10-01,2022,10,24.03,False,744
+Mizoram,2022-11-01,2022,11,23.99,False,720
+Mizoram,2022-12-01,2022,12,24.4,False,744
+Mizoram,2023-01-01,2023,1,24.18,False,744
+Mizoram,2023-02-01,2023,2,24.25,False,672
+Mizoram,2023-03-01,2023,3,24.13,False,744
+Mizoram,2023-04-01,2023,4,24.08,False,720
+Mizoram,2023-05-01,2023,5,24.27,False,744
+Mizoram,2023-06-01,2023,6,24.21,False,720
+Mizoram,2023-07-01,2023,7,24.24,False,744
+Mizoram,2023-08-01,2023,8,24.28,False,744
+Mizoram,2023-09-01,2023,9,24.0,False,720
+Mizoram,2023-10-01,2023,10,24.15,False,744
+Mizoram,2023-11-01,2023,11,24.53,False,720
+Mizoram,2023-12-01,2023,12,24.41,False,744
+Mizoram,2024-01-01,2024,1,23.98,False,744
+Mizoram,2024-02-01,2024,2,24.0,False,696
+Mizoram,2024-03-01,2024,3,23.98,False,744
+Mizoram,2024-04-01,2024,4,25.04,False,720
+Mizoram,2024-05-01,2024,5,24.44,False,744
+Mizoram,2024-06-01,2024,6,24.28,False,720
+Mizoram,2024-07-01,2024,7,24.16,False,744
+Mizoram,2024-08-01,2024,8,25.62,False,744
+Mizoram,2024-09-01,2024,9,25.86,False,720
+Mizoram,2024-10-01,2024,10,25.4,False,744
+Mizoram,2024-11-01,2024,11,27.95,False,720
+Mizoram,2024-12-01,2024,12,27.83,False,744
+Mizoram,2025-01-01,2025,1,28.73,False,744
+Mizoram,2025-02-01,2025,2,29.58,False,672
+Mizoram,2025-03-01,2025,3,30.97,False,744
+Mizoram,2025-04-01,2025,4,32.01,False,720
+Mizoram,2025-05-01,2025,5,28.51,False,744
+Mizoram,2025-06-01,2025,6,26.3,False,720
+Mizoram,2025-07-01,2025,7,25.7,False,744
+Mizoram,2025-08-01,2025,8,25.47,False,744
+Mizoram,2025-09-01,2025,9,25.43,False,720
+Mizoram,2025-10-01,2025,10,25.49,False,744
+Mizoram,2025-11-01,2025,11,25.11,False,720
+Nagaland,2019-01-01,2019,1,24.51,False,744
+Nagaland,2019-02-01,2019,2,24.24,False,672
+Nagaland,2019-03-01,2019,3,23.86,False,744
+Nagaland,2019-04-01,2019,4,26.46,False,720
+Nagaland,2019-05-01,2019,5,24.39,False,744
+Nagaland,2019-06-01,2019,6,24.09,False,720
+Nagaland,2019-07-01,2019,7,24.1,False,744
+Nagaland,2019-08-01,2019,8,24.07,False,744
+Nagaland,2019-09-01,2019,9,23.89,False,720
+Nagaland,2019-10-01,2019,10,24.11,False,744
+Nagaland,2019-11-01,2019,11,24.06,False,720
+Nagaland,2019-12-01,2019,12,24.2,False,744
+Nagaland,2020-01-01,2020,1,23.62,False,744
+Nagaland,2020-02-01,2020,2,24.24,False,696
+Nagaland,2020-03-01,2020,3,24.23,False,744
+Nagaland,2020-04-01,2020,4,24.5,False,720
+Nagaland,2020-05-01,2020,5,24.56,False,744
+Nagaland,2020-06-01,2020,6,23.84,False,720
+Nagaland,2020-07-01,2020,7,23.89,False,744
+Nagaland,2020-08-01,2020,8,23.89,False,744
+Nagaland,2020-09-01,2020,9,23.9,False,720
+Nagaland,2020-10-01,2020,10,23.89,False,744
+Nagaland,2020-11-01,2020,11,23.78,False,720
+Nagaland,2020-12-01,2020,12,23.97,False,744
+Nagaland,2021-01-01,2021,1,24.02,False,744
+Nagaland,2021-02-01,2021,2,24.13,False,672
+Nagaland,2021-03-01,2021,3,23.8,False,744
+Nagaland,2021-04-01,2021,4,24.23,False,720
+Nagaland,2021-05-01,2021,5,23.89,False,744
+Nagaland,2021-06-01,2021,6,23.37,False,720
+Nagaland,2021-07-01,2021,7,24.19,False,744
+Nagaland,2021-08-01,2021,8,24.01,False,744
+Nagaland,2021-09-01,2021,9,24.2,False,720
+Nagaland,2021-10-01,2021,10,24.0,False,744
+Nagaland,2021-11-01,2021,11,23.77,False,720
+Nagaland,2021-12-01,2021,12,23.63,False,744
+Nagaland,2022-01-01,2022,1,23.5,False,744
+Nagaland,2022-02-01,2022,2,24.01,False,672
+Nagaland,2022-03-01,2022,3,23.47,False,744
+Nagaland,2022-04-01,2022,4,23.21,False,720
+Nagaland,2022-05-01,2022,5,24.18,False,744
+Nagaland,2022-06-01,2022,6,23.85,False,720
+Nagaland,2022-07-01,2022,7,23.99,False,744
+Nagaland,2022-08-01,2022,8,23.91,False,744
+Nagaland,2022-09-01,2022,9,24.06,False,720
+Nagaland,2022-10-01,2022,10,23.91,False,744
+Nagaland,2022-11-01,2022,11,23.91,False,720
+Nagaland,2022-12-01,2022,12,24.22,False,744
+Nagaland,2023-01-01,2023,1,23.61,False,744
+Nagaland,2023-02-01,2023,2,24.06,False,672
+Nagaland,2023-03-01,2023,3,23.39,False,744
+Nagaland,2023-04-01,2023,4,23.66,False,720
+Nagaland,2023-05-01,2023,5,23.42,False,744
+Nagaland,2023-06-01,2023,6,24.17,False,720
+Nagaland,2023-07-01,2023,7,23.91,False,744
+Nagaland,2023-08-01,2023,8,23.98,False,744
+Nagaland,2023-09-01,2023,9,24.07,False,720
+Nagaland,2023-10-01,2023,10,24.0,False,744
+Nagaland,2023-11-01,2023,11,24.33,False,720
+Nagaland,2023-12-01,2023,12,23.77,False,744
+Nagaland,2024-01-01,2024,1,23.9,False,744
+Nagaland,2024-02-01,2024,2,23.89,False,696
+Nagaland,2024-03-01,2024,3,23.11,False,744
+Nagaland,2024-04-01,2024,4,24.17,False,720
+Nagaland,2024-05-01,2024,5,23.45,False,744
+Nagaland,2024-06-01,2024,6,23.79,False,720
+Nagaland,2024-07-01,2024,7,23.93,False,744
+Nagaland,2024-08-01,2024,8,24.02,False,744
+Nagaland,2024-09-01,2024,9,24.05,False,720
+Nagaland,2024-10-01,2024,10,24.1,False,744
+Nagaland,2024-11-01,2024,11,24.11,False,720
+Nagaland,2024-12-01,2024,12,23.77,False,744
+Nagaland,2025-01-01,2025,1,23.87,False,744
+Nagaland,2025-02-01,2025,2,24.01,False,672
+Nagaland,2025-03-01,2025,3,24.1,False,744
+Nagaland,2025-04-01,2025,4,23.26,False,720
+Nagaland,2025-05-01,2025,5,23.5,False,744
+Nagaland,2025-06-01,2025,6,24.15,False,720
+Nagaland,2025-07-01,2025,7,24.03,False,744
+Nagaland,2025-08-01,2025,8,24.02,False,744
+Nagaland,2025-09-01,2025,9,23.98,False,720
+Nagaland,2025-10-01,2025,10,23.97,False,744
+Nagaland,2025-11-01,2025,11,23.77,False,720
+Odisha,2019-01-01,2019,1,734.07,False,744
+Odisha,2019-02-01,2019,2,727.4,False,672
+Odisha,2019-03-01,2019,3,715.81,False,744
+Odisha,2019-04-01,2019,4,706.05,False,720
+Odisha,2019-05-01,2019,5,691.19,False,744
+Odisha,2019-06-01,2019,6,713.38,False,720
+Odisha,2019-07-01,2019,7,708.86,False,744
+Odisha,2019-08-01,2019,8,580.75,False,744
+Odisha,2019-09-01,2019,9,619.76,False,720
+Odisha,2019-10-01,2019,10,642.51,False,744
+Odisha,2019-11-01,2019,11,722.41,False,720
+Odisha,2019-12-01,2019,12,737.37,False,744
+Odisha,2020-01-01,2020,1,730.8,False,744
+Odisha,2020-02-01,2020,2,730.29,False,696
+Odisha,2020-03-01,2020,3,735.65,False,744
+Odisha,2020-04-01,2020,4,710.76,False,720
+Odisha,2020-05-01,2020,5,714.93,False,744
+Odisha,2020-06-01,2020,6,719.24,False,720
+Odisha,2020-07-01,2020,7,699.84,False,744
+Odisha,2020-08-01,2020,8,699.67,False,744
+Odisha,2020-09-01,2020,9,695.19,False,720
+Odisha,2020-10-01,2020,10,701.74,False,744
+Odisha,2020-11-01,2020,11,724.44,False,720
+Odisha,2020-12-01,2020,12,770.23,False,744
+Odisha,2021-01-01,2021,1,750.29,False,744
+Odisha,2021-02-01,2021,2,744.18,False,672
+Odisha,2021-03-01,2021,3,742.65,False,744
+Odisha,2021-04-01,2021,4,743.3,False,720
+Odisha,2021-05-01,2021,5,756.27,False,744
+Odisha,2021-06-01,2021,6,742.78,False,720
+Odisha,2021-07-01,2021,7,729.53,False,744
+Odisha,2021-08-01,2021,8,716.55,False,744
+Odisha,2021-09-01,2021,9,733.79,False,720
+Odisha,2021-10-01,2021,10,705.77,False,744
+Odisha,2021-11-01,2021,11,759.51,False,720
+Odisha,2021-12-01,2021,12,765.69,False,744
+Odisha,2022-01-01,2022,1,765.42,False,744
+Odisha,2022-02-01,2022,2,764.91,False,672
+Odisha,2022-03-01,2022,3,761.12,False,744
+Odisha,2022-04-01,2022,4,743.69,False,720
+Odisha,2022-05-01,2022,5,763.06,False,744
+Odisha,2022-06-01,2022,6,777.73,False,720
+Odisha,2022-07-01,2022,7,741.38,False,744
+Odisha,2022-08-01,2022,8,713.14,False,744
+Odisha,2022-09-01,2022,9,691.26,False,720
+Odisha,2022-10-01,2022,10,707.57,False,744
+Odisha,2022-11-01,2022,11,745.09,False,720
+Odisha,2022-12-01,2022,12,780.33,False,744
+Odisha,2023-01-01,2023,1,764.6,False,744
+Odisha,2023-02-01,2023,2,760.88,False,672
+Odisha,2023-03-01,2023,3,771.04,False,744
+Odisha,2023-04-01,2023,4,760.46,False,720
+Odisha,2023-05-01,2023,5,758.97,False,744
+Odisha,2023-06-01,2023,6,750.29,False,720
+Odisha,2023-07-01,2023,7,705.04,False,744
+Odisha,2023-08-01,2023,8,674.37,False,744
+Odisha,2023-09-01,2023,9,710.02,False,720
+Odisha,2023-10-01,2023,10,707.03,False,744
+Odisha,2023-11-01,2023,11,761.34,False,720
+Odisha,2023-12-01,2023,12,773.92,False,744
+Odisha,2024-01-01,2024,1,752.72,False,744
+Odisha,2024-02-01,2024,2,750.78,False,696
+Odisha,2024-03-01,2024,3,759.22,False,744
+Odisha,2024-04-01,2024,4,750.9,False,720
+Odisha,2024-05-01,2024,5,759.04,False,744
+Odisha,2024-06-01,2024,6,753.44,False,720
+Odisha,2024-07-01,2024,7,738.74,False,744
+Odisha,2024-08-01,2024,8,713.39,False,744
+Odisha,2024-09-01,2024,9,687.91,False,720
+Odisha,2024-10-01,2024,10,692.75,False,744
+Odisha,2024-11-01,2024,11,747.2,False,720
+Odisha,2024-12-01,2024,12,777.49,False,744
+Odisha,2025-01-01,2025,1,764.78,False,744
+Odisha,2025-02-01,2025,2,754.79,False,672
+Odisha,2025-03-01,2025,3,759.38,False,744
+Odisha,2025-04-01,2025,4,758.35,False,720
+Odisha,2025-05-01,2025,5,768.82,False,744
+Odisha,2025-06-01,2025,6,750.02,False,720
+Odisha,2025-07-01,2025,7,694.51,False,744
+Odisha,2025-08-01,2025,8,697.64,False,744
+Odisha,2025-09-01,2025,9,673.11,False,720
+Odisha,2025-10-01,2025,10,671.94,False,744
+Odisha,2025-11-01,2025,11,745.33,False,720
+Puducherry,2019-01-01,2019,1,479.62,False,744
+Puducherry,2019-02-01,2019,2,484.38,False,672
+Puducherry,2019-03-01,2019,3,484.75,False,744
+Puducherry,2019-04-01,2019,4,484.37,False,720
+Puducherry,2019-05-01,2019,5,484.93,False,744
+Puducherry,2019-06-01,2019,6,484.13,False,720
+Puducherry,2019-07-01,2019,7,481.88,False,744
+Puducherry,2019-08-01,2019,8,482.63,False,744
+Puducherry,2019-09-01,2019,9,482.57,False,720
+Puducherry,2019-10-01,2019,10,482.73,False,744
+Puducherry,2019-11-01,2019,11,482.19,False,720
+Puducherry,2019-12-01,2019,12,482.91,False,744
+Puducherry,2020-01-01,2020,1,482.8,False,744
+Puducherry,2020-02-01,2020,2,482.36,False,696
+Puducherry,2020-03-01,2020,3,483.04,False,744
+Puducherry,2020-04-01,2020,4,482.47,False,720
+Puducherry,2020-05-01,2020,5,482.45,False,744
+Puducherry,2020-06-01,2020,6,482.08,False,720
+Puducherry,2020-07-01,2020,7,481.93,False,744
+Puducherry,2020-08-01,2020,8,481.3,False,744
+Puducherry,2020-09-01,2020,9,481.5,False,720
+Puducherry,2020-10-01,2020,10,482.77,False,744
+Puducherry,2020-11-01,2020,11,481.98,False,720
+Puducherry,2020-12-01,2020,12,482.68,False,744
+Puducherry,2021-01-01,2021,1,465.84,False,744
+Puducherry,2021-02-01,2021,2,454.25,False,672
+Puducherry,2021-03-01,2021,3,470.09,False,744
+Puducherry,2021-04-01,2021,4,469.91,False,720
+Puducherry,2021-05-01,2021,5,470.06,False,744
+Puducherry,2021-06-01,2021,6,469.43,False,720
+Puducherry,2021-07-01,2021,7,469.49,False,744
+Puducherry,2021-08-01,2021,8,470.54,False,744
+Puducherry,2021-09-01,2021,9,469.85,False,720
+Puducherry,2021-10-01,2021,10,470.46,False,744
+Puducherry,2021-11-01,2021,11,468.92,False,720
+Puducherry,2021-12-01,2021,12,469.43,False,744
+Puducherry,2022-01-01,2022,1,470.06,False,744
+Puducherry,2022-02-01,2022,2,467.95,False,672
+Puducherry,2022-03-01,2022,3,467.9,False,744
+Puducherry,2022-04-01,2022,4,467.47,False,720
+Puducherry,2022-05-01,2022,5,468.38,False,744
+Puducherry,2022-06-01,2022,6,465.92,False,720
+Puducherry,2022-07-01,2022,7,463.95,False,744
+Puducherry,2022-08-01,2022,8,469.07,False,744
+Puducherry,2022-09-01,2022,9,468.71,False,720
+Puducherry,2022-10-01,2022,10,470.02,False,744
+Puducherry,2022-11-01,2022,11,469.36,False,720
+Puducherry,2022-12-01,2022,12,469.77,False,744
+Puducherry,2023-01-01,2023,1,464.2,False,744
+Puducherry,2023-02-01,2023,2,467.97,False,672
+Puducherry,2023-03-01,2023,3,468.9,False,744
+Puducherry,2023-04-01,2023,4,469.3,False,720
+Puducherry,2023-05-01,2023,5,468.77,False,744
+Puducherry,2023-06-01,2023,6,469.96,False,720
+Puducherry,2023-07-01,2023,7,469.68,False,744
+Puducherry,2023-08-01,2023,8,469.44,False,744
+Puducherry,2023-09-01,2023,9,469.54,False,720
+Puducherry,2023-10-01,2023,10,468.51,False,744
+Puducherry,2023-11-01,2023,11,454.4,False,720
+Puducherry,2023-12-01,2023,12,469.76,False,744
+Puducherry,2024-01-01,2024,1,463.31,False,744
+Puducherry,2024-02-01,2024,2,460.78,False,696
+Puducherry,2024-03-01,2024,3,464.29,False,744
+Puducherry,2024-04-01,2024,4,465.1,False,720
+Puducherry,2024-05-01,2024,5,466.28,False,744
+Puducherry,2024-06-01,2024,6,465.78,False,720
+Puducherry,2024-07-01,2024,7,465.58,False,744
+Puducherry,2024-08-01,2024,8,466.46,False,744
+Puducherry,2024-09-01,2024,9,465.5,False,720
+Puducherry,2024-10-01,2024,10,466.03,False,744
+Puducherry,2024-11-01,2024,11,465.23,False,720
+Puducherry,2024-12-01,2024,12,466.03,False,744
+Puducherry,2025-01-01,2025,1,464.91,False,744
+Puducherry,2025-02-01,2025,2,461.68,False,672
+Puducherry,2025-03-01,2025,3,461.92,False,744
+Puducherry,2025-04-01,2025,4,441.21,False,720
+Puducherry,2025-05-01,2025,5,49.02,False,744
+Puducherry,2025-06-01,2025,6,464.2,False,720
+Puducherry,2025-07-01,2025,7,465.73,False,744
+Puducherry,2025-08-01,2025,8,466.46,False,744
+Puducherry,2025-09-01,2025,9,465.48,False,720
+Puducherry,2025-10-01,2025,10,466.6,False,744
+Puducherry,2025-11-01,2025,11,465.99,False,720
+Punjab,2019-01-01,2019,1,654.27,False,744
+Punjab,2019-02-01,2019,2,638.54,False,672
+Punjab,2019-03-01,2019,3,593.88,False,744
+Punjab,2019-04-01,2019,4,660.38,False,720
+Punjab,2019-05-01,2019,5,566.23,False,744
+Punjab,2019-06-01,2019,6,628.77,False,720
+Punjab,2019-07-01,2019,7,649.91,False,744
+Punjab,2019-08-01,2019,8,619.77,False,744
+Punjab,2019-09-01,2019,9,629.83,False,720
+Punjab,2019-10-01,2019,10,628.33,False,744
+Punjab,2019-11-01,2019,11,622.05,False,720
+Punjab,2019-12-01,2019,12,618.81,False,744
+Punjab,2020-01-01,2020,1,593.96,False,744
+Punjab,2020-02-01,2020,2,508.52,False,696
+Punjab,2020-03-01,2020,3,355.82,False,744
+Punjab,2020-04-01,2020,4,44.58,False,720
+Punjab,2020-05-01,2020,5,164.09,False,744
+Punjab,2020-06-01,2020,6,594.52,False,720
+Punjab,2020-07-01,2020,7,621.07,False,744
+Punjab,2020-08-01,2020,8,645.15,False,744
+Punjab,2020-09-01,2020,9,658.61,False,720
+Punjab,2020-10-01,2020,10,514.97,False,744
+Punjab,2020-11-01,2020,11,345.88,False,720
+Punjab,2020-12-01,2020,12,584.96,False,744
+Punjab,2021-01-01,2021,1,655.95,False,744
+Punjab,2021-02-01,2021,2,653.2,False,672
+Punjab,2021-03-01,2021,3,687.06,False,744
+Punjab,2021-04-01,2021,4,697.41,False,720
+Punjab,2021-05-01,2021,5,621.4,False,744
+Punjab,2021-06-01,2021,6,611.99,False,720
+Punjab,2021-07-01,2021,7,622.37,False,744
+Punjab,2021-08-01,2021,8,638.01,False,744
+Punjab,2021-09-01,2021,9,600.1,False,720
+Punjab,2021-10-01,2021,10,674.72,False,744
+Punjab,2021-11-01,2021,11,632.44,False,720
+Punjab,2021-12-01,2021,12,611.65,False,744
+Punjab,2022-01-01,2022,1,704.89,False,744
+Punjab,2022-02-01,2022,2,696.07,False,672
+Punjab,2022-03-01,2022,3,677.66,False,744
+Punjab,2022-04-01,2022,4,696.59,False,720
+Punjab,2022-05-01,2022,5,688.29,False,744
+Punjab,2022-06-01,2022,6,658.24,False,720
+Punjab,2022-07-01,2022,7,661.77,False,744
+Punjab,2022-08-01,2022,8,649.85,False,744
+Punjab,2022-09-01,2022,9,632.01,False,720
+Punjab,2022-10-01,2022,10,607.39,False,744
+Punjab,2022-11-01,2022,11,636.98,False,720
+Punjab,2022-12-01,2022,12,654.94,False,744
+Punjab,2023-01-01,2023,1,680.24,False,744
+Punjab,2023-02-01,2023,2,626.65,False,672
+Punjab,2023-03-01,2023,3,653.18,False,744
+Punjab,2023-04-01,2023,4,673.9,False,720
+Punjab,2023-05-01,2023,5,639.82,False,744
+Punjab,2023-06-01,2023,6,631.76,False,720
+Punjab,2023-07-01,2023,7,589.36,False,744
+Punjab,2023-08-01,2023,8,626.84,False,744
+Punjab,2023-09-01,2023,9,612.82,False,720
+Punjab,2023-10-01,2023,10,656.16,False,744
+Punjab,2023-11-01,2023,11,696.2,False,720
+Punjab,2023-12-01,2023,12,674.28,False,744
+Punjab,2024-01-01,2024,1,721.19,False,744
+Punjab,2024-02-01,2024,2,698.06,False,696
+Punjab,2024-03-01,2024,3,689.31,False,744
+Punjab,2024-04-01,2024,4,706.36,False,720
+Punjab,2024-05-01,2024,5,683.67,False,744
+Punjab,2024-06-01,2024,6,674.83,False,720
+Punjab,2024-07-01,2024,7,665.52,False,744
+Punjab,2024-08-01,2024,8,664.34,False,744
+Punjab,2024-09-01,2024,9,670.72,False,720
+Punjab,2024-10-01,2024,10,703.0,False,744
+Punjab,2024-11-01,2024,11,695.8,False,720
+Punjab,2024-12-01,2024,12,660.11,False,744
+Punjab,2025-01-01,2025,1,702.71,False,744
+Punjab,2025-02-01,2025,2,701.88,False,672
+Punjab,2025-03-01,2025,3,696.94,False,744
+Punjab,2025-04-01,2025,4,731.77,False,720
+Punjab,2025-05-01,2025,5,709.45,False,744
+Punjab,2025-06-01,2025,6,675.31,False,720
+Punjab,2025-07-01,2025,7,677.16,False,744
+Punjab,2025-08-01,2025,8,655.96,False,744
+Punjab,2025-09-01,2025,9,645.31,False,720
+Punjab,2025-10-01,2025,10,677.33,False,744
+Punjab,2025-11-01,2025,11,693.44,False,720
+Rajasthan,2019-01-01,2019,1,609.49,False,744
+Rajasthan,2019-02-01,2019,2,588.25,False,672
+Rajasthan,2019-03-01,2019,3,571.61,False,744
+Rajasthan,2019-04-01,2019,4,570.49,False,720
+Rajasthan,2019-05-01,2019,5,559.55,False,744
+Rajasthan,2019-06-01,2019,6,556.52,False,720
+Rajasthan,2019-07-01,2019,7,497.37,False,744
+Rajasthan,2019-08-01,2019,8,529.6,False,744
+Rajasthan,2019-09-01,2019,9,560.04,False,720
+Rajasthan,2019-10-01,2019,10,563.25,False,744
+Rajasthan,2019-11-01,2019,11,557.04,False,720
+Rajasthan,2019-12-01,2019,12,571.93,False,744
+Rajasthan,2020-01-01,2020,1,571.67,False,744
+Rajasthan,2020-02-01,2020,2,572.24,False,696
+Rajasthan,2020-03-01,2020,3,502.7,False,744
+Rajasthan,2020-04-01,2020,4,421.0,False,720
+Rajasthan,2020-05-01,2020,5,479.44,False,744
+Rajasthan,2020-06-01,2020,6,479.99,False,720
+Rajasthan,2020-07-01,2020,7,518.84,False,744
+Rajasthan,2020-08-01,2020,8,518.32,False,744
+Rajasthan,2020-09-01,2020,9,561.76,False,720
+Rajasthan,2020-10-01,2020,10,575.95,False,744
+Rajasthan,2020-11-01,2020,11,584.26,False,720
+Rajasthan,2020-12-01,2020,12,573.84,False,744
+Rajasthan,2021-01-01,2021,1,589.87,False,744
+Rajasthan,2021-02-01,2021,2,604.5,False,672
+Rajasthan,2021-03-01,2021,3,562.41,False,744
+Rajasthan,2021-04-01,2021,4,532.85,False,720
+Rajasthan,2021-05-01,2021,5,471.65,False,744
+Rajasthan,2021-06-01,2021,6,440.13,False,720
+Rajasthan,2021-07-01,2021,7,495.36,False,744
+Rajasthan,2021-08-01,2021,8,477.41,False,744
+Rajasthan,2021-09-01,2021,9,496.38,False,720
+Rajasthan,2021-10-01,2021,10,494.61,False,744
+Rajasthan,2021-11-01,2021,11,545.24,False,720
+Rajasthan,2021-12-01,2021,12,568.1,False,744
+Rajasthan,2022-01-01,2022,1,532.35,False,744
+Rajasthan,2022-02-01,2022,2,507.56,False,672
+Rajasthan,2022-03-01,2022,3,495.32,False,744
+Rajasthan,2022-04-01,2022,4,477.3,False,720
+Rajasthan,2022-05-01,2022,5,427.93,False,744
+Rajasthan,2022-06-01,2022,6,442.46,False,720
+Rajasthan,2022-07-01,2022,7,468.22,False,744
+Rajasthan,2022-08-01,2022,8,439.93,False,744
+Rajasthan,2022-09-01,2022,9,443.09,False,720
+Rajasthan,2022-10-01,2022,10,438.01,False,744
+Rajasthan,2022-11-01,2022,11,476.79,False,720
+Rajasthan,2022-12-01,2022,12,489.09,False,744
+Rajasthan,2023-01-01,2023,1,475.46,False,744
+Rajasthan,2023-02-01,2023,2,474.78,False,672
+Rajasthan,2023-03-01,2023,3,444.97,False,744
+Rajasthan,2023-04-01,2023,4,424.56,False,720
+Rajasthan,2023-05-01,2023,5,424.56,False,744
+Rajasthan,2023-06-01,2023,6,425.41,False,720
+Rajasthan,2023-07-01,2023,7,422.12,False,744
+Rajasthan,2023-08-01,2023,8,423.75,False,744
+Rajasthan,2023-09-01,2023,9,451.4,False,720
+Rajasthan,2023-10-01,2023,10,470.33,False,744
+Rajasthan,2023-11-01,2023,11,482.75,False,720
+Rajasthan,2023-12-01,2023,12,459.49,False,744
+Rajasthan,2024-01-01,2024,1,503.74,False,744
+Rajasthan,2024-02-01,2024,2,453.49,False,696
+Rajasthan,2024-03-01,2024,3,437.24,False,744
+Rajasthan,2024-04-01,2024,4,450.63,False,720
+Rajasthan,2024-05-01,2024,5,422.24,False,744
+Rajasthan,2024-06-01,2024,6,427.79,False,720
+Rajasthan,2024-07-01,2024,7,422.85,False,744
+Rajasthan,2024-08-01,2024,8,419.85,False,744
+Rajasthan,2024-09-01,2024,9,427.85,False,720
+Rajasthan,2024-10-01,2024,10,413.11,False,744
+Rajasthan,2024-11-01,2024,11,445.06,False,720
+Rajasthan,2024-12-01,2024,12,441.25,False,744
+Rajasthan,2025-01-01,2025,1,456.82,False,744
+Rajasthan,2025-02-01,2025,2,459.85,False,672
+Rajasthan,2025-03-01,2025,3,397.78,False,744
+Rajasthan,2025-04-01,2025,4,373.59,False,720
+Rajasthan,2025-05-01,2025,5,356.79,False,744
+Rajasthan,2025-06-01,2025,6,343.2,False,720
+Rajasthan,2025-07-01,2025,7,339.63,False,744
+Rajasthan,2025-08-01,2025,8,340.29,False,744
+Rajasthan,2025-09-01,2025,9,340.71,False,720
+Rajasthan,2025-10-01,2025,10,363.5,False,744
+Rajasthan,2025-11-01,2025,11,400.53,False,720
+Sikkim,2019-01-01,2019,1,24.02,False,744
+Sikkim,2019-02-01,2019,2,23.99,False,672
+Sikkim,2019-03-01,2019,3,24.01,False,744
+Sikkim,2019-04-01,2019,4,24.0,False,720
+Sikkim,2019-05-01,2019,5,24.0,False,744
+Sikkim,2019-06-01,2019,6,24.0,False,720
+Sikkim,2019-07-01,2019,7,24.0,False,744
+Sikkim,2019-08-01,2019,8,24.0,False,744
+Sikkim,2019-09-01,2019,9,24.0,False,720
+Sikkim,2019-10-01,2019,10,24.0,False,744
+Sikkim,2019-11-01,2019,11,24.0,False,720
+Sikkim,2019-12-01,2019,12,24.01,False,744
+Sikkim,2020-01-01,2020,1,24.01,False,744
+Sikkim,2020-02-01,2020,2,24.01,False,696
+Sikkim,2020-03-01,2020,3,23.99,False,744
+Sikkim,2020-04-01,2020,4,24.0,False,720
+Sikkim,2020-05-01,2020,5,24.0,False,744
+Sikkim,2020-06-01,2020,6,24.0,False,720
+Sikkim,2020-07-01,2020,7,24.0,False,744
+Sikkim,2020-08-01,2020,8,24.0,False,744
+Sikkim,2020-09-01,2020,9,24.0,False,720
+Sikkim,2020-10-01,2020,10,24.0,False,744
+Sikkim,2020-11-01,2020,11,24.0,False,720
+Sikkim,2020-12-01,2020,12,24.0,False,744
+Sikkim,2021-01-01,2021,1,24.02,False,744
+Sikkim,2021-02-01,2021,2,24.01,False,672
+Sikkim,2021-03-01,2021,3,24.01,False,744
+Sikkim,2021-04-01,2021,4,24.0,False,720
+Sikkim,2021-05-01,2021,5,24.0,False,744
+Sikkim,2021-06-01,2021,6,24.0,False,720
+Sikkim,2021-07-01,2021,7,24.0,False,744
+Sikkim,2021-08-01,2021,8,24.0,False,744
+Sikkim,2021-09-01,2021,9,24.0,False,720
+Sikkim,2021-10-01,2021,10,24.0,False,744
+Sikkim,2021-11-01,2021,11,24.0,False,720
+Sikkim,2021-12-01,2021,12,24.0,False,744
+Sikkim,2022-01-01,2022,1,24.01,False,744
+Sikkim,2022-02-01,2022,2,24.0,False,672
+Sikkim,2022-03-01,2022,3,24.01,False,744
+Sikkim,2022-04-01,2022,4,24.28,False,720
+Sikkim,2022-05-01,2022,5,24.0,False,744
+Sikkim,2022-06-01,2022,6,24.0,False,720
+Sikkim,2022-07-01,2022,7,24.0,False,744
+Sikkim,2022-08-01,2022,8,24.0,False,744
+Sikkim,2022-09-01,2022,9,24.0,False,720
+Sikkim,2022-10-01,2022,10,24.0,False,744
+Sikkim,2022-11-01,2022,11,23.99,False,720
+Sikkim,2022-12-01,2022,12,24.01,False,744
+Sikkim,2023-01-01,2023,1,24.01,False,744
+Sikkim,2023-02-01,2023,2,23.99,False,672
+Sikkim,2023-03-01,2023,3,24.01,False,744
+Sikkim,2023-04-01,2023,4,24.0,False,720
+Sikkim,2023-05-01,2023,5,24.01,False,744
+Sikkim,2023-06-01,2023,6,24.0,False,720
+Sikkim,2023-07-01,2023,7,24.0,False,744
+Sikkim,2023-08-01,2023,8,24.0,False,744
+Sikkim,2023-09-01,2023,9,24.0,False,720
+Sikkim,2023-10-01,2023,10,24.0,False,744
+Sikkim,2023-11-01,2023,11,23.99,False,720
+Sikkim,2023-12-01,2023,12,23.96,False,744
+Sikkim,2024-01-01,2024,1,24.07,False,744
+Sikkim,2024-02-01,2024,2,24.1,False,696
+Sikkim,2024-03-01,2024,3,23.98,False,744
+Sikkim,2024-04-01,2024,4,24.06,False,720
+Sikkim,2024-05-01,2024,5,23.97,False,744
+Sikkim,2024-06-01,2024,6,24.02,False,720
+Sikkim,2024-07-01,2024,7,23.99,False,744
+Sikkim,2024-08-01,2024,8,23.99,False,744
+Sikkim,2024-09-01,2024,9,23.98,False,720
+Sikkim,2024-10-01,2024,10,24.02,False,744
+Sikkim,2024-11-01,2024,11,23.96,False,720
+Sikkim,2024-12-01,2024,12,24.04,False,744
+Sikkim,2025-01-01,2025,1,24.02,False,744
+Sikkim,2025-02-01,2025,2,24.04,False,672
+Sikkim,2025-03-01,2025,3,24.03,False,744
+Sikkim,2025-04-01,2025,4,23.96,False,720
+Sikkim,2025-05-01,2025,5,24.01,False,744
+Sikkim,2025-06-01,2025,6,24.0,False,720
+Sikkim,2025-07-01,2025,7,24.01,False,744
+Sikkim,2025-08-01,2025,8,24.0,False,744
+Sikkim,2025-09-01,2025,9,23.99,False,720
+Sikkim,2025-10-01,2025,10,24.0,False,744
+Sikkim,2025-11-01,2025,11,24.0,False,720
+Tamil Nadu,2019-01-01,2019,1,632.48,False,744
+Tamil Nadu,2019-02-01,2019,2,641.05,False,672
+Tamil Nadu,2019-03-01,2019,3,663.13,False,744
+Tamil Nadu,2019-04-01,2019,4,651.64,False,720
+Tamil Nadu,2019-05-01,2019,5,537.98,False,744
+Tamil Nadu,2019-06-01,2019,6,465.31,False,720
+Tamil Nadu,2019-07-01,2019,7,436.07,False,744
+Tamil Nadu,2019-08-01,2019,8,391.4,False,744
+Tamil Nadu,2019-09-01,2019,9,437.03,False,720
+Tamil Nadu,2019-10-01,2019,10,543.65,False,744
+Tamil Nadu,2019-11-01,2019,11,545.25,False,720
+Tamil Nadu,2019-12-01,2019,12,533.94,False,744
+Tamil Nadu,2020-01-01,2020,1,576.79,False,744
+Tamil Nadu,2020-02-01,2020,2,599.3,False,696
+Tamil Nadu,2020-03-01,2020,3,580.9,False,744
+Tamil Nadu,2020-04-01,2020,4,516.71,False,720
+Tamil Nadu,2020-05-01,2020,5,517.97,False,744
+Tamil Nadu,2020-06-01,2020,6,429.34,False,720
+Tamil Nadu,2020-07-01,2020,7,433.21,False,744
+Tamil Nadu,2020-08-01,2020,8,356.85,False,744
+Tamil Nadu,2020-09-01,2020,9,322.49,False,720
+Tamil Nadu,2020-10-01,2020,10,365.87,False,744
+Tamil Nadu,2020-11-01,2020,11,487.13,False,720
+Tamil Nadu,2020-12-01,2020,12,459.37,False,744
+Tamil Nadu,2021-01-01,2021,1,513.54,False,744
+Tamil Nadu,2021-02-01,2021,2,556.77,False,672
+Tamil Nadu,2021-03-01,2021,3,595.76,False,744
+Tamil Nadu,2021-04-01,2021,4,595.41,False,720
+Tamil Nadu,2021-05-01,2021,5,469.91,False,744
+Tamil Nadu,2021-06-01,2021,6,429.72,False,720
+Tamil Nadu,2021-07-01,2021,7,426.93,False,744
+Tamil Nadu,2021-08-01,2021,8,444.91,False,744
+Tamil Nadu,2021-09-01,2021,9,419.02,False,720
+Tamil Nadu,2021-10-01,2021,10,476.63,False,744
+Tamil Nadu,2021-11-01,2021,11,463.7,False,720
+Tamil Nadu,2021-12-01,2021,12,498.85,False,744
+Tamil Nadu,2022-01-01,2022,1,513.32,False,744
+Tamil Nadu,2022-02-01,2022,2,515.37,False,672
+Tamil Nadu,2022-03-01,2022,3,503.77,False,744
+Tamil Nadu,2022-04-01,2022,4,604.54,False,720
+Tamil Nadu,2022-05-01,2022,5,489.7,False,744
+Tamil Nadu,2022-06-01,2022,6,437.22,False,720
+Tamil Nadu,2022-07-01,2022,7,401.18,False,744
+Tamil Nadu,2022-08-01,2022,8,425.6,False,744
+Tamil Nadu,2022-09-01,2022,9,423.43,False,720
+Tamil Nadu,2022-10-01,2022,10,464.76,False,744
+Tamil Nadu,2022-11-01,2022,11,509.6,False,720
+Tamil Nadu,2022-12-01,2022,12,488.5,False,744
+Tamil Nadu,2023-01-01,2023,1,470.99,False,744
+Tamil Nadu,2023-02-01,2023,2,512.77,False,672
+Tamil Nadu,2023-03-01,2023,3,531.4,False,744
+Tamil Nadu,2023-04-01,2023,4,585.97,False,720
+Tamil Nadu,2023-05-01,2023,5,533.64,False,744
+Tamil Nadu,2023-06-01,2023,6,455.07,False,720
+Tamil Nadu,2023-07-01,2023,7,398.07,False,744
+Tamil Nadu,2023-08-01,2023,8,426.07,False,744
+Tamil Nadu,2023-09-01,2023,9,421.73,False,720
+Tamil Nadu,2023-10-01,2023,10,530.63,False,744
+Tamil Nadu,2023-11-01,2023,11,538.12,False,720
+Tamil Nadu,2023-12-01,2023,12,513.25,False,744
+Tamil Nadu,2024-01-01,2024,1,533.89,False,744
+Tamil Nadu,2024-02-01,2024,2,570.74,False,696
+Tamil Nadu,2024-03-01,2024,3,604.04,False,744
+Tamil Nadu,2024-04-01,2024,4,576.35,False,720
+Tamil Nadu,2024-05-01,2024,5,537.6,False,744
+Tamil Nadu,2024-06-01,2024,6,473.34,False,720
+Tamil Nadu,2024-07-01,2024,7,388.17,False,744
+Tamil Nadu,2024-08-01,2024,8,425.9,False,744
+Tamil Nadu,2024-09-01,2024,9,398.7,False,720
+Tamil Nadu,2024-10-01,2024,10,511.82,False,744
+Tamil Nadu,2024-11-01,2024,11,497.81,False,720
+Tamil Nadu,2024-12-01,2024,12,461.54,False,744
+Tamil Nadu,2025-01-01,2025,1,457.98,False,744
+Tamil Nadu,2025-02-01,2025,2,491.62,False,672
+Tamil Nadu,2025-03-01,2025,3,514.26,False,744
+Tamil Nadu,2025-04-01,2025,4,489.4,False,720
+Tamil Nadu,2025-05-01,2025,5,374.19,False,744
+Tamil Nadu,2025-06-01,2025,6,356.97,False,720
+Tamil Nadu,2025-07-01,2025,7,312.84,False,744
+Tamil Nadu,2025-08-01,2025,8,364.08,False,744
+Tamil Nadu,2025-09-01,2025,9,388.66,False,720
+Tamil Nadu,2025-10-01,2025,10,440.08,False,744
+Tamil Nadu,2025-11-01,2025,11,505.5,False,720
+Telangana,2019-01-01,2019,1,709.86,False,744
+Telangana,2019-02-01,2019,2,711.85,False,672
+Telangana,2019-03-01,2019,3,713.15,False,744
+Telangana,2019-04-01,2019,4,721.55,False,720
+Telangana,2019-05-01,2019,5,726.25,False,744
+Telangana,2019-06-01,2019,6,729.96,False,720
+Telangana,2019-07-01,2019,7,726.4,False,744
+Telangana,2019-08-01,2019,8,630.8,False,744
+Telangana,2019-09-01,2019,9,572.73,False,720
+Telangana,2019-10-01,2019,10,549.78,False,744
+Telangana,2019-11-01,2019,11,623.46,False,720
+Telangana,2019-12-01,2019,12,709.83,False,744
+Telangana,2020-01-01,2020,1,696.35,False,744
+Telangana,2020-02-01,2020,2,684.31,False,696
+Telangana,2020-03-01,2020,3,685.94,False,744
+Telangana,2020-04-01,2020,4,687.86,False,720
+Telangana,2020-05-01,2020,5,694.96,False,744
+Telangana,2020-06-01,2020,6,695.08,False,720
+Telangana,2020-07-01,2020,7,668.86,False,744
+Telangana,2020-08-01,2020,8,618.14,False,744
+Telangana,2020-09-01,2020,9,623.61,False,720
+Telangana,2020-10-01,2020,10,620.15,False,744
+Telangana,2020-11-01,2020,11,657.8,False,720
+Telangana,2020-12-01,2020,12,709.46,False,744
+Telangana,2021-01-01,2021,1,700.74,False,744
+Telangana,2021-02-01,2021,2,689.83,False,672
+Telangana,2021-03-01,2021,3,691.41,False,744
+Telangana,2021-04-01,2021,4,718.42,False,720
+Telangana,2021-05-01,2021,5,706.47,False,744
+Telangana,2021-06-01,2021,6,695.64,False,720
+Telangana,2021-07-01,2021,7,652.12,False,744
+Telangana,2021-08-01,2021,8,593.67,False,744
+Telangana,2021-09-01,2021,9,598.27,False,720
+Telangana,2021-10-01,2021,10,576.72,False,744
+Telangana,2021-11-01,2021,11,659.78,False,720
+Telangana,2021-12-01,2021,12,701.05,False,744
+Telangana,2022-01-01,2022,1,696.66,False,744
+Telangana,2022-02-01,2022,2,695.65,False,672
+Telangana,2022-03-01,2022,3,708.94,False,744
+Telangana,2022-04-01,2022,4,719.09,False,720
+Telangana,2022-05-01,2022,5,715.23,False,744
+Telangana,2022-06-01,2022,6,711.09,False,720
+Telangana,2022-07-01,2022,7,637.82,False,744
+Telangana,2022-08-01,2022,8,546.1,False,744
+Telangana,2022-09-01,2022,9,565.23,False,720
+Telangana,2022-10-01,2022,10,557.7,False,744
+Telangana,2022-11-01,2022,11,641.62,False,720
+Telangana,2022-12-01,2022,12,697.19,False,744
+Telangana,2023-01-01,2023,1,699.96,False,744
+Telangana,2023-02-01,2023,2,689.69,False,672
+Telangana,2023-03-01,2023,3,713.44,False,744
+Telangana,2023-04-01,2023,4,717.88,False,720
+Telangana,2023-05-01,2023,5,713.42,False,744
+Telangana,2023-06-01,2023,6,703.62,False,720
+Telangana,2023-07-01,2023,7,723.76,False,744
+Telangana,2023-08-01,2023,8,691.35,False,744
+Telangana,2023-09-01,2023,9,716.22,False,720
+Telangana,2023-10-01,2023,10,709.81,False,744
+Telangana,2023-11-01,2023,11,728.97,False,720
+Telangana,2023-12-01,2023,12,719.55,False,744
+Telangana,2024-01-01,2024,1,728.05,False,744
+Telangana,2024-02-01,2024,2,719.27,False,696
+Telangana,2024-03-01,2024,3,726.78,False,744
+Telangana,2024-04-01,2024,4,729.32,False,720
+Telangana,2024-05-01,2024,5,728.38,False,744
+Telangana,2024-06-01,2024,6,732.39,False,720
+Telangana,2024-07-01,2024,7,700.0,False,744
+Telangana,2024-08-01,2024,8,573.07,False,744
+Telangana,2024-09-01,2024,9,587.69,False,720
+Telangana,2024-10-01,2024,10,584.75,False,744
+Telangana,2024-11-01,2024,11,659.39,False,720
+Telangana,2024-12-01,2024,12,711.36,False,744
+Telangana,2025-01-01,2025,1,708.93,False,744
+Telangana,2025-02-01,2025,2,712.82,False,672
+Telangana,2025-03-01,2025,3,706.15,False,744
+Telangana,2025-04-01,2025,4,727.04,False,720
+Telangana,2025-05-01,2025,5,718.22,False,744
+Telangana,2025-06-01,2025,6,693.28,False,720
+Telangana,2025-07-01,2025,7,610.41,False,744
+Telangana,2025-08-01,2025,8,592.36,False,744
+Telangana,2025-09-01,2025,9,587.33,False,720
+Telangana,2025-10-01,2025,10,539.4,False,744
+Telangana,2025-11-01,2025,11,615.77,False,720
+Tripura,2019-01-01,2019,1,484.99,False,744
+Tripura,2019-02-01,2019,2,486.04,False,672
+Tripura,2019-03-01,2019,3,487.46,False,744
+Tripura,2019-04-01,2019,4,487.32,False,720
+Tripura,2019-05-01,2019,5,487.78,False,744
+Tripura,2019-06-01,2019,6,488.98,False,720
+Tripura,2019-07-01,2019,7,489.01,False,744
+Tripura,2019-08-01,2019,8,488.71,False,744
+Tripura,2019-09-01,2019,9,488.38,False,720
+Tripura,2019-10-01,2019,10,488.52,False,744
+Tripura,2019-11-01,2019,11,487.2,False,720
+Tripura,2019-12-01,2019,12,487.23,False,744
+Tripura,2020-01-01,2020,1,487.25,False,744
+Tripura,2020-02-01,2020,2,485.74,False,696
+Tripura,2020-03-01,2020,3,486.74,False,744
+Tripura,2020-04-01,2020,4,488.13,False,720
+Tripura,2020-05-01,2020,5,489.45,False,744
+Tripura,2020-06-01,2020,6,489.75,False,720
+Tripura,2020-07-01,2020,7,489.61,False,744
+Tripura,2020-08-01,2020,8,489.62,False,744
+Tripura,2020-09-01,2020,9,489.62,False,720
+Tripura,2020-10-01,2020,10,489.76,False,744
+Tripura,2020-11-01,2020,11,488.38,False,720
+Tripura,2020-12-01,2020,12,488.31,False,744
+Tripura,2021-01-01,2021,1,488.43,False,744
+Tripura,2021-02-01,2021,2,488.5,False,672
+Tripura,2021-03-01,2021,3,488.34,False,744
+Tripura,2021-04-01,2021,4,486.83,False,720
+Tripura,2021-05-01,2021,5,489.42,False,744
+Tripura,2021-06-01,2021,6,489.44,False,720
+Tripura,2021-07-01,2021,7,489.68,False,744
+Tripura,2021-08-01,2021,8,489.76,False,744
+Tripura,2021-09-01,2021,9,489.62,False,720
+Tripura,2021-10-01,2021,10,489.66,False,744
+Tripura,2021-11-01,2021,11,489.57,False,720
+Tripura,2021-12-01,2021,12,489.57,False,744
+Tripura,2022-01-01,2022,1,489.57,False,744
+Tripura,2022-02-01,2022,2,489.52,False,672
+Tripura,2022-03-01,2022,3,489.6,False,744
+Tripura,2022-04-01,2022,4,489.55,False,720
+Tripura,2022-05-01,2022,5,489.59,False,744
+Tripura,2022-06-01,2022,6,489.61,False,720
+Tripura,2022-07-01,2022,7,489.59,False,744
+Tripura,2022-08-01,2022,8,489.62,False,744
+Tripura,2022-09-01,2022,9,489.63,False,720
+Tripura,2022-10-01,2022,10,489.54,False,744
+Tripura,2022-11-01,2022,11,489.53,False,720
+Tripura,2022-12-01,2022,12,489.62,False,744
+Tripura,2023-01-01,2023,1,489.63,False,744
+Tripura,2023-02-01,2023,2,489.6,False,672
+Tripura,2023-03-01,2023,3,489.63,False,744
+Tripura,2023-04-01,2023,4,489.61,False,720
+Tripura,2023-05-01,2023,5,489.6,False,744
+Tripura,2023-06-01,2023,6,489.61,False,720
+Tripura,2023-07-01,2023,7,489.59,False,744
+Tripura,2023-08-01,2023,8,489.79,False,744
+Tripura,2023-09-01,2023,9,489.77,False,720
+Tripura,2023-10-01,2023,10,489.59,False,744
+Tripura,2023-11-01,2023,11,489.96,False,720
+Tripura,2023-12-01,2023,12,489.58,False,744
+Tripura,2024-01-01,2024,1,489.64,False,744
+Tripura,2024-02-01,2024,2,489.48,False,696
+Tripura,2024-03-01,2024,3,489.45,False,744
+Tripura,2024-04-01,2024,4,489.44,False,720
+Tripura,2024-05-01,2024,5,489.47,False,744
+Tripura,2024-06-01,2024,6,489.57,False,720
+Tripura,2024-07-01,2024,7,489.45,False,744
+Tripura,2024-08-01,2024,8,489.59,False,744
+Tripura,2024-09-01,2024,9,489.52,False,720
+Tripura,2024-10-01,2024,10,489.46,False,744
+Tripura,2024-11-01,2024,11,489.44,False,720
+Tripura,2024-12-01,2024,12,489.48,False,744
+Tripura,2025-01-01,2025,1,489.48,False,744
+Tripura,2025-02-01,2025,2,489.45,False,672
+Tripura,2025-03-01,2025,3,489.41,False,744
+Tripura,2025-04-01,2025,4,489.41,False,720
+Tripura,2025-05-01,2025,5,486.78,False,744
+Tripura,2025-06-01,2025,6,489.58,False,720
+Tripura,2025-07-01,2025,7,489.49,False,744
+Tripura,2025-08-01,2025,8,489.5,False,744
+Tripura,2025-09-01,2025,9,489.43,False,720
+Tripura,2025-10-01,2025,10,489.43,False,744
+Tripura,2025-11-01,2025,11,489.36,False,720
+Uttar Pradesh,2019-01-01,2019,1,750.18,False,744
+Uttar Pradesh,2019-02-01,2019,2,738.93,False,672
+Uttar Pradesh,2019-03-01,2019,3,734.82,False,744
+Uttar Pradesh,2019-04-01,2019,4,749.04,False,720
+Uttar Pradesh,2019-05-01,2019,5,769.12,False,744
+Uttar Pradesh,2019-06-01,2019,6,773.93,False,720
+Uttar Pradesh,2019-07-01,2019,7,778.5,False,744
+Uttar Pradesh,2019-08-01,2019,8,780.19,False,744
+Uttar Pradesh,2019-09-01,2019,9,776.4,False,720
+Uttar Pradesh,2019-10-01,2019,10,770.32,False,744
+Uttar Pradesh,2019-11-01,2019,11,754.32,False,720
+Uttar Pradesh,2019-12-01,2019,12,736.27,False,744
+Uttar Pradesh,2020-01-01,2020,1,739.24,False,744
+Uttar Pradesh,2020-02-01,2020,2,730.17,False,696
+Uttar Pradesh,2020-03-01,2020,3,727.05,False,744
+Uttar Pradesh,2020-04-01,2020,4,732.99,False,720
+Uttar Pradesh,2020-05-01,2020,5,746.73,False,744
+Uttar Pradesh,2020-06-01,2020,6,761.28,False,720
+Uttar Pradesh,2020-07-01,2020,7,770.63,False,744
+Uttar Pradesh,2020-08-01,2020,8,767.35,False,744
+Uttar Pradesh,2020-09-01,2020,9,766.62,False,720
+Uttar Pradesh,2020-10-01,2020,10,766.37,False,744
+Uttar Pradesh,2020-11-01,2020,11,746.5,False,720
+Uttar Pradesh,2020-12-01,2020,12,744.82,False,744
+Uttar Pradesh,2021-01-01,2021,1,762.04,False,744
+Uttar Pradesh,2021-02-01,2021,2,747.6,False,672
+Uttar Pradesh,2021-03-01,2021,3,751.67,False,744
+Uttar Pradesh,2021-04-01,2021,4,757.56,False,720
+Uttar Pradesh,2021-05-01,2021,5,762.19,False,744
+Uttar Pradesh,2021-06-01,2021,6,772.17,False,720
+Uttar Pradesh,2021-07-01,2021,7,774.72,False,744
+Uttar Pradesh,2021-08-01,2021,8,779.82,False,744
+Uttar Pradesh,2021-09-01,2021,9,769.12,False,720
+Uttar Pradesh,2021-10-01,2021,10,760.37,False,744
+Uttar Pradesh,2021-11-01,2021,11,749.45,False,720
+Uttar Pradesh,2021-12-01,2021,12,740.5,False,744
+Uttar Pradesh,2022-01-01,2022,1,750.11,False,744
+Uttar Pradesh,2022-02-01,2022,2,746.73,False,672
+Uttar Pradesh,2022-03-01,2022,3,746.35,False,744
+Uttar Pradesh,2022-04-01,2022,4,767.21,False,720
+Uttar Pradesh,2022-05-01,2022,5,781.67,False,744
+Uttar Pradesh,2022-06-01,2022,6,783.21,False,720
+Uttar Pradesh,2022-07-01,2022,7,781.05,False,744
+Uttar Pradesh,2022-08-01,2022,8,780.3,False,744
+Uttar Pradesh,2022-09-01,2022,9,778.75,False,720
+Uttar Pradesh,2022-10-01,2022,10,770.32,False,744
+Uttar Pradesh,2022-11-01,2022,11,757.44,False,720
+Uttar Pradesh,2022-12-01,2022,12,750.57,False,744
+Uttar Pradesh,2023-01-01,2023,1,753.3,False,744
+Uttar Pradesh,2023-02-01,2023,2,746.99,False,672
+Uttar Pradesh,2023-03-01,2023,3,750.43,False,744
+Uttar Pradesh,2023-04-01,2023,4,760.54,False,720
+Uttar Pradesh,2023-05-01,2023,5,767.67,False,744
+Uttar Pradesh,2023-06-01,2023,6,771.37,False,720
+Uttar Pradesh,2023-07-01,2023,7,771.21,False,744
+Uttar Pradesh,2023-08-01,2023,8,773.35,False,744
+Uttar Pradesh,2023-09-01,2023,9,775.41,False,720
+Uttar Pradesh,2023-10-01,2023,10,770.42,False,744
+Uttar Pradesh,2023-11-01,2023,11,778.17,False,720
+Uttar Pradesh,2023-12-01,2023,12,775.66,False,744
+Uttar Pradesh,2024-01-01,2024,1,768.21,False,744
+Uttar Pradesh,2024-02-01,2024,2,750.25,False,696
+Uttar Pradesh,2024-03-01,2024,3,754.68,False,744
+Uttar Pradesh,2024-04-01,2024,4,765.27,False,720
+Uttar Pradesh,2024-05-01,2024,5,771.38,False,744
+Uttar Pradesh,2024-06-01,2024,6,774.86,False,720
+Uttar Pradesh,2024-07-01,2024,7,779.75,False,744
+Uttar Pradesh,2024-08-01,2024,8,769.94,False,744
+Uttar Pradesh,2024-09-01,2024,9,760.53,False,720
+Uttar Pradesh,2024-10-01,2024,10,766.32,False,744
+Uttar Pradesh,2024-11-01,2024,11,756.24,False,720
+Uttar Pradesh,2024-12-01,2024,12,753.61,False,744
+Uttar Pradesh,2025-01-01,2025,1,751.35,False,744
+Uttar Pradesh,2025-02-01,2025,2,747.96,False,672
+Uttar Pradesh,2025-03-01,2025,3,761.62,False,744
+Uttar Pradesh,2025-04-01,2025,4,770.6,False,720
+Uttar Pradesh,2025-05-01,2025,5,777.9,False,744
+Uttar Pradesh,2025-06-01,2025,6,779.01,False,720
+Uttar Pradesh,2025-07-01,2025,7,777.63,False,744
+Uttar Pradesh,2025-08-01,2025,8,772.55,False,744
+Uttar Pradesh,2025-09-01,2025,9,767.31,False,720
+Uttar Pradesh,2025-10-01,2025,10,765.24,False,744
+Uttar Pradesh,2025-11-01,2025,11,757.15,False,720
+Uttarakhand,2019-01-01,2019,1,93.7,False,744
+Uttarakhand,2019-02-01,2019,2,84.72,False,672
+Uttarakhand,2019-03-01,2019,3,86.14,False,744
+Uttarakhand,2019-04-01,2019,4,91.77,False,720
+Uttarakhand,2019-05-01,2019,5,83.13,False,744
+Uttarakhand,2019-06-01,2019,6,65.77,False,720
+Uttarakhand,2019-07-01,2019,7,65.47,False,744
+Uttarakhand,2019-08-01,2019,8,70.15,False,744
+Uttarakhand,2019-09-01,2019,9,60.31,False,720
+Uttarakhand,2019-10-01,2019,10,49.97,False,744
+Uttarakhand,2019-11-01,2019,11,77.99,False,720
+Uttarakhand,2019-12-01,2019,12,114.62,False,744
+Uttarakhand,2020-01-01,2020,1,110.34,False,744
+Uttarakhand,2020-02-01,2020,2,118.73,False,696
+Uttarakhand,2020-03-01,2020,3,75.67,False,744
+Uttarakhand,2020-04-01,2020,4,29.09,False,720
+Uttarakhand,2020-05-01,2020,5,26.03,False,744
+Uttarakhand,2020-06-01,2020,6,24.43,False,720
+Uttarakhand,2020-07-01,2020,7,24.38,False,744
+Uttarakhand,2020-08-01,2020,8,24.32,False,744
+Uttarakhand,2020-09-01,2020,9,24.33,False,720
+Uttarakhand,2020-10-01,2020,10,24.54,False,744
+Uttarakhand,2020-11-01,2020,11,24.81,False,720
+Uttarakhand,2020-12-01,2020,12,84.22,False,744
+Uttarakhand,2021-01-01,2021,1,129.85,False,744
+Uttarakhand,2021-02-01,2021,2,130.91,False,672
+Uttarakhand,2021-03-01,2021,3,132.02,False,744
+Uttarakhand,2021-04-01,2021,4,136.13,False,720
+Uttarakhand,2021-05-01,2021,5,95.33,False,744
+Uttarakhand,2021-06-01,2021,6,68.71,False,720
+Uttarakhand,2021-07-01,2021,7,67.01,False,744
+Uttarakhand,2021-08-01,2021,8,61.61,False,744
+Uttarakhand,2021-09-01,2021,9,68.88,False,720
+Uttarakhand,2021-10-01,2021,10,26.75,False,744
+Uttarakhand,2021-11-01,2021,11,28.84,False,720
+Uttarakhand,2021-12-01,2021,12,28.79,False,744
+Uttarakhand,2022-01-01,2022,1,29.59,False,744
+Uttarakhand,2022-02-01,2022,2,30.03,False,672
+Uttarakhand,2022-03-01,2022,3,28.8,False,744
+Uttarakhand,2022-04-01,2022,4,28.38,False,720
+Uttarakhand,2022-05-01,2022,5,27.47,False,744
+Uttarakhand,2022-06-01,2022,6,27.24,False,720
+Uttarakhand,2022-07-01,2022,7,26.68,False,744
+Uttarakhand,2022-08-01,2022,8,26.17,False,744
+Uttarakhand,2022-09-01,2022,9,26.18,False,720
+Uttarakhand,2022-10-01,2022,10,27.17,False,744
+Uttarakhand,2022-11-01,2022,11,29.24,False,720
+Uttarakhand,2022-12-01,2022,12,29.21,False,744
+Uttarakhand,2023-01-01,2023,1,29.3,False,744
+Uttarakhand,2023-02-01,2023,2,30.08,False,672
+Uttarakhand,2023-03-01,2023,3,30.57,False,744
+Uttarakhand,2023-04-01,2023,4,72.58,False,720
+Uttarakhand,2023-05-01,2023,5,76.72,False,744
+Uttarakhand,2023-06-01,2023,6,52.64,False,720
+Uttarakhand,2023-07-01,2023,7,27.95,False,744
+Uttarakhand,2023-08-01,2023,8,25.93,False,744
+Uttarakhand,2023-09-01,2023,9,26.71,False,720
+Uttarakhand,2023-10-01,2023,10,28.23,False,744
+Uttarakhand,2023-11-01,2023,11,29.61,False,720
+Uttarakhand,2023-12-01,2023,12,60.14,False,744
+Uttarakhand,2024-01-01,2024,1,79.18,False,744
+Uttarakhand,2024-02-01,2024,2,58.43,False,696
+Uttarakhand,2024-03-01,2024,3,90.56,False,744
+Uttarakhand,2024-04-01,2024,4,141.98,False,720
+Uttarakhand,2024-05-01,2024,5,97.16,False,744
+Uttarakhand,2024-06-01,2024,6,92.79,False,720
+Uttarakhand,2024-07-01,2024,7,48.5,False,744
+Uttarakhand,2024-08-01,2024,8,29.72,False,744
+Uttarakhand,2024-09-01,2024,9,26.01,False,720
+Uttarakhand,2024-10-01,2024,10,27.73,False,744
+Uttarakhand,2024-11-01,2024,11,29.58,False,720
+Uttarakhand,2024-12-01,2024,12,29.33,False,744
+Uttarakhand,2025-01-01,2025,1,30.47,False,744
+Uttarakhand,2025-02-01,2025,2,29.61,False,672
+Uttarakhand,2025-03-01,2025,3,30.4,False,744
+Uttarakhand,2025-04-01,2025,4,88.94,False,720
+Uttarakhand,2025-05-01,2025,5,50.39,False,744
+Uttarakhand,2025-06-01,2025,6,55.55,False,720
+Uttarakhand,2025-07-01,2025,7,54.83,False,744
+Uttarakhand,2025-08-01,2025,8,28.18,False,744
+Uttarakhand,2025-09-01,2025,9,29.15,False,720
+Uttarakhand,2025-10-01,2025,10,27.34,False,744
+Uttarakhand,2025-11-01,2025,11,29.0,False,720
+West Bengal,2019-01-01,2019,1,787.45,False,744
+West Bengal,2019-02-01,2019,2,802.97,False,672
+West Bengal,2019-03-01,2019,3,793.99,False,744
+West Bengal,2019-04-01,2019,4,790.71,False,720
+West Bengal,2019-05-01,2019,5,781.5,False,744
+West Bengal,2019-06-01,2019,6,772.94,False,720
+West Bengal,2019-07-01,2019,7,763.59,False,744
+West Bengal,2019-08-01,2019,8,755.7,False,744
+West Bengal,2019-09-01,2019,9,759.77,False,720
+West Bengal,2019-10-01,2019,10,756.85,False,744
+West Bengal,2019-11-01,2019,11,781.46,False,720
+West Bengal,2019-12-01,2019,12,786.37,False,744
+West Bengal,2020-01-01,2020,1,792.63,False,744
+West Bengal,2020-02-01,2020,2,795.1,False,696
+West Bengal,2020-03-01,2020,3,794.07,False,744
+West Bengal,2020-04-01,2020,4,781.41,False,720
+West Bengal,2020-05-01,2020,5,767.48,False,744
+West Bengal,2020-06-01,2020,6,761.66,False,720
+West Bengal,2020-07-01,2020,7,761.36,False,744
+West Bengal,2020-08-01,2020,8,751.15,False,744
+West Bengal,2020-09-01,2020,9,760.36,False,720
+West Bengal,2020-10-01,2020,10,762.47,False,744
+West Bengal,2020-11-01,2020,11,773.94,False,720
+West Bengal,2020-12-01,2020,12,775.36,False,744
+West Bengal,2021-01-01,2021,1,781.72,False,744
+West Bengal,2021-02-01,2021,2,785.74,False,672
+West Bengal,2021-03-01,2021,3,793.05,False,744
+West Bengal,2021-04-01,2021,4,791.25,False,720
+West Bengal,2021-05-01,2021,5,775.73,False,744
+West Bengal,2021-06-01,2021,6,762.66,False,720
+West Bengal,2021-07-01,2021,7,760.91,False,744
+West Bengal,2021-08-01,2021,8,754.3,False,744
+West Bengal,2021-09-01,2021,9,754.66,False,720
+West Bengal,2021-10-01,2021,10,764.64,False,744
+West Bengal,2021-11-01,2021,11,776.62,False,720
+West Bengal,2021-12-01,2021,12,786.26,False,744
+West Bengal,2022-01-01,2022,1,788.24,False,744
+West Bengal,2022-02-01,2022,2,786.06,False,672
+West Bengal,2022-03-01,2022,3,788.89,False,744
+West Bengal,2022-04-01,2022,4,779.95,False,720
+West Bengal,2022-05-01,2022,5,775.61,False,744
+West Bengal,2022-06-01,2022,6,767.88,False,720
+West Bengal,2022-07-01,2022,7,763.54,False,744
+West Bengal,2022-08-01,2022,8,762.15,False,744
+West Bengal,2022-09-01,2022,9,758.35,False,720
+West Bengal,2022-10-01,2022,10,761.34,False,744
+West Bengal,2022-11-01,2022,11,777.41,False,720
+West Bengal,2022-12-01,2022,12,778.04,False,744
+West Bengal,2023-01-01,2023,1,783.28,False,744
+West Bengal,2023-02-01,2023,2,786.61,False,672
+West Bengal,2023-03-01,2023,3,792.01,False,744
+West Bengal,2023-04-01,2023,4,788.89,False,720
+West Bengal,2023-05-01,2023,5,780.39,False,744
+West Bengal,2023-06-01,2023,6,773.86,False,720
+West Bengal,2023-07-01,2023,7,766.18,False,744
+West Bengal,2023-08-01,2023,8,766.47,False,744
+West Bengal,2023-09-01,2023,9,767.19,False,720
+West Bengal,2023-10-01,2023,10,777.26,False,744
+West Bengal,2023-11-01,2023,11,789.22,False,720
+West Bengal,2023-12-01,2023,12,786.23,False,744
+West Bengal,2024-01-01,2024,1,786.22,False,744
+West Bengal,2024-02-01,2024,2,788.06,False,696
+West Bengal,2024-03-01,2024,3,791.54,False,744
+West Bengal,2024-04-01,2024,4,790.48,False,720
+West Bengal,2024-05-01,2024,5,787.6,False,744
+West Bengal,2024-06-01,2024,6,782.19,False,720
+West Bengal,2024-07-01,2024,7,776.41,False,744
+West Bengal,2024-08-01,2024,8,769.79,False,744
+West Bengal,2024-09-01,2024,9,773.43,False,720
+West Bengal,2024-10-01,2024,10,776.96,False,744
+West Bengal,2024-11-01,2024,11,785.27,False,720
+West Bengal,2024-12-01,2024,12,787.47,False,744
+West Bengal,2025-01-01,2025,1,786.84,False,744
+West Bengal,2025-02-01,2025,2,786.52,False,672
+West Bengal,2025-03-01,2025,3,789.24,False,744
+West Bengal,2025-04-01,2025,4,785.97,False,720
+West Bengal,2025-05-01,2025,5,782.43,False,744
+West Bengal,2025-06-01,2025,6,778.17,False,720
+West Bengal,2025-07-01,2025,7,776.2,False,744
+West Bengal,2025-08-01,2025,8,771.09,False,744
+West Bengal,2025-09-01,2025,9,766.65,False,720
+West Bengal,2025-10-01,2025,10,771.76,False,744
+West Bengal,2025-11-01,2025,11,774.84,False,720

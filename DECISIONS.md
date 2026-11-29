@@ -1,0 +1,16 @@
+- 36 real states/UTs are identified by state type 'state' or 'Union territory' excluding 'Others'.
+- India Total rows are identified by state type 'total' with exact name 'India Total'.
+- Others rows are identified by state name 'Others'.
+- Hours in month are calculated as actual calendar days in month multiplied by 24.
+- Emissions intensity clean file is derived from Category 'Power sector emissions' and Variable 'CO2 intensity'.
+- Yearly data (2019-2024) is used for annual reconciliation checks against monthly aggregates.
+- Yearly reconciliation compares annual sums of monthly 36-state total generation against yearly file 36-state sum and India total.
+- Jan-Nov monthly reconciliation compares 36-state sum against India Total row for each month.
+- Fuel sum reconciliation compares sum of nine individual fuel generation rows against Total Generation aggregate.
+- Capacity gap check compares India Total solar capacity minus 36-state sum against Others state solar capacity.
+- Reconciliation checks confirm 2019-2024 annual 36-state generation matches yearly file and India total within 0.5%.
+- Solar capacity gap in Nov 2024 (45.01 MW) is not attributed to the 'Others' row (which is 0).
+- Clean generation.csv has zero missing pairs against the valid 36-state x month grid (nulls retained with `is_null=True`).
+- India Total is identified by `State type == 'total'` and name `'India Total'`; Others by name `'Others'`.
+- Chandigarh and Dadra and Nagar Haveli and Daman and Diu have null solar capacity values from June to November 2025.
+- Solar capacity gap of 45.01 MW between India Total and 36-state sum persists from Jan 2024 to May 2025 where 'Others' is NULL.
